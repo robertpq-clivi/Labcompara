@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-08T18:28:38.058Z",
+  "generado": "2026-11-15T19:29:56.666Z",
   "fuente": "scan-labs.js",
   "labs": [
     "Labbe",
@@ -15,7 +15,7 @@
       "estudios": 582,
       "errores": 0,
       "urls": 1,
-      "ms": 721,
+      "ms": 719,
       "verificado": true
     },
     "Polanco": {
@@ -23,32 +23,32 @@
       "estudios": 1382,
       "errores": 0,
       "urls": 1,
-      "ms": 10933,
+      "ms": 11017,
       "verificado": true
     },
     "Labbe": {
       "ok": true,
-      "estudios": 1066,
+      "estudios": 1065,
       "errores": 0,
-      "urls": 1095,
-      "ms": 139389,
+      "urls": 1094,
+      "ms": 135765,
       "verificado": true
     },
     "Chopo": {
       "ok": true,
-      "estudios": 934,
-      "errores": 696,
+      "estudios": 922,
+      "errores": 708,
       "urls": 1631,
-      "ms": 739402,
+      "ms": 740254,
       "verificado": true,
       "agotado": true
     },
     "LAPI": {
       "ok": true,
-      "estudios": 1501,
+      "estudios": 1516,
       "errores": 0,
-      "urls": 1501,
-      "ms": 89795,
+      "urls": 1516,
+      "ms": 91327,
       "verificado": true
     },
     "OLAB": {
@@ -56,7 +56,7 @@
       "estudios": 2074,
       "errores": 0,
       "urls": 2077,
-      "ms": 160173,
+      "ms": 152852,
       "verificado": true,
       "respaldo": "Zyte HTTP 520: {\"type\":\"/download/temporary-error\",\"title\":\"Website Ban\",\"status\":520,\"detail\":\"Zyte API could not get a ban-free response in a reasonable time. See https://docs.zyte.com/zyte-api/usage/errors.html#b"
     }
@@ -65,7 +65,7 @@
     "Labbe": {
       "emparejados": 479,
       "arrastrados": 20,
-      "catalogo": 1066,
+      "catalogo": 1065,
       "fuente": "scan"
     },
     "Polanco": {
@@ -75,9 +75,9 @@
       "fuente": "scan"
     },
     "Chopo": {
-      "emparejados": 281,
-      "arrastrados": 110,
-      "catalogo": 934,
+      "emparejados": 278,
+      "arrastrados": 113,
+      "catalogo": 922,
       "fuente": "scan"
     },
     "Salud Digna": {
@@ -89,7 +89,7 @@
     "LAPI": {
       "emparejados": 511,
       "arrastrados": 35,
-      "catalogo": 1501,
+      "catalogo": 1516,
       "fuente": "scan"
     },
     "OLAB": {
@@ -106,9 +106,9 @@
       "Polanco": 310.5,
       "Chopo": 275.4,
       "Salud Digna": 115,
-      "LAPI": 243,
+      "LAPI": 179,
       "OLAB": 284,
-      "avg": 258,
+      "avg": 247,
       "cheapest": "Salud Digna"
     },
     {
@@ -117,9 +117,9 @@
       "Polanco": 563.49,
       "Chopo": null,
       "Salud Digna": 110,
-      "LAPI": 465,
+      "LAPI": 342,
       "OLAB": 499,
-      "avg": 451,
+      "avg": 427,
       "cheapest": "Salud Digna"
     },
     {
@@ -139,9 +139,9 @@
       "Polanco": 1818,
       "Chopo": 982.8,
       "Salud Digna": 260,
-      "LAPI": 1100,
+      "LAPI": 814,
       "OLAB": 906,
-      "avg": 1058,
+      "avg": 1010,
       "cheapest": "Salud Digna"
     },
     {
@@ -173,8 +173,8 @@
       "Chopo": 505.05,
       "Salud Digna": 215,
       "LAPI": 300,
-      "OLAB": 259,
-      "avg": 373,
+      "OLAB": 459,
+      "avg": 407,
       "cheapest": "Salud Digna"
     },
     {
@@ -183,9 +183,9 @@
       "Polanco": 473.8,
       "Chopo": 390.61,
       "Salud Digna": 230,
-      "LAPI": 482,
+      "LAPI": 355,
       "OLAB": 419,
-      "avg": 474,
+      "avg": 453,
       "cheapest": "Salud Digna"
     },
     {
@@ -194,20 +194,20 @@
       "Polanco": 1470,
       "Chopo": 1168,
       "Salud Digna": 280,
-      "LAPI": 314,
+      "LAPI": 231,
       "OLAB": 942,
-      "avg": 760,
-      "cheapest": "Salud Digna"
+      "avg": 747,
+      "cheapest": "LAPI"
     },
     {
       "name": "Perfil Tiroideo",
       "Labbe": 1016,
-      "Polanco": 1190.25,
+      "Polanco": 2645,
       "Chopo": 943.2,
       "Salud Digna": 550,
       "LAPI": 698,
       "OLAB": 1039,
-      "avg": 906,
+      "avg": 1149,
       "cheapest": "Salud Digna"
     },
     {
@@ -216,9 +216,9 @@
       "Polanco": 166.75,
       "Chopo": 142.2,
       "Salud Digna": 65,
-      "LAPI": 138,
+      "LAPI": 89,
       "OLAB": 169,
-      "avg": 164,
+      "avg": 156,
       "cheapest": "Salud Digna"
     },
     {
@@ -271,9 +271,9 @@
       "Polanco": 339.25,
       "Chopo": 324.35,
       "Salud Digna": 195,
-      "LAPI": 281,
+      "LAPI": 233,
       "OLAB": 22657,
-      "avg": 4040,
+      "avg": 4032,
       "cheapest": "Salud Digna"
     },
     {
@@ -392,9 +392,9 @@
       "Polanco": 3270,
       "Chopo": 1245,
       "Salud Digna": 595,
-      "LAPI": 1565,
+      "LAPI": 1160,
       "OLAB": 759,
-      "avg": 1470,
+      "avg": 1403,
       "cheapest": "Salud Digna"
     },
     {
@@ -436,10 +436,10 @@
       "Polanco": 998,
       "Chopo": 570,
       "Salud Digna": null,
-      "LAPI": 422,
+      "LAPI": 311,
       "OLAB": 529,
-      "avg": 579,
-      "cheapest": "Labbe"
+      "avg": 557,
+      "cheapest": "LAPI"
     },
     {
       "name": "Coproparasitoscópico (1 muestra)",
@@ -535,9 +535,9 @@
       "Polanco": 460,
       "Chopo": 434.2,
       "Salud Digna": 125,
-      "LAPI": 473,
-      "OLAB": 209,
-      "avg": 386,
+      "LAPI": 412,
+      "OLAB": 339,
+      "avg": 398,
       "cheapest": "Salud Digna"
     },
     {
@@ -612,9 +612,9 @@
       "Polanco": null,
       "Chopo": 769.5,
       "Salud Digna": 150,
-      "LAPI": 843,
+      "LAPI": 698,
       "OLAB": null,
-      "avg": 775,
+      "avg": 739,
       "cheapest": "Salud Digna"
     },
     {
@@ -722,9 +722,9 @@
       "Polanco": 221.95,
       "Chopo": null,
       "Salud Digna": null,
-      "LAPI": 112,
+      "LAPI": 89,
       "OLAB": 284,
-      "avg": 189,
+      "avg": 183,
       "cheapest": "LAPI"
     },
     {
@@ -777,9 +777,9 @@
       "Polanco": 230,
       "Chopo": 189.9,
       "Salud Digna": 55,
-      "LAPI": 138,
+      "LAPI": 89,
       "OLAB": 195,
-      "avg": 161,
+      "avg": 153,
       "cheapest": "Salud Digna"
     },
     {
@@ -821,9 +821,9 @@
       "Polanco": 2667.6,
       "Chopo": 1075,
       "Salud Digna": 185,
-      "LAPI": 380,
+      "LAPI": 279,
       "OLAB": 849,
-      "avg": 938,
+      "avg": 921,
       "cheapest": "Salud Digna"
     },
     {
@@ -865,9 +865,9 @@
       "Polanco": null,
       "Chopo": 1432.8,
       "Salud Digna": 210,
-      "LAPI": 390,
+      "LAPI": 289,
       "OLAB": 1190,
-      "avg": 742,
+      "avg": 721,
       "cheapest": "Salud Digna"
     },
     {
@@ -931,10 +931,10 @@
       "Polanco": 908.1,
       "Chopo": 374.4,
       "Salud Digna": 171,
-      "LAPI": 189,
+      "LAPI": 89,
       "OLAB": null,
-      "avg": 417,
-      "cheapest": "Salud Digna"
+      "avg": 397,
+      "cheapest": "LAPI"
     },
     {
       "name": "Proteína C Reactiva (PCR)",
@@ -1140,9 +1140,9 @@
       "Polanco": 749.7,
       "Chopo": 208.8,
       "Salud Digna": 330,
-      "LAPI": 367,
+      "LAPI": 271,
       "OLAB": null,
-      "avg": 414,
+      "avg": 390,
       "cheapest": "Chopo"
     },
     {
@@ -1151,10 +1151,10 @@
       "Polanco": 843.3,
       "Chopo": 313.95,
       "Salud Digna": 285,
-      "LAPI": 306,
+      "LAPI": 225,
       "OLAB": 349,
-      "avg": 408,
-      "cheapest": "Salud Digna"
+      "avg": 395,
+      "cheapest": "LAPI"
     },
     {
       "name": "Perfil Hepatitis C",
@@ -1261,9 +1261,9 @@
       "Polanco": 12396.6,
       "Chopo": null,
       "Salud Digna": 1106,
-      "LAPI": 1290,
+      "LAPI": 1398,
       "OLAB": 4382,
-      "avg": 4101,
+      "avg": 4123,
       "cheapest": "Salud Digna"
     },
     {
@@ -2900,9 +2900,9 @@
       "Polanco": 1725.3,
       "Chopo": 639,
       "Salud Digna": 305,
-      "LAPI": 394,
+      "LAPI": 341,
       "OLAB": null,
-      "avg": 680,
+      "avg": 669,
       "cheapest": "Salud Digna"
     },
     {
@@ -3021,9 +3021,9 @@
       "Polanco": null,
       "Chopo": 643.5,
       "Salud Digna": null,
-      "LAPI": 469,
+      "LAPI": 89,
       "OLAB": null,
-      "avg": 547,
+      "avg": 420,
       "cheapest": "LAPI"
     },
     {
@@ -3780,10 +3780,10 @@
       "Polanco": null,
       "Chopo": 359.1,
       "Salud Digna": null,
-      "LAPI": 348,
+      "LAPI": 257,
       "OLAB": null,
-      "avg": 336,
-      "cheapest": "Labbe"
+      "avg": 306,
+      "cheapest": "LAPI"
     },
     {
       "name": "Coproparasitoscópico 2 Muestras",
@@ -4220,9 +4220,9 @@
       "Polanco": 2449.8,
       "Chopo": 908.11,
       "Salud Digna": 275,
-      "LAPI": 328,
+      "LAPI": 285,
       "OLAB": 613,
-      "avg": 814,
+      "avg": 806,
       "cheapest": "Salud Digna"
     },
     {
@@ -5430,9 +5430,9 @@
       "Polanco": null,
       "Chopo": 653.9,
       "Salud Digna": null,
-      "LAPI": 524,
+      "LAPI": 386,
       "OLAB": null,
-      "avg": 1000,
+      "avg": 954,
       "cheapest": "LAPI"
     },
     {
@@ -5801,12 +5801,12 @@
     {
       "name": "Perfil Tiroideo Autoinmune",
       "Labbe": 2572,
-      "Polanco": 2667.97,
+      "Polanco": 5929,
       "Chopo": 3676.5,
       "Salud Digna": null,
       "LAPI": 2522,
       "OLAB": null,
-      "avg": 2860,
+      "avg": 3675,
       "cheapest": "LAPI"
     },
     {
@@ -6167,9 +6167,9 @@
       "Polanco": null,
       "Chopo": null,
       "Salud Digna": 308,
-      "LAPI": 440,
+      "LAPI": 324,
       "OLAB": 559,
-      "avg": 463,
+      "avg": 434,
       "cheapest": "Salud Digna"
     },
     {
@@ -6541,10 +6541,10 @@
       "Polanco": null,
       "Chopo": null,
       "Salud Digna": null,
-      "LAPI": 553,
+      "LAPI": 409,
       "OLAB": 533,
-      "avg": 970,
-      "cheapest": "OLAB"
+      "avg": 922,
+      "cheapest": "LAPI"
     },
     {
       "name": "Teofilina",
@@ -6574,10 +6574,10 @@
       "Polanco": 2748.6,
       "Chopo": 1207.7,
       "Salud Digna": 310,
-      "LAPI": 351,
+      "LAPI": 303,
       "OLAB": 1022,
-      "avg": 994,
-      "cheapest": "Salud Digna"
+      "avg": 986,
+      "cheapest": "LAPI"
     },
     {
       "name": "Tiempo de Sangrado",

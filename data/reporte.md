@@ -1,26 +1,29 @@
-# Reporte de scan — 2026-11-08
+# Reporte de scan — 2026-11-15
 
-Catálogo total escaneado: **7,539 estudios** en 6 laboratorios.
+Catálogo total escaneado: **7,541 estudios** en 6 laboratorios.
 
 ## Cobertura por laboratorio
 
 | Lab | Modo | Catálogo | Confirmados | Arrastrados | Errores |
 |---|---|---:|---:|---:|---:|
-| Labbe | catalogo | 1066 | 479 | 20 | 0 |
+| Labbe | catalogo | 1065 | 479 | 20 | 0 |
 | Polanco | api | 1382 | 337 | 36 | 0 |
-| Chopo | catalogo | 934 | 281 | 110 | 696 |
+| Chopo | catalogo | 922 | 278 | 113 | 708 |
 | Salud Digna | api | 582 | 291 | 28 | 0 |
-| LAPI | catalogo | 1501 | 511 | 35 | 0 |
+| LAPI | catalogo | 1516 | 511 | 35 | 0 |
 | OLAB | catalogo · sitemap caído, fichas de respaldo | 2074 | 392 | 43 | 0 |
 
 _"Confirmados" son precios leídos del laboratorio esta corrida. "Arrastrados"
 son los que no se pudieron emparejar y conservan el valor anterior._
 
-## ⚠️ Cambios sospechosos: 0
+## ⚠️ Cambios sospechosos: 1
 
 _Saltos de más de 3× en cualquier dirección. Casi nunca son promociones:
 revisa el emparejamiento antes de publicar._
 
+| Estudio | Lab | Antes | Ahora | Δ |
+|---|---|---:|---:|---:|
+| Antígeno Prostático Libre | LAPI | 469 | 89 | -81% |
 
 ## Emparejamientos por similitud: 453
 
@@ -176,7 +179,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | LAPI | Hormona de crecimiento | Hormona de Crecimiento ( HGH ) | 0.883 | 346 |
 | LAPI | Inmunoglobulina G | Inmunoglobulina G ( IgG ) | 0.883 | 407 |
 | LAPI | Inmunoglobulina M | Inmunoglobulina M ( IgM ) | 0.883 | 407 |
-| LAPI | Telerradiografía de Torax | RX Telerradiografía de Tórax | 0.883 | 553 |
+| LAPI | Telerradiografía de Torax | RX Telerradiografía de Tórax | 0.883 | 409 |
 | LAPI | Atlas Axis | Rx Atlas Axis | 0.883 | 604 |
 | LAPI | Calcaneo Bilateral | Rx Calcaneo Bilateral | 0.883 | 630 |
 | LAPI | Calcaneo Unilateral | Rx Calcaneo Unilateral | 0.883 | 488 |
@@ -213,7 +216,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Factor V | FACTOR V DE LA COAGULACION | 0.883 | 826 |
 | OLAB | Grasas en Heces | GRASAS EN HECES (CUALITATIVAS) | 0.883 | 1093 |
 | OLAB | Grupo Sanguíneo y Rh | GRUPO SANGUÍNEO Y FACTOR RH | 0.883 | 179 |
-| OLAB | Hemoglobina Glicosilada (HbA1c) | HEMOGLOBINA GLUCOSILADA FRACCIÓN A1C | 0.883 | 259 |
+| OLAB | Hemoglobina Glicosilada (HbA1c) | HEMOGLOBINA GLUCOSILADA FRACCIÓN A1C | 0.883 | 459 |
 | OLAB | 17-alfa-hidroxiprogesterona | HIDROXIPROGESTERONA 17 | 0.883 | 693 |
 | OLAB | Hormona Antimulleriana | HORMONA ANTI MULLERIANA (AMH) | 0.883 | 4382 |
 | OLAB | LH (Hormona Luteinizante) | HORMONA LUTEINIZANTE | 0.883 | 390 |
@@ -280,7 +283,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | LAPI | Química sanguínea de 4 elementos | Química Sanguínea (4) | 0.912 | 348 |
 | LAPI | Química Sanguínea (5) | Química Sanguínea 5 Elementos | 0.912 | 425 |
 | LAPI | Abdomen de Pie y Decubito | RX Abdomen de Pie y Decúbito | 0.912 | 654 |
-| LAPI | Mano 1 Proyección | RX Mano 1 Proyección | 0.912 | 524 |
+| LAPI | Mano 1 Proyección | RX Mano 1 Proyección | 0.912 | 386 |
 | LAPI | Pelvis Ap y Rana | RX Pelvis Ap y Rana | 0.912 | 719 |
 | LAPI | Cadera Ap. y Oblicua | Rx Cadera Ap. y Oblicua | 0.912 | 719 |
 | LAPI | Cráneo Hirtz (Base de Craneo) | Rx Cráneo Hirtz (Base de Cráneo) | 0.912 | 488 |
@@ -448,14 +451,14 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | LAPI | Ac. Anti - Chagas IgG (Trypanosoma cruzi) | Ac. Anti - Chagas IgG | 1 | 2370 |
 | LAPI | Ac. Anti-Herpes I IgG | Ac. Anti - Herpes I IgM | 1 | 534 |
 | LAPI | Ácido valproico (valproato) | Acido Valproico | 1 | 466 |
-| LAPI | Antígeno Prostático Específico (PSA Total) | Antígeno Prostático Específico | 1 | 281 |
+| LAPI | Antígeno Prostático Específico (PSA Total) | Antígeno Prostático Específico | 1 | 233 |
 | LAPI | CA 72-4 (Colon) | CA 72-4 | 1 | 1303 |
 | LAPI | Deshidrogenasa Láctica (DHL) | Deshidrogenasa Láctica | 1 | 171 |
 | LAPI | LH (Hormona Luteinizante) | L. H. (Hormona Luteinizante) | 1 | 356 |
 | LAPI | Proteína C Reactiva (PCR) | Proteína C. Reactiva | 1 | 419 |
-| LAPI | TSH (Hormona Estimulante de Tiroides) | TSH (H. Estimulante de Tiroides) | 1 | 189 |
+| LAPI | TSH (Hormona Estimulante de Tiroides) | TSH (H. Estimulante de Tiroides) | 1 | 89 |
 | LAPI | Tiempo de Tromboplastina Parcial (TTP) | Tiempo de Tromboplastina Parcial | 1 | 199 |
-| LAPI | Velocidad de Sedimentación Globular (VSG) | Velocidad de Sedimentación Globular | 1 | 112 |
+| LAPI | Velocidad de Sedimentación Globular (VSG) | Velocidad de Sedimentación Globular | 1 | 89 |
 | OLAB | Ac. Anti - Brucella ( Rosa de Bengala ) | AC. ANTI BRUCELLA | 1 | 479 |
 | OLAB | Ac. Anti - DNA de doble cadena (Nativo) | AC. ANTI-DNA DOBLE CADENA EN SUERO | 1 | 1039 |
 | OLAB | Ac. Anti-Herpes I IgG | AC. ANTI HERPES I IGM | 1 | 746 |
@@ -483,11 +486,38 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Tiempo de Tromboplastina Parcial (TTP) | TIEMPO PARCIAL DE TROMBOPLASTINA | 1 | 435 |
 | OLAB | Velocidad de Sedimentación Globular (VSG) | VELOCIDAD DE SEDIMENTACIÓN GLOBULAR | 1 | 284 |
 
-## Cambios de precio detectados: 4
+## Cambios de precio detectados: 31
 
 | Estudio | Lab | Publicado | Escaneado | Δ |
 |---|---|---:|---:|---:|
-| Hemoglobina Glicosilada (HbA1c) | OLAB | 453 | 259 | -42.8% |
-| Electrocardiograma en Reposo | OLAB | 359 | 209 | -41.8% |
-| Antígeno Superficie Hepatitis B | Chopo | 800.1 | 1505.7 | 88.2% |
-| Perfil hepatitis A, B, C | Chopo | 2880 | 4140.9 | 43.8% |
+| Biometría Hemática | LAPI | 243 | 179 | -26.3% |
+| Química Sanguínea 6 Elementos | LAPI | 465 | 342 | -26.5% |
+| Química Sanguínea 35 Elementos | LAPI | 1100 | 814 | -26% |
+| Hemoglobina Glicosilada (HbA1c) | OLAB | 259 | 459 | 77.2% |
+| Perfil de Lípidos | LAPI | 482 | 355 | -26.3% |
+| Insulina Basal | LAPI | 314 | 231 | -26.4% |
+| Perfil Tiroideo | Polanco | 1190.25 | 2645 | 122.2% |
+| Examen General de Orina (EGO) | LAPI | 138 | 89 | -35.5% |
+| Antígeno Prostático Específico (PSA Total) | LAPI | 281 | 233 | -17.1% |
+| Perfil Ginecológico | LAPI | 1565 | 1160 | -25.9% |
+| Urocultivo | LAPI | 422 | 311 | -26.3% |
+| Electrocardiograma en Reposo | LAPI | 473 | 412 | -12.9% |
+| Electrocardiograma en Reposo | OLAB | 209 | 339 | 62.2% |
+| Perfil Básico | LAPI | 843 | 698 | -17.2% |
+| Velocidad de Sedimentación Globular (VSG) | LAPI | 112 | 89 | -20.5% |
+| Creatinina Sérica | LAPI | 138 | 89 | -35.5% |
+| Testosterona Total | LAPI | 380 | 279 | -26.6% |
+| Cortisol Sérico | LAPI | 390 | 289 | -25.9% |
+| TSH (Hormona Estimulante de Tiroides) | LAPI | 189 | 89 | -52.9% |
+| Cultivo de Exudado Vaginal | LAPI | 367 | 271 | -26.2% |
+| Cultivo de Exudado Faríngeo | LAPI | 306 | 225 | -26.5% |
+| Hormona Antimulleriana | LAPI | 1290 | 1398 | 8.4% |
+| Androstenediona | LAPI | 394 | 341 | -13.5% |
+| Antígeno Prostático Libre | LAPI | 469 | 89 | -81% |
+| Coprológico | LAPI | 348 | 257 | -26.1% |
+| Dehidroepiandrosterona (DHEA) | LAPI | 328 | 285 | -13.1% |
+| Mano 1 Proyección | LAPI | 524 | 386 | -26.3% |
+| Perfil Tiroideo Autoinmune | Polanco | 2667.97 | 5929 | 122.2% |
+| Resistencia a la insulina | LAPI | 440 | 324 | -26.4% |
+| Telerradiografía de Torax | LAPI | 553 | 409 | -26% |
+| Testosterona libre | LAPI | 351 | 303 | -13.7% |

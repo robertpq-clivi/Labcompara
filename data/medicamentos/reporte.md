@@ -1,12 +1,10 @@
-# Medicamentos GLP-1 — 2026-11-14
-
-Corrida acotada a Wegovy tableta. El resto de la matriz viene de la corrida anterior (119 celdas).
+# Medicamentos GLP-1 — 2026-11-15
 
 | Fuente | Precios | Productos hallados | Errores |
 |---|---:|---:|---:|
 | Clivi | 24/24 | — | — |
-| Ahorro | 22/24 | 7 | 0 |
-| Benavides | 21/24 | 8 | 0 |
-| Guadalajara | 20/24 | 16 | 0 |
-| SanPablo | 22/24 | 7 | 0 |
+| Ahorro | 21/24 | 25 | 0 |
+| Benavides | 20/24 | 39 | 0 |
+| Guadalajara | 19/24 | 72 | 0 |
+| SanPablo | 22/24 | 48 | 0 |
 | Revert | 15/24 | — | — |
