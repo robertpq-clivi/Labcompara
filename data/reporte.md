@@ -1,31 +1,32 @@
-# Reporte de scan — 2026-11-15
+# Reporte de scan — 2026-11-29
 
-Catálogo total escaneado: **7,541 estudios** en 6 laboratorios.
+Catálogo total escaneado: **6,304 estudios** en 6 laboratorios.
 
 ## Cobertura por laboratorio
 
 | Lab | Modo | Catálogo | Confirmados | Arrastrados | Errores |
 |---|---|---:|---:|---:|---:|
 | Labbe | catalogo | 1065 | 479 | 20 | 0 |
-| Polanco | api | 1382 | 337 | 36 | 0 |
-| Chopo | catalogo | 922 | 278 | 113 | 708 |
-| Salud Digna | api | 582 | 291 | 28 | 0 |
-| LAPI | catalogo | 1516 | 511 | 35 | 0 |
-| OLAB | catalogo · sitemap caído, fichas de respaldo | 2074 | 392 | 43 | 0 |
+| Polanco | ✗ falló | — | 0 | — | — |
+| Chopo | catalogo | 1025 | 294 | 97 | 607 |
+| Salud Digna | api | 581 | 290 | 29 | 0 |
+| LAPI | catalogo | 1560 | 511 | 35 | 0 |
+| OLAB | catalogo · sitemap caído, fichas de respaldo | 2073 | 392 | 43 | 0 |
 
 _"Confirmados" son precios leídos del laboratorio esta corrida. "Arrastrados"
 son los que no se pudieron emparejar y conservan el valor anterior._
 
-## ⚠️ Cambios sospechosos: 1
+## ⚠️ Cambios sospechosos: 2
 
 _Saltos de más de 3× en cualquier dirección. Casi nunca son promociones:
 revisa el emparejamiento antes de publicar._
 
 | Estudio | Lab | Antes | Ahora | Δ |
 |---|---|---:|---:|---:|
-| Antígeno Prostático Libre | LAPI | 469 | 89 | -81% |
+| Antígeno Prostático Libre | LAPI | 89 | 469 | 427% |
+| Helicobacter Pylori (PCR) | Chopo | 2651.4 | 453.59 | -82.9% |
 
-## Emparejamientos por similitud: 453
+## Emparejamientos por similitud: 380
 
 _Los exactos y por alias son seguros. Estos son inferidos y conviene validarlos:
 lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
@@ -35,13 +36,10 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Labbe | Marcadores Tumorales Páncreas (CA 19-9) | CA 19-9 | 0.825 | 709 |
 | Labbe | Colesterol HDL | Colesterol de Alta Densidad (HDL) | 0.825 | 174 |
 | Labbe | Colesterol LDL | Colesterol de Baja Densidad (LDL) | 0.825 | 174 |
-| Polanco | Anticuerpos Heterofilos | AC HETEROFILOS (PAUL-BUNNEL) | 0.825 | 1214.1 |
-| Polanco | Marcadores Tumorales Páncreas (CA 19-9) | CA 19-9 | 0.825 | 5887.8 |
-| Polanco | Colesterol HDL | HDL colesterol de alta densidad | 0.825 | 200.1 |
-| Polanco | Helicobacter Pylori (PCR) | Antígeno fecal de Helicobacter pylori | 0.825 | 4968 |
-| Chopo | Helicobacter Pylori (PCR) | AC IgG A HELICOBACTER PYLORI | 0.825 | 2651.4 |
+| Chopo | Helicobacter Pylori (PCR) | AC IgA HELICOBACTER PYLORI | 0.825 | 453.59 |
 | Chopo | Coombs Indirecto | COOMBS INDIRECTO RASTREO DE ANTICUERPOS | 0.825 | 704.7 |
 | Chopo | Marcadores Tumorales Páncreas (CA 19-9) | CA 19-9 EN SUERO | 0.825 | 2340.9 |
+| Chopo | Cuadruple Marcador con Interpretacion Genetista | CUADRUPLE MARCADOR | 0.825 | 1687.5 |
 | Salud Digna | Anticuerpos Heterofilos | AC. HETEROFILOS (PAUL BUNNELL) | 0.825 | 278 |
 | Salud Digna | Adenosin deaminasa | ADENOSIN DEAMINASA (FLUIDOS BIOLOGICOS) | 0.825 | 794 |
 | Salud Digna | CA-125 (Marcador Tumoral Ovario) | ANTIGENO CA 125 --OVARIO-- | 0.825 | 250 |
@@ -63,7 +61,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Cubito y Radio Bilateral (Antebrazo) | RX ANTEBRAZO RADIO Y CUBITO AP BILATERAL COMPARATIVO | 0.85 | 550 |
 | OLAB | Humero Bilateral Ap y Lateral | RX BRAZO HUMERO AP Y LATERAL BILATERAL COMPARATIVO | 0.85 | 1626 |
 | OLAB | Femur Bilateral, Ap y Lateral | RX FEMUR MUSLO AP Y LATERAL BILATERAL COMPARATIVO | 0.85 | 719 |
-| Polanco | Papanicolaou en Base Líquida | COLPOSCOPIA - CITOLOGIA (PAPANICOLAOU) BASE LIQUIDA | 0.86 | 2253.6 |
 | Chopo | Carga Viral para Hepatitis C | CARGA VIRAL DE HEPATITIS C POR RT-PCR | 0.86 | 7881.31 |
 | Chopo | Rodilla 1 Proyección | RX DE RODILLA BILATERAL 1 PROYECCIÓN | 0.86 | 622.7 |
 | Chopo | Mano 1 Proyección | RX DE MANO BILATERAL 1 PROYECCIÓN | 0.86 | 653.9 |
@@ -88,28 +85,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Labbe | Hormona de crecimiento | Hormona de Crecimiento ( HGH ) | 0.883 | 359 |
 | Labbe | Inmunoglobulina G | Inmunoglobulina G ( IgG ) | 0.883 | 415 |
 | Labbe | Inmunoglobulina M | Inmunoglobulina M ( IgM ) | 0.883 | 415 |
-| Polanco | Antígeno Carcinoembrionario (CEA) | Antígeno carcinoembrionario (ACE) | 0.883 | 3047.4 |
-| Polanco | AC Anti-Cardiolipina | Ac. Anti-Cardiolipina IgM | 0.883 | 1747.8 |
-| Polanco | Ac. Anti - Insulina | AC ANTI-INSULINA IgG ^ | 0.883 | 3084.3 |
-| Polanco | Ac. Anti - Leptospira IgG | AC ANTI-LEPTOSPIRA | 0.883 | 3267.9 |
-| Polanco | Bicarbonato en Orina | BICARBONATO EN ORINA (CO2) | 0.883 | 959.4 |
-| Polanco | Cuenta de Addis | CUENTA MINUTADA DE ADDIS | 0.883 | 126.5 |
-| Polanco | Calcio en Orina | CALCIO EN ORINA AL AZAR | 0.883 | 897.3 |
-| Polanco | Canabinoides en Orina | CANABINOIDES EN ORINA (MARIHUANA) | 0.883 | 1690.2 |
-| Polanco | Moco Fecal | LEUCOCITOS EN MOCO FECAL | 0.883 | 975.6 |
-| Polanco | Creatinina en Orina | CREATININA EN ORINA DE 24HR | 0.883 | 839.7 |
-| Polanco | Grupo Sanguíneo y Rh | Grupo sanguíneo y factor Rh | 0.883 | 230 |
-| Polanco | Grasas en Heces | GRASAS EN HECES FECALES | 0.883 | 6814.8 |
-| Polanco | Magnesio en Orina | MAGNESIO EN ORINA AL AZAR | 0.883 | 285.2 |
-| Polanco | Mioglobina en Orina Ocasional | MIOGLOBINA EN ORINA | 0.883 | 3671.1 |
-| Polanco | Manganeso en Orina | MANGANESO EN ORINA AL AZAR | 0.883 | 271.4 |
-| Polanco | Quantiferón TB Gold | QUANTIFERON TB | 0.883 | 8958.6 |
-| Polanco | Sodio en Orina | SODIO EN ORINA AL AZAR | 0.883 | 138 |
-| Polanco | Subclases de Inmunoglobulina IgA | IGA SUBCLASES | 0.883 | 7981.2 |
-| Polanco | Subclases de Inmunoglobulina IgG | IGG SUBCLASES | 0.883 | 8349.3 |
-| Polanco | Ultrasonido Transrectal | ULTRASONIDO PROSTATICO TRANSRECTAL | 0.883 | 3452.4 |
-| Polanco | Vitamina B1 ( Thiamina ) | VITAMINA B1(TIAMINA) | 0.883 | 4257 |
-| Polanco | Vitamina B6 | VITAMINA B6 (PIRIDOXINA) | 0.883 | 8866.8 |
 | Chopo | Ac Anti-Smith (anti-Sm) | AC ANTI-Sm | 0.883 | 2034 |
 | Chopo | Inmunoglobulina M | INMUNOGLOBULINA M (IgM) EN SUERO | 0.883 | 270.89 |
 | Chopo | Cultivo de Hongos ( Sabouraud ) | CULTIVO DE HONGOS EN PIEL | 0.883 | 302.4 |
@@ -179,7 +154,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | LAPI | Hormona de crecimiento | Hormona de Crecimiento ( HGH ) | 0.883 | 346 |
 | LAPI | Inmunoglobulina G | Inmunoglobulina G ( IgG ) | 0.883 | 407 |
 | LAPI | Inmunoglobulina M | Inmunoglobulina M ( IgM ) | 0.883 | 407 |
-| LAPI | Telerradiografía de Torax | RX Telerradiografía de Tórax | 0.883 | 409 |
+| LAPI | Telerradiografía de Torax | RX Telerradiografía de Tórax | 0.883 | 553 |
 | LAPI | Atlas Axis | Rx Atlas Axis | 0.883 | 604 |
 | LAPI | Calcaneo Bilateral | Rx Calcaneo Bilateral | 0.883 | 630 |
 | LAPI | Calcaneo Unilateral | Rx Calcaneo Unilateral | 0.883 | 488 |
@@ -237,18 +212,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Labbe | Ac. Anti - Brucella IgG | Ac. Anti - Brucella IgG, IgM | 0.912 | 1265 |
 | Labbe | Alcohol etílico en orina | Alcohol Etílico en Orina Ocasional | 0.912 | 326 |
 | Labbe | Química sanguínea de 4 elementos | Química Sanguínea (4) | 0.912 | 355 |
-| Polanco | Ac. Anti - Hepatitis D | AC ANTI-HEPATITIS D (DELTA) | 0.912 | 10000.8 |
-| Polanco | Ac. Anti - Descarboxilasa Ac. Glutámico | AC. ANTI-DESCARBOXILASA DE AC. GLUTAMICO (ANTI-GAD) | 0.912 | 11858.4 |
-| Polanco | Ac. Anti - Toxocara canis IgG | AC ANTI-TOXOCARA CANIS | 0.912 | 4287.6 |
-| Polanco | Ac. Anti - Varicela IgG | AC. ANTI VARICELA ZOSTER IGG | 0.912 | 2170.8 |
-| Polanco | Ac. Anti - Varicela IgM | AC. ANTI VARICELA ZOSTER IGM | 0.912 | 1403.1 |
-| Polanco | Azúcares Reductores en Heces | AZUCARES REDUCTORES EN HECES FECALES | 0.912 | 310.5 |
-| Polanco | Factor V (Leiden) | FACTOR V (MUTACION LEIDEN) | 0.912 | 9949.5 |
-| Polanco | Carga Viral para Hepatitis C | HEPATITIS C POR PCR (CARGA VIRAL) | 0.912 | 19032.3 |
-| Polanco | Química Sanguínea (5) | QUIMICA SANGUINEA DE 5 ELEMENTOS | 0.912 | 1058.4 |
-| Polanco | Cubito y Radio Bilateral (Antebrazo) | RX CUBITO Y RADIO BILATERAL | 0.912 | 1480.5 |
-| Polanco | Tiempo de Tromboplastina Parcial (TTP) | Tiempo de tromboplastina parcial activada | 0.912 | 247.25 |
-| Polanco | Vitamina E (Alfa Tocoferol) | VITAMINA E (TOCOFEROL) | 0.912 | 5244.3 |
 | Chopo | Cultivo de Exudado Vaginal | CULTIVO DE LISTERIA EN EXUDADO VAGINAL | 0.912 | 208.8 |
 | Chopo | Helicobacter Pylori en Heces | DIAGNÓSTICO DE HELICOBACTER PYLORI EN HECES | 0.912 | 2034.91 |
 | Chopo | Cultivo para Vibrio Cholerae | CULTIVO DE VIBRIO CHOLERAE (CÓLERA) | 0.912 | 393.3 |
@@ -283,7 +246,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | LAPI | Química sanguínea de 4 elementos | Química Sanguínea (4) | 0.912 | 348 |
 | LAPI | Química Sanguínea (5) | Química Sanguínea 5 Elementos | 0.912 | 425 |
 | LAPI | Abdomen de Pie y Decubito | RX Abdomen de Pie y Decúbito | 0.912 | 654 |
-| LAPI | Mano 1 Proyección | RX Mano 1 Proyección | 0.912 | 386 |
+| LAPI | Mano 1 Proyección | RX Mano 1 Proyección | 0.912 | 524 |
 | LAPI | Pelvis Ap y Rana | RX Pelvis Ap y Rana | 0.912 | 719 |
 | LAPI | Cadera Ap. y Oblicua | Rx Cadera Ap. y Oblicua | 0.912 | 719 |
 | LAPI | Cráneo Hirtz (Base de Craneo) | Rx Cráneo Hirtz (Base de Cráneo) | 0.912 | 488 |
@@ -322,27 +285,15 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Tiroxina Unida a Globulina | TIROXINA UNIDA A LA GLOBULINA (TBG) | 0.912 | 3093 |
 | OLAB | TGP (Transaminasa Glutámico Pirúvica) | TRANSAMINASA GLUTÁMICO PIRÚVICA | 0.912 | 284 |
 | Labbe | Ac. Anti - Fosfolipasa A2 (PLA2R) | Ac. Anti - Fosfolipasa A2 Receptor (PLA2R) | 0.93 | 5718 |
-| Polanco | Ac. Anti - Péptido Cíclico Citrulinado | Ac Anti-Péptido cíclico citrulinado (CCP) | 0.93 | 2599.2 |
-| Polanco | Curva de tolerancia 2 horas | CURVA DE TOLERANCIA A LA GLUCOSA 2 HORAS | 0.93 | 1460.7 |
-| Polanco | Curva de tolerancia 5 horas | CURVA DE TOLERANCIA A LA GLUCOSA 5 HORAS | 0.93 | 1648.8 |
-| Polanco | Glucosa 6 Fosfato Deshidrogenasa | GLUCOSA 6 FOSFATO DESHIDROGENASA CUANTITATIVA | 0.93 | 5630.4 |
-| Polanco | Antígeno Prostático Específico (PSA Total) | Antígeno prostático específico total | 0.93 | 339.25 |
-| Polanco | Proteína epididimal humana 4 (HE4) | PROTEINA EPIDIDIMAL HUMANA 4 | 0.93 | 8210.7 |
-| Polanco | Química Sanguínea 45 Elementos | Química sanguínea de 45 elementos (Q45) | 0.93 | 2265.3 |
-| Polanco | Química Sanguínea de 3 Elementos | Química sanguínea de 3 elementos (cardio) | 0.93 | 791.1 |
-| Polanco | Senos Paranasales 1 Proyección | RX SENOS PARANASALES (1 PROYECCION) | 0.93 | 1519.2 |
-| Polanco | Senos Paranasales 2 Proyecciones | RX SENOS PARANASALES (2 PROYECCIONES) | 0.93 | 1592.1 |
-| Polanco | Senos Paranasales 3 Proyecciones | RX SENOS PARANASALES (3 PROYECCIONES) | 0.93 | 1304.1 |
-| Polanco | TGO (Transaminasa Glutámico Oxalacética) | Transaminasa glutámico oxalacética (TGO-AST) | 0.93 | 724.5 |
-| Polanco | TGP (Transaminasa Glutámico Pirúvica) | Transaminasa glutámico pirúvica (TGP/ALT) | 0.93 | 692.1 |
 | Chopo | Relación albumina/creatinina en orina aislada | RELACIÓN ALBÚMINA CREATININA EN ORINA | 0.93 | 1123.19 |
 | Chopo | Curva de tolerancia 2 horas | CURVA DE TOLERANCIA A LA GLUCOSA DE 2 HORAS | 0.93 | 621.4 |
 | Chopo | Química Sanguínea 35 Elementos | SUPER QUIMICA DE 35 ELEMENTOS EN SUERO | 0.93 | 982.8 |
 | Chopo | Senos Paranasales 3 Proyecciones | RX DE SENOS PARANASALES 3 PROYECCIONES | 0.93 | 641.55 |
 | Chopo | Antígeno Prostático Específico (PSA Total) | ANTÍGENO PROSTÁTICO ESPECÍFICO TOTAL EN SUERO | 0.93 | 324.35 |
 | Chopo | Senos Paranasales 1 Proyección | RX DE SENOS PARANASALES 1 PROYECCIÓN | 0.93 | 748.15 |
-| Chopo | Antígeno Superficie Hepatitis B | AC ANTÍGENO DE SUPERFICIE DE HEPATITIS B EN SUERO | 0.93 | 1505.7 |
+| Chopo | Antígeno Superficie Hepatitis B | CONFIRMATORIA ANTIGENO DE SUPERFICIE HEPATITIS B | 0.93 | 800.1 |
 | Chopo | Antigeno e Virus Hepatitis B (HBeAg) | ANTÍGENO E DE HEPATITIS B EN SUERO | 0.93 | 384.3 |
+| Chopo | Proteína a Asociada a Embarazo (papp-A) | PROTEINA PLASMATICA ASOCIADA AL EMBARAZO (PAPP-A) | 0.93 | 657 |
 | Salud Digna | Ac. Anti - Brucella ( Rosa de Bengala ) | AC. ANTI-BRUCELLA SSP -ROSA DE BENGALA- | 0.93 | 187 |
 | Salud Digna | Ac. Anti-Escleroderma (Scl-70) | AC. ANTI-ESCLERODERMA (SCL-70) IGG | 0.93 | 374 |
 | Salud Digna | Ac. Anti - Mycoplasma pneumoniae IgG, IgM | ANTICUERPOS ANTI MYCOPLASMA PNEUMONIAE IGM | 0.93 | 553 |
@@ -365,9 +316,8 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Curva de tolerancia 2 horas | CURVA DE TOLERANCIA A LA GLUCOSA DE 2 HORAS | 0.93 | 470 |
 | OLAB | Curva de tolerancia 5 horas | CURVA DE TOLERANCIA A LA GLUCOSA DE 5 HORAS | 0.93 | 604 |
 | OLAB | Glucosa 6 Fosfato Deshidrogenasa | GLUCOSA 6 FOSFATO DESHIDROGENASA (CUALITATIVA) | 0.93 | 559 |
-| Polanco | Ac. Anti - Cardiolipinas IgG e IgM | AC ANTI-CARDIOLIPINAS IGG E IGM (AC. ANTI-FOSFOLIPIDOS) | 0.942 | 2989.8 |
-| Polanco | Ac. Anti - Parotiditis IgG e IgM | AC ANTI-PAROTIDITIS IGG E IGM (MUMPS) | 0.942 | 2992.5 |
 | Chopo | Vitamina D (1,25-dihidroxicolecalciferol) | 1, 25 DIHIDROXI VITAMINA D (CALCITRIOL) | 0.942 | 3427.2 |
+| Salud Digna | Ac. Anti - Transglutaminasa IgG e IgA | AC ANTI TRANSGLUTAMINASA TISULAR IGG E IGA | 0.942 | 906 |
 | LAPI | Pie 2 Proy. (Ap y Lat.) | RX Pie 2 Proy. (Ap y Lat) | 0.942 | 473 |
 | LAPI | Pierna Ap Lateral (Tibia y Perone) | Rx Pierna Ap Lateral (Tibia y Perone) | 0.942 | 485 |
 | OLAB | Ac. Anti - Hepatitis B Core (IgM) | AC. ANTI-HEPATITIS B CORE IgM (Anti- HBc IgM) | 0.942 | 1208 |
@@ -389,28 +339,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Labbe | CA 72-4 (Colon) | CA 72-4 | 1 | 1329 |
 | Labbe | Deshidrogenasa Láctica (DHL) | Deshidrogenasa Láctica | 1 | 174 |
 | Labbe | LH (Hormona Luteinizante) | L. H. ( Hormona Luteinizante ) | 1 | 363 |
-| Polanco | Ac. Anti - Cardiolipinas IgA | AC ANTI CARDIOLIPINA IGA | 1 | 1747.8 |
-| Polanco | Ac. Anti - Receptor de Acetilcolina | AC ANTI-RECEPTORES DE ACETILCOLINA | 1 | 5577.3 |
-| Polanco | Ac. Anti - Cardiolipinas IgG | Ac. Anti-Cardiolipina IgG | 1 | 1651.5 |
-| Polanco | Ac. Anti-Herpes I IgG | Ac. Anti-Herpes I IgM | 1 | 1782.9 |
-| Polanco | Ac. Anti - Receptor de TSH (Ac.TR) | AC ANTI-RECEPTOR DE TSH | 1 | 7981.2 |
-| Polanco | Actividad de Renina Plasmatica (APR) | ACTIVIDAD DE RENINA PLASMATICA | 1 | 6072.3 |
-| Polanco | Peptido Cerebral Natriuretico (NT Pro-BNP) | Péptido natriurético cerebral | 1 | 4427.1 |
-| Polanco | CA-125 (Marcador Tumoral Ovario) | CA 125 | 1 | 3193.2 |
-| Polanco | CA 15-3 (Marcador Tumoral Mama) | CA 15-3 | 1 | 4438.8 |
-| Polanco | CA 72-4 (Colon) | CA 72-4 | 1 | 9774.9 |
-| Polanco | Cadenas Kappa y Lambda (libres) en Orina | CADENAS KAPPA Y LAMBDA EN ORINA | 1 | 7298.1 |
-| Polanco | Citológia de Líquido | CITOLOGIA DE LIQUIDOS | 1 | 1403.1 |
-| Polanco | Cortisol en orina de 24 hrs. (Libre) | CORTISOL EN ORINA DE 24 HRS | 1 | 2909.7 |
-| Polanco | Coproporfirinas en orina | COPROPORFIRINA EN ORINA | 1 | 1577.7 |
-| Polanco | Cultivo de Hongos ( Sabouraud ) | CULTIVO DE HONGOS. | 1 | 862.2 |
-| Polanco | Electroforesis de Proteina en Orina | ELECTROFORESIS DE PROTEINAS EN ORINA | 1 | 6210 |
-| Polanco | Inmunoglobulina A ( IgA ) | Inmunoglobulina A | 1 | 782.1 |
-| Polanco | Inmunoglobulina D ( IgD ) | INMUNOGLOBULINA D | 1 | 2934.9 |
-| Polanco | Proteína A (PAPP) | PROTEINA A | 1 | 2222.1 |
-| Polanco | Proteína C Reactiva (PCR) | Proteína C reactiva | 1 | 478.4 |
-| Polanco | Carga Viral para Citomegalovirus (PCR) | CITOMEGALOVIRUS CARGA VIRAL | 1 | 7592.4 |
-| Polanco | Velocidad de Sedimentación Globular (VSG) | Velocidad de sedimentación globular | 1 | 221.95 |
 | Chopo | Deshidrogenasa Láctica (DHL) | DESHIDROGENASA LÁCTICA EN SUERO | 1 | 238.51 |
 | Chopo | Esteres de Colesterol | ÉSTER DE COLESTEROL EN SUERO | 1 | 5409 |
 | Chopo | Lísis de Euglobulina | LISIS DE EUGLOBULINAS DEL PLASMA | 1 | 127.8 |
@@ -422,6 +350,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Chopo | Alfa-Fetoproteína (marcador Prenatal) | ALFA-FETOPROTEINA EN SUERO | 1 | 1363.5 |
 | Chopo | Protoporfirina de Zinc | ZINC PROTOPORFIRINAS EN SANGRE | 1 | 158.4 |
 | Chopo | Ácido valproico (valproato) | ACIDO VALPROICO EN SUERO | 1 | 774.9 |
+| Chopo | Cyfra 21.1 (Marcador Tumoral) | CYFRA 21.1 | 1 | 1119.6 |
 | Salud Digna | Ac. Anti - Receptor de TSH (Ac.TR) | AC. ANTI-RECEPTOR DE LA TSH | 1 | 1168 |
 | Salud Digna | Ácido valproico (valproato) | ACIDO VALPROICO | 1 | 337 |
 | Salud Digna | Antitrombina III (Funcional) | ANTI TROMBINA III | 1 | 628 |
@@ -447,18 +376,17 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Salud Digna | T4 libre (tiroxina libre) | T4 LIBRE | 1 | 147 |
 | Salud Digna | T4 total (tiroxina) | T4 TOTAL | 1 | 198 |
 | Salud Digna | TSH (Hormona Estimulante de Tiroides) | TSH | 1 | 171 |
-| Salud Digna | Vitamina D (1,25-dihidroxicolecalciferol) | VITAMINA D-(1,25 DIHIDROXI) | 1 | 1666 |
 | LAPI | Ac. Anti - Chagas IgG (Trypanosoma cruzi) | Ac. Anti - Chagas IgG | 1 | 2370 |
 | LAPI | Ac. Anti-Herpes I IgG | Ac. Anti - Herpes I IgM | 1 | 534 |
 | LAPI | Ácido valproico (valproato) | Acido Valproico | 1 | 466 |
-| LAPI | Antígeno Prostático Específico (PSA Total) | Antígeno Prostático Específico | 1 | 233 |
+| LAPI | Antígeno Prostático Específico (PSA Total) | Antígeno Prostático Específico | 1 | 281 |
 | LAPI | CA 72-4 (Colon) | CA 72-4 | 1 | 1303 |
 | LAPI | Deshidrogenasa Láctica (DHL) | Deshidrogenasa Láctica | 1 | 171 |
 | LAPI | LH (Hormona Luteinizante) | L. H. (Hormona Luteinizante) | 1 | 356 |
 | LAPI | Proteína C Reactiva (PCR) | Proteína C. Reactiva | 1 | 419 |
-| LAPI | TSH (Hormona Estimulante de Tiroides) | TSH (H. Estimulante de Tiroides) | 1 | 89 |
+| LAPI | TSH (Hormona Estimulante de Tiroides) | TSH (H. Estimulante de Tiroides) | 1 | 189 |
 | LAPI | Tiempo de Tromboplastina Parcial (TTP) | Tiempo de Tromboplastina Parcial | 1 | 199 |
-| LAPI | Velocidad de Sedimentación Globular (VSG) | Velocidad de Sedimentación Globular | 1 | 89 |
+| LAPI | Velocidad de Sedimentación Globular (VSG) | Velocidad de Sedimentación Globular | 1 | 112 |
 | OLAB | Ac. Anti - Brucella ( Rosa de Bengala ) | AC. ANTI BRUCELLA | 1 | 479 |
 | OLAB | Ac. Anti - DNA de doble cadena (Nativo) | AC. ANTI-DNA DOBLE CADENA EN SUERO | 1 | 1039 |
 | OLAB | Ac. Anti-Herpes I IgG | AC. ANTI HERPES I IGM | 1 | 746 |
@@ -486,38 +414,37 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Tiempo de Tromboplastina Parcial (TTP) | TIEMPO PARCIAL DE TROMBOPLASTINA | 1 | 435 |
 | OLAB | Velocidad de Sedimentación Globular (VSG) | VELOCIDAD DE SEDIMENTACIÓN GLOBULAR | 1 | 284 |
 
-## Cambios de precio detectados: 31
+## Cambios de precio detectados: 30
 
 | Estudio | Lab | Publicado | Escaneado | Δ |
 |---|---|---:|---:|---:|
-| Biometría Hemática | LAPI | 243 | 179 | -26.3% |
-| Química Sanguínea 6 Elementos | LAPI | 465 | 342 | -26.5% |
-| Química Sanguínea 35 Elementos | LAPI | 1100 | 814 | -26% |
-| Hemoglobina Glicosilada (HbA1c) | OLAB | 259 | 459 | 77.2% |
-| Perfil de Lípidos | LAPI | 482 | 355 | -26.3% |
-| Insulina Basal | LAPI | 314 | 231 | -26.4% |
-| Perfil Tiroideo | Polanco | 1190.25 | 2645 | 122.2% |
-| Examen General de Orina (EGO) | LAPI | 138 | 89 | -35.5% |
-| Antígeno Prostático Específico (PSA Total) | LAPI | 281 | 233 | -17.1% |
-| Perfil Ginecológico | LAPI | 1565 | 1160 | -25.9% |
-| Urocultivo | LAPI | 422 | 311 | -26.3% |
-| Electrocardiograma en Reposo | LAPI | 473 | 412 | -12.9% |
-| Electrocardiograma en Reposo | OLAB | 209 | 339 | 62.2% |
-| Perfil Básico | LAPI | 843 | 698 | -17.2% |
-| Velocidad de Sedimentación Globular (VSG) | LAPI | 112 | 89 | -20.5% |
-| Creatinina Sérica | LAPI | 138 | 89 | -35.5% |
-| Testosterona Total | LAPI | 380 | 279 | -26.6% |
-| Cortisol Sérico | LAPI | 390 | 289 | -25.9% |
-| TSH (Hormona Estimulante de Tiroides) | LAPI | 189 | 89 | -52.9% |
-| Cultivo de Exudado Vaginal | LAPI | 367 | 271 | -26.2% |
-| Cultivo de Exudado Faríngeo | LAPI | 306 | 225 | -26.5% |
-| Hormona Antimulleriana | LAPI | 1290 | 1398 | 8.4% |
-| Androstenediona | LAPI | 394 | 341 | -13.5% |
-| Antígeno Prostático Libre | LAPI | 469 | 89 | -81% |
-| Coprológico | LAPI | 348 | 257 | -26.1% |
-| Dehidroepiandrosterona (DHEA) | LAPI | 328 | 285 | -13.1% |
-| Mano 1 Proyección | LAPI | 524 | 386 | -26.3% |
-| Perfil Tiroideo Autoinmune | Polanco | 2667.97 | 5929 | 122.2% |
-| Resistencia a la insulina | LAPI | 440 | 324 | -26.4% |
-| Telerradiografía de Torax | LAPI | 553 | 409 | -26% |
-| Testosterona libre | LAPI | 351 | 303 | -13.7% |
+| Biometría Hemática | LAPI | 179 | 243 | 35.8% |
+| Química Sanguínea 6 Elementos | LAPI | 342 | 465 | 36% |
+| Química Sanguínea 35 Elementos | LAPI | 814 | 1100 | 35.1% |
+| Perfil de Lípidos | LAPI | 355 | 482 | 35.8% |
+| Insulina Basal | LAPI | 231 | 314 | 35.9% |
+| Examen General de Orina (EGO) | LAPI | 89 | 138 | 55.1% |
+| Antígeno Prostático Específico (PSA Total) | LAPI | 233 | 281 | 20.6% |
+| Perfil Ginecológico | LAPI | 1160 | 1565 | 34.9% |
+| Urocultivo | LAPI | 311 | 422 | 35.7% |
+| Electrocardiograma en Reposo | LAPI | 412 | 473 | 14.8% |
+| Perfil Básico | LAPI | 698 | 843 | 20.8% |
+| Velocidad de Sedimentación Globular (VSG) | LAPI | 89 | 112 | 25.8% |
+| Creatinina Sérica | LAPI | 89 | 138 | 55.1% |
+| Testosterona Total | LAPI | 279 | 380 | 36.2% |
+| Cortisol Sérico | LAPI | 289 | 390 | 34.9% |
+| TSH (Hormona Estimulante de Tiroides) | LAPI | 89 | 189 | 112.4% |
+| Cultivo de Exudado Vaginal | LAPI | 271 | 367 | 35.4% |
+| Cultivo de Exudado Faríngeo | LAPI | 225 | 306 | 36% |
+| Antígeno Superficie Hepatitis B | Chopo | 1505.7 | 800.1 | -46.9% |
+| Hormona Antimulleriana | LAPI | 1398 | 1290 | -7.7% |
+| Androstenediona | LAPI | 341 | 394 | 15.5% |
+| Antígeno Prostático Libre | LAPI | 89 | 469 | 427% |
+| Cariotipo Alta Resolución | Salud Digna | 5141 | 7100 | 38.1% |
+| Coprológico | LAPI | 257 | 348 | 35.4% |
+| Dehidroepiandrosterona (DHEA) | LAPI | 285 | 328 | 15.1% |
+| Helicobacter Pylori (PCR) | Chopo | 2651.4 | 453.59 | -82.9% |
+| Mano 1 Proyección | LAPI | 386 | 524 | 35.8% |
+| Resistencia a la insulina | LAPI | 324 | 440 | 35.8% |
+| Telerradiografía de Torax | LAPI | 409 | 553 | 35.2% |
+| Testosterona libre | LAPI | 303 | 351 | 15.8% |

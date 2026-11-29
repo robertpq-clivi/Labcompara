@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-15T19:30:58.538Z",
+  "generado": "2026-11-29T21:21:29.489Z",
   "crudo": {
     "Benavides": {
       "Ozempic": [
@@ -22,18 +22,25 @@
       ],
       "Mounjaro": [
         {
-          "titulo": "15 mg Tirzepatida/0.6 ml Solución Inyectable",
-          "detalle": "mounjaro 15 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
+          "titulo": "5 mg Tirzepatida/0.6 ml Solución",
+          "detalle": "mounjaro 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 9688,
-          "url": "https://www.benavides.com.mx/mounjaro-15-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
+          "precio": 5969,
+          "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
         },
         {
-          "titulo": "2.5 mg Tirzepatida/0.6 ml Solución",
-          "detalle": "mounjaro 2 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
+          "titulo": "12.5 mg Tirzepatida/0.6 ml Solución Inyectable",
+          "detalle": "mounjaro 12 5 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 5867,
-          "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
+          "precio": 9688,
+          "url": "https://www.benavides.com.mx/mounjaro-12-5-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
+        },
+        {
+          "titulo": "2.5 mg/0.5 ml Tirzepatida Solución Inyectable",
+          "detalle": "mounjaro 2 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
+          "marca": "Mounjaro",
+          "precio": 1792,
+          "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
         },
         {
           "titulo": "10 mg Tirzepatida/0.6 ml Solución Inyectable",
@@ -57,32 +64,18 @@
           "url": "https://www.benavides.com.mx/mounjaro-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
         },
         {
-          "titulo": "5 mg Tirzepatida/0.6 ml Solución",
-          "detalle": "mounjaro 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
-          "marca": "Mounjaro",
-          "precio": 5969,
-          "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "12.5 mg Tirzepatida/0.6 ml Solución Inyectable",
-          "detalle": "mounjaro 12 5 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
+          "titulo": "15 mg Tirzepatida/0.6 ml Solución Inyectable",
+          "detalle": "mounjaro 15 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
           "marca": "Mounjaro",
           "precio": 9688,
-          "url": "https://www.benavides.com.mx/mounjaro-12-5-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
+          "url": "https://www.benavides.com.mx/mounjaro-15-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
         },
         {
-          "titulo": "2.5 mg/0.5 ml Tirzepatida Solución Inyectable",
-          "detalle": "mounjaro 2 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
+          "titulo": "2.5 mg Tirzepatida/0.6 ml Solución",
+          "detalle": "mounjaro 2 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 1792,
-          "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
-        },
-        {
-          "titulo": "5.5 mg Orforglipron",
-          "detalle": "foundayz 5 5 mg orforglipron 30 tabletas",
-          "marca": "Foundayz",
-          "precio": 4448,
-          "url": "https://www.benavides.com.mx/foundayz-5-5-mg-orforglipron-30-tabletas"
+          "precio": 5867,
+          "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
         },
         {
           "titulo": "9 mg Orforglipron",
@@ -90,6 +83,13 @@
           "marca": "Foundayz",
           "precio": 5287,
           "url": "https://www.benavides.com.mx/foundayz-9-mg-orforglipron-30-tabletas"
+        },
+        {
+          "titulo": "5.5 mg Orforglipron",
+          "detalle": "foundayz 5 5 mg orforglipron 30 tabletas",
+          "marca": "Foundayz",
+          "precio": 4448,
+          "url": "https://www.benavides.com.mx/foundayz-5-5-mg-orforglipron-30-tabletas"
         },
         {
           "titulo": "0.8 mg Orforglipron",
@@ -108,6 +108,22 @@
       ],
       "Wegovy": [
         {
+          "titulo": "4 mg Semaglutida",
+          "detalle": "wegovy 4 mg semaglutida 30 tabletas",
+          "activos": "Semaglutida",
+          "marca": "Wegovy",
+          "precio": 4099,
+          "url": "https://www.benavides.com.mx/wegovy-4-mg-semaglutida-30-tabletas"
+        },
+        {
+          "titulo": "9 mg Semaglutida",
+          "detalle": "wegovy 9 mg semaglutida 30 tabletas",
+          "activos": "Semaglutida",
+          "marca": "Wegovy",
+          "precio": 5600,
+          "url": "https://www.benavides.com.mx/wegovy-9-mg-semaglutida-30-tabletas"
+        },
+        {
           "titulo": "1.7 mg Semaglutida Solución Inyectable",
           "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada",
           "activos": "Semaglutida",
@@ -116,19 +132,19 @@
           "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
         },
         {
-          "titulo": "4 mg Semaglutida",
-          "detalle": "wegovy 4 mg semaglutida 30 tabletas",
+          "titulo": "25 mg Semaglutida",
+          "detalle": "wegovy 25 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 4380,
-          "url": "https://www.benavides.com.mx/wegovy-4-mg-semaglutida-30-tabletas"
+          "precio": 8455,
+          "url": "https://www.benavides.com.mx/wegovy-25-mg-semaglutida-30-tabletas"
         },
         {
           "titulo": "1.5 mg Semaglutida",
           "detalle": "wegovy 1 5 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 3640,
+          "precio": 3348,
           "url": "https://www.benavides.com.mx/wegovy-1-5-mg-semaglutida-30-tabletas"
         },
         {
@@ -162,22 +178,6 @@
           "marca": "Wegovy",
           "precio": 3177,
           "url": "https://www.benavides.com.mx/wegovy-0-25-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
-        },
-        {
-          "titulo": "1 mg Semaglutida",
-          "detalle": "ozempic 1 mg semaglutida 1 jeringa prellenada",
-          "activos": "Semaglutida",
-          "marca": "Ozempic",
-          "precio": 5485,
-          "url": "https://www.benavides.com.mx/ozempic-1-mg-semaglutida-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "1.34 mg/ml Semaglutida Solución Inyectable",
-          "detalle": "ozempic 134 mgml semaglutida solucion inyectable 1 pluma precargada",
-          "activos": "Semaglutida",
-          "marca": "Ozempic",
-          "precio": 4004,
-          "url": "https://www.benavides.com.mx/ozempic-134-mgml-semaglutida-solucion-inyectable-1-pluma-precargada"
         }
       ],
       "Rybelsus": [
@@ -216,18 +216,18 @@
       ],
       "Foundayz": [
         {
-          "titulo": "0.8 mg Orforglipron",
-          "detalle": "foundayz 0 8 mg orforglipron 30 tabletas",
-          "marca": "Foundayz",
-          "precio": 3500,
-          "url": "https://www.benavides.com.mx/foundayz-0-8-mg-orforglipron-30-tabletas"
-        },
-        {
           "titulo": "5.5 mg Orforglipron",
           "detalle": "foundayz 5 5 mg orforglipron 30 tabletas",
           "marca": "Foundayz",
           "precio": 4448,
           "url": "https://www.benavides.com.mx/foundayz-5-5-mg-orforglipron-30-tabletas"
+        },
+        {
+          "titulo": "0.8 mg Orforglipron",
+          "detalle": "foundayz 0 8 mg orforglipron 30 tabletas",
+          "marca": "Foundayz",
+          "precio": 3500,
+          "url": "https://www.benavides.com.mx/foundayz-0-8-mg-orforglipron-30-tabletas"
         },
         {
           "titulo": "9 mg Orforglipron",
@@ -258,27 +258,6 @@
           "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
         },
         {
-          "titulo": "5 mg Tirzepatida/0.6 ml Solución",
-          "detalle": "mounjaro 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
-          "marca": "Mounjaro",
-          "precio": 5969,
-          "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "12.5 mg Tirzepatida/0.6 ml Solución Inyectable",
-          "detalle": "mounjaro 12 5 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
-          "marca": "Mounjaro",
-          "precio": 9688,
-          "url": "https://www.benavides.com.mx/mounjaro-12-5-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "2.5 mg/0.5 ml Tirzepatida Solución Inyectable",
-          "detalle": "mounjaro 2 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
-          "marca": "Mounjaro",
-          "precio": 1792,
-          "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
-        },
-        {
           "titulo": "10 mg Tirzepatida/0.6 ml Solución Inyectable",
           "detalle": "mounjaro 10 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
           "marca": "Mounjaro",
@@ -298,9 +277,46 @@
           "marca": "Mounjaro",
           "precio": 1792,
           "url": "https://www.benavides.com.mx/mounjaro-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
+        },
+        {
+          "titulo": "5 mg Tirzepatida/0.6 ml Solución",
+          "detalle": "mounjaro 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
+          "marca": "Mounjaro",
+          "precio": 5969,
+          "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
+        },
+        {
+          "titulo": "12.5 mg Tirzepatida/0.6 ml Solución Inyectable",
+          "detalle": "mounjaro 12 5 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
+          "marca": "Mounjaro",
+          "precio": 9688,
+          "url": "https://www.benavides.com.mx/mounjaro-12-5-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
+        },
+        {
+          "titulo": "2.5 mg/0.5 ml Tirzepatida Solución Inyectable",
+          "detalle": "mounjaro 2 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
+          "marca": "Mounjaro",
+          "precio": 1792,
+          "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
         }
       ],
       "Wegovy tableta": [
+        {
+          "titulo": "4 mg Semaglutida",
+          "detalle": "wegovy 4 mg semaglutida 30 tabletas",
+          "activos": "Semaglutida",
+          "marca": "Wegovy",
+          "precio": 4099,
+          "url": "https://www.benavides.com.mx/wegovy-4-mg-semaglutida-30-tabletas"
+        },
+        {
+          "titulo": "9 mg Semaglutida",
+          "detalle": "wegovy 9 mg semaglutida 30 tabletas",
+          "activos": "Semaglutida",
+          "marca": "Wegovy",
+          "precio": 5600,
+          "url": "https://www.benavides.com.mx/wegovy-9-mg-semaglutida-30-tabletas"
+        },
         {
           "titulo": "1.7 mg Semaglutida Solución Inyectable",
           "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada",
@@ -310,19 +326,19 @@
           "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
         },
         {
-          "titulo": "4 mg Semaglutida",
-          "detalle": "wegovy 4 mg semaglutida 30 tabletas",
+          "titulo": "25 mg Semaglutida",
+          "detalle": "wegovy 25 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 4380,
-          "url": "https://www.benavides.com.mx/wegovy-4-mg-semaglutida-30-tabletas"
+          "precio": 8455,
+          "url": "https://www.benavides.com.mx/wegovy-25-mg-semaglutida-30-tabletas"
         },
         {
           "titulo": "1.5 mg Semaglutida",
           "detalle": "wegovy 1 5 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 3640,
+          "precio": 3348,
           "url": "https://www.benavides.com.mx/wegovy-1-5-mg-semaglutida-30-tabletas"
         },
         {
@@ -356,22 +372,6 @@
           "marca": "Wegovy",
           "precio": 3177,
           "url": "https://www.benavides.com.mx/wegovy-0-25-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
-        },
-        {
-          "titulo": "1 mg Semaglutida",
-          "detalle": "ozempic 1 mg semaglutida 1 jeringa prellenada",
-          "activos": "Semaglutida",
-          "marca": "Ozempic",
-          "precio": 5485,
-          "url": "https://www.benavides.com.mx/ozempic-1-mg-semaglutida-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "1.34 mg/ml Semaglutida Solución Inyectable",
-          "detalle": "ozempic 134 mgml semaglutida solucion inyectable 1 pluma precargada",
-          "activos": "Semaglutida",
-          "marca": "Ozempic",
-          "precio": 4004,
-          "url": "https://www.benavides.com.mx/ozempic-134-mgml-semaglutida-solucion-inyectable-1-pluma-precargada"
         }
       ]
     },
@@ -410,14 +410,14 @@
           "url": "https://www.fahorro.com/mounjaro-5-mg-0-5-ml.html"
         },
         {
-          "titulo": "Mounjaro 2.5 mg/0.5 ml 1 Frasco",
-          "precio": 1694,
-          "url": "https://www.fahorro.com/mounjaro-2-5-mg-0-5-ml.html"
-        },
-        {
           "titulo": "Mounjaro Kwikpen 5Mg/0.6Ml 3 ml",
           "precio": 6075,
           "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html"
+        },
+        {
+          "titulo": "Mounjaro 2.5 mg/0.5 ml 1 Frasco",
+          "precio": 1694,
+          "url": "https://www.fahorro.com/mounjaro-2-5-mg-0-5-ml.html"
         },
         {
           "titulo": "Mounjaro Kwikpen 7.5Mg/0.6Ml 3 ml",
@@ -432,14 +432,19 @@
       ],
       "Wegovy": [
         {
-          "titulo": "Wegovy Tabletas 4 mg 30 Tabs",
-          "precio": 4100,
-          "url": "https://www.fahorro.com/wegovy-pill-4-mg-30-tabs.html"
-        },
-        {
           "titulo": "WEGOVY FlexTouch 1.5ml (0.5mg) 1 Pluma",
           "precio": 2900,
           "url": "https://www.fahorro.com/wegovy-flextouch-1-5ml-0-5mg-1-pluma.html"
+        },
+        {
+          "titulo": "Wegovy Tabletas 4 mg 30 Tabs",
+          "precio": 3075,
+          "url": "https://www.fahorro.com/wegovy-pill-4-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Wegovy Tabletas 9 mg 30 Tabs",
+          "precio": 3920,
+          "url": "https://www.fahorro.com/wegovy-pill-9-mg-30-tabs.html"
         },
         {
           "titulo": "WEGOVY FlexTouch 3ml (2.4mg) 1 Pluma",
@@ -463,8 +468,13 @@
         },
         {
           "titulo": "Wegovy Tabletas 1.5 mg 30 Tabs",
-          "precio": 3349,
+          "precio": 2512,
           "url": "https://www.fahorro.com/wegovy-pill-1-5-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Wegovy Tabletas 25 mg 30 Tabs",
+          "precio": 4758,
+          "url": "https://www.fahorro.com/wegovy-pill-25-mg-30-tabs.html"
         }
       ],
       "Rybelsus": [
@@ -485,21 +495,11 @@
         },
         {
           "titulo": "Rybelsus 3 mg 30 tabletas",
-          "precio": 1296,
+          "precio": 1853,
           "url": "https://www.fahorro.com/rybelsus-3-mg-30-tabletas.html"
         }
       ],
       "Foundayz": [
-        {
-          "titulo": "Foundayz 5.5 mg 30 Tabs",
-          "precio": 4459,
-          "url": "https://www.fahorro.com/foundayz-5-5-mg-30-tabs.html"
-        },
-        {
-          "titulo": "Foundayz 9.0 mg 30 Tabs",
-          "precio": 5290,
-          "url": "https://www.fahorro.com/foundayz-9-0-mg-30-tabs.html"
-        },
         {
           "titulo": "Foundayz 2.5 mg 30 Tabs",
           "precio": 4075,
@@ -509,18 +509,33 @@
           "titulo": "Foundayz 0.8 mg 30 Tabs",
           "precio": 3695,
           "url": "https://www.fahorro.com/foundayz-0-8-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Foundayz 5.5 mg 30 Tabs",
+          "precio": 4459,
+          "url": "https://www.fahorro.com/foundayz-5-5-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Foundayz 9.0 mg 30 Tabs",
+          "precio": 5290,
+          "url": "https://www.fahorro.com/foundayz-9-0-mg-30-tabs.html"
         }
       ],
       "Wegovy tableta": [
         {
-          "titulo": "Wegovy Tabletas 4 mg 30 Tabs",
-          "precio": 4100,
-          "url": "https://www.fahorro.com/wegovy-pill-4-mg-30-tabs.html"
-        },
-        {
           "titulo": "WEGOVY FlexTouch 1.5ml (0.5mg) 1 Pluma",
           "precio": 2900,
           "url": "https://www.fahorro.com/wegovy-flextouch-1-5ml-0-5mg-1-pluma.html"
+        },
+        {
+          "titulo": "Wegovy Tabletas 4 mg 30 Tabs",
+          "precio": 3075,
+          "url": "https://www.fahorro.com/wegovy-pill-4-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Wegovy Tabletas 9 mg 30 Tabs",
+          "precio": 3920,
+          "url": "https://www.fahorro.com/wegovy-pill-9-mg-30-tabs.html"
         },
         {
           "titulo": "WEGOVY FlexTouch 3ml (2.4mg) 1 Pluma",
@@ -544,8 +559,13 @@
         },
         {
           "titulo": "Wegovy Tabletas 1.5 mg 30 Tabs",
-          "precio": 3349,
+          "precio": 2512,
           "url": "https://www.fahorro.com/wegovy-pill-1-5-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Wegovy Tabletas 25 mg 30 Tabs",
+          "precio": 4758,
+          "url": "https://www.fahorro.com/wegovy-pill-25-mg-30-tabs.html"
         }
       ]
     },
@@ -553,33 +573,33 @@
       "Ozempic": [
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 3 ml.",
-          "precio": 2345,
+          "precio": 4280,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--3-ml.-1341901.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 1.5 ml.",
-          "precio": 1700,
+          "precio": 3149,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--1.5-ml.-1340883.html"
         },
         {
           "titulo": "Rybelsus 14 mg, 30 Tabletas.",
-          "precio": 1900,
+          "precio": 3335,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-14-mg--30-tabletas.-1388690.html"
         },
         {
+          "titulo": "Wegovy 1.7mg/Dosis 2.27mg/ml Solución Inyectable, 1 Pluma Precargada.",
+          "precio": 4650,
+          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-1.7mg-dosis-2.27mg-ml-solucion-inyectable--1-pluma-precargada.-1448510.html"
+        },
+        {
           "titulo": "Rybelsus Semaglutida 7 mg , 30 Tabletas.",
-          "precio": 1700,
+          "precio": 2975,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-semaglutida-7-mg-30-tabletas.-1377655.html"
         },
         {
           "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
           "precio": 4900,
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
-        },
-        {
-          "titulo": "Wegovy 1.7mg/Dosis 2.27mg/ml Solución Inyectable, 1 Pluma Precargada.",
-          "precio": 4650,
-          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-1.7mg-dosis-2.27mg-ml-solucion-inyectable--1-pluma-precargada.-1448510.html"
         },
         {
           "titulo": "Wegovy 1mg/dosis 1.34mg/ml Solución Inyectable, 1 Pluma Precargada.",
@@ -598,18 +618,38 @@
         },
         {
           "titulo": "Rybelsus 3 mg, 10 Tabletas.",
-          "precio": 355,
+          "precio": 884,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--10-tabletas.-1396021.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 30 Tabletas.",
-          "precio": 1020,
+          "precio": 1610,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--30-tabletas.-1377663.html"
+        },
+        {
+          "titulo": "Wegovy 9 mg, 30 Tabletas.",
+          "precio": 3990,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-9-mg--30-tabletas.-1490621.html"
+        },
+        {
+          "titulo": "Wegovy 25 mg, 30 Tabletas.",
+          "precio": 4650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-25-mg--30-tabletas.-1490117.html"
         },
         {
           "titulo": "Mounjaro 5mg/0.5ml Solución Inyectable, Frasco ámpula de dosis única.",
           "precio": 1350,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/mounjaro-5mg-0.5ml-solucion-inyectable--frasco-ampula-de-dosis-unica.-1447700.html"
+        },
+        {
+          "titulo": "Wegovy 1.5 mg, 30 Tabletas.",
+          "precio": 2650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-1.5-mg--30-tabletas.-1490630.html"
+        },
+        {
+          "titulo": "Wegovy 4 mg, 30 Tabletas.",
+          "precio": 3190,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-4-mg--30-tabletas.-1490591.html"
         },
         {
           "titulo": "Mounjaro KwikPen 5mg/0.6ml Solución Inyectable Pluma Precargada, 2.4 ml.",
@@ -665,7 +705,7 @@
         },
         {
           "titulo": "Mounjaro 2.5mg/0.5ml en Frasco ámpula Solución Inyectable, 1 Frasco de dosis única.",
-          "precio": 1350,
+          "precio": 990,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/mounjaro-2.5mg-0.5ml-en-frasco-ampula-solucion-inyectable--1-frasco-de-dosis-unica.-1447696.html"
         },
         {
@@ -685,7 +725,7 @@
         },
         {
           "titulo": "Rybelsus Semaglutida 7 mg , 30 Tabletas.",
-          "precio": 1700,
+          "precio": 2975,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-semaglutida-7-mg-30-tabletas.-1377655.html"
         },
         {
@@ -695,7 +735,7 @@
         },
         {
           "titulo": "Rybelsus 3 mg, 30 Tabletas.",
-          "precio": 1020,
+          "precio": 1610,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--30-tabletas.-1377663.html"
         },
         {
@@ -720,21 +760,41 @@
         },
         {
           "titulo": "Rybelsus 14 mg, 30 Tabletas.",
-          "precio": 1900,
+          "precio": 3335,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-14-mg--30-tabletas.-1388690.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 1.5 ml.",
-          "precio": 1700,
+          "precio": 3149,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--1.5-ml.-1340883.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 3 ml.",
-          "precio": 2345,
+          "precio": 4280,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--3-ml.-1341901.html"
         }
       ],
       "Wegovy": [
+        {
+          "titulo": "Wegovy 9 mg, 30 Tabletas.",
+          "precio": 3990,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-9-mg--30-tabletas.-1490621.html"
+        },
+        {
+          "titulo": "Wegovy 25 mg, 30 Tabletas.",
+          "precio": 4650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-25-mg--30-tabletas.-1490117.html"
+        },
+        {
+          "titulo": "Wegovy 1.5 mg, 30 Tabletas.",
+          "precio": 2650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-1.5-mg--30-tabletas.-1490630.html"
+        },
+        {
+          "titulo": "Wegovy 4 mg, 30 Tabletas.",
+          "precio": 3190,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-4-mg--30-tabletas.-1490591.html"
+        },
         {
           "titulo": "Wegovy 1mg/dosis 1.34mg/ml Solución Inyectable, 1 Pluma Precargada.",
           "precio": 3940,
@@ -746,14 +806,14 @@
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-0.5mg-dosis-1.34mg-ml-solucion-inyectable--1-pluma-precargada.-1447726.html"
         },
         {
-          "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
-          "precio": 4900,
-          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
-        },
-        {
           "titulo": "Wegovy 1.7mg/Dosis 2.27mg/ml Solución Inyectable, 1 Pluma Precargada.",
           "precio": 4650,
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-1.7mg-dosis-2.27mg-ml-solucion-inyectable--1-pluma-precargada.-1448510.html"
+        },
+        {
+          "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
+          "precio": 4900,
+          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
         },
         {
           "titulo": "Wegovy 0.25 mg/Dosis 0.68mg/ml Solución Inyectable, 1 Pluma Precargada.",
@@ -762,32 +822,32 @@
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 3 ml.",
-          "precio": 2345,
+          "precio": 4280,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--3-ml.-1341901.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 1.5 ml.",
-          "precio": 1700,
+          "precio": 3149,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--1.5-ml.-1340883.html"
         },
         {
           "titulo": "Rybelsus 14 mg, 30 Tabletas.",
-          "precio": 1900,
+          "precio": 3335,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-14-mg--30-tabletas.-1388690.html"
         },
         {
           "titulo": "Rybelsus Semaglutida 7 mg , 30 Tabletas.",
-          "precio": 1700,
+          "precio": 2975,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-semaglutida-7-mg-30-tabletas.-1377655.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 10 Tabletas.",
-          "precio": 355,
+          "precio": 884,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--10-tabletas.-1396021.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 30 Tabletas.",
-          "precio": 1020,
+          "precio": 1610,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--30-tabletas.-1377663.html"
         },
         {
@@ -819,43 +879,43 @@
       "Rybelsus": [
         {
           "titulo": "Rybelsus Semaglutida 7 mg , 30 Tabletas.",
-          "precio": 1700,
+          "precio": 2975,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-semaglutida-7-mg-30-tabletas.-1377655.html"
         },
         {
           "titulo": "Rybelsus 14 mg, 30 Tabletas.",
-          "precio": 1900,
+          "precio": 3335,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-14-mg--30-tabletas.-1388690.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 30 Tabletas.",
-          "precio": 1020,
+          "precio": 1610,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--30-tabletas.-1377663.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 10 Tabletas.",
-          "precio": 355,
+          "precio": 884,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--10-tabletas.-1396021.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 3 ml.",
-          "precio": 2345,
+          "precio": 4280,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--3-ml.-1341901.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 1.5 ml.",
-          "precio": 1700,
+          "precio": 3149,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--1.5-ml.-1340883.html"
-        },
-        {
-          "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
-          "precio": 4900,
-          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
         },
         {
           "titulo": "Wegovy 1.7mg/Dosis 2.27mg/ml Solución Inyectable, 1 Pluma Precargada.",
           "precio": 4650,
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-1.7mg-dosis-2.27mg-ml-solucion-inyectable--1-pluma-precargada.-1448510.html"
+        },
+        {
+          "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
+          "precio": 4900,
+          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
         },
         {
           "titulo": "Wegovy 1mg/dosis 1.34mg/ml Solución Inyectable, 1 Pluma Precargada.",
@@ -873,9 +933,29 @@
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-0.5mg-dosis-1.34mg-ml-solucion-inyectable--1-pluma-precargada.-1447726.html"
         },
         {
+          "titulo": "Wegovy 9 mg, 30 Tabletas.",
+          "precio": 3990,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-9-mg--30-tabletas.-1490621.html"
+        },
+        {
+          "titulo": "Wegovy 25 mg, 30 Tabletas.",
+          "precio": 4650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-25-mg--30-tabletas.-1490117.html"
+        },
+        {
           "titulo": "Mounjaro 5mg/0.5ml Solución Inyectable, Frasco ámpula de dosis única.",
           "precio": 1350,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/mounjaro-5mg-0.5ml-solucion-inyectable--frasco-ampula-de-dosis-unica.-1447700.html"
+        },
+        {
+          "titulo": "Wegovy 1.5 mg, 30 Tabletas.",
+          "precio": 2650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-1.5-mg--30-tabletas.-1490630.html"
+        },
+        {
+          "titulo": "Wegovy 4 mg, 30 Tabletas.",
+          "precio": 3190,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-4-mg--30-tabletas.-1490591.html"
         },
         {
           "titulo": "Mounjaro KwikPen 5mg/0.6ml Solución Inyectable Pluma Precargada, 2.4 ml.",
@@ -922,6 +1002,26 @@
       ],
       "Wegovy tableta": [
         {
+          "titulo": "Wegovy 9 mg, 30 Tabletas.",
+          "precio": 3990,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-9-mg--30-tabletas.-1490621.html"
+        },
+        {
+          "titulo": "Wegovy 25 mg, 30 Tabletas.",
+          "precio": 4650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-25-mg--30-tabletas.-1490117.html"
+        },
+        {
+          "titulo": "Wegovy 1.5 mg, 30 Tabletas.",
+          "precio": 2650,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-1.5-mg--30-tabletas.-1490630.html"
+        },
+        {
+          "titulo": "Wegovy 4 mg, 30 Tabletas.",
+          "precio": 3190,
+          "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-4-mg--30-tabletas.-1490591.html"
+        },
+        {
           "titulo": "Wegovy 1mg/dosis 1.34mg/ml Solución Inyectable, 1 Pluma Precargada.",
           "precio": 3940,
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-1mg-dosis-1.34mg-ml-solucion-inyectable--1-pluma-precargada.-1447823.html"
@@ -932,14 +1032,14 @@
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-0.5mg-dosis-1.34mg-ml-solucion-inyectable--1-pluma-precargada.-1447726.html"
         },
         {
-          "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
-          "precio": 4900,
-          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
-        },
-        {
           "titulo": "Wegovy 1.7mg/Dosis 2.27mg/ml Solución Inyectable, 1 Pluma Precargada.",
           "precio": 4650,
           "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-1.7mg-dosis-2.27mg-ml-solucion-inyectable--1-pluma-precargada.-1448510.html"
+        },
+        {
+          "titulo": "Wegovy 2.4mg/Dosis 3.2mg/ml Solución Inyectable, 1 Pluma Precargada.",
+          "precio": 4900,
+          "url": "https://www.farmaciasguadalajara.com/obesidad/antiobesidad/wegovy-2.4mg-dosis-3.2mg-ml-solucion-inyectable--1-pluma-precargada.-1448528.html"
         },
         {
           "titulo": "Wegovy 0.25 mg/Dosis 0.68mg/ml Solución Inyectable, 1 Pluma Precargada.",
@@ -948,32 +1048,32 @@
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 3 ml.",
-          "precio": 2345,
+          "precio": 4280,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--3-ml.-1341901.html"
         },
         {
           "titulo": "Ozempic 1.34mg/ml Solución Inyectable Pluma Precargada, 1.5 ml.",
-          "precio": 1700,
+          "precio": 3149,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/ozempic-1.34mg-ml-solucion-inyectable-pluma-precargada--1.5-ml.-1340883.html"
         },
         {
           "titulo": "Rybelsus 14 mg, 30 Tabletas.",
-          "precio": 1900,
+          "precio": 3335,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-14-mg--30-tabletas.-1388690.html"
         },
         {
           "titulo": "Rybelsus Semaglutida 7 mg , 30 Tabletas.",
-          "precio": 1700,
+          "precio": 2975,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-semaglutida-7-mg-30-tabletas.-1377655.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 10 Tabletas.",
-          "precio": 355,
+          "precio": 884,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--10-tabletas.-1396021.html"
         },
         {
           "titulo": "Rybelsus 3 mg, 30 Tabletas.",
-          "precio": 1020,
+          "precio": 1610,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/rybelsus-3-mg--30-tabletas.-1377663.html"
         },
         {
@@ -1093,17 +1193,17 @@
         },
         {
           "titulo": "Mounjaro 1 Solución Frasco Ámpula",
-          "detalle": "Tirzepatida 5.0 MG",
-          "marca": "Mounjaro",
-          "precio": 1672,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-1-solucion-frasco-ampula/p/000000000070008470"
-        },
-        {
-          "titulo": "Mounjaro 1 Solución Frasco Ámpula",
           "detalle": "Tirzepatida 2.5 MG",
           "marca": "Mounjaro",
           "precio": 1672,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-1-solucion-frasco-ampula/p/000000000070008459"
+        },
+        {
+          "titulo": "Mounjaro 1 Solución Frasco Ámpula",
+          "detalle": "Tirzepatida 5.0 MG",
+          "marca": "Mounjaro",
+          "precio": 1672,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-1-solucion-frasco-ampula/p/000000000070008470"
         },
         {
           "titulo": "Foundayz 30 Tabletas Caja",
@@ -1137,21 +1237,21 @@
           "titulo": "Rybelsus 30 Tabletas Caja",
           "detalle": "Semaglutida 14.0 MG",
           "marca": "Rybelsus",
-          "precio": 3800,
+          "precio": 4339,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002540"
         },
         {
           "titulo": "Rybelsus 30 Tabletas Caja",
           "detalle": "Semaglutida 3.0 MG",
           "marca": "Rybelsus",
-          "precio": 2040,
+          "precio": 2147,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002486"
         },
         {
           "titulo": "Rybelsus 30 Tabletas Caja",
           "detalle": "Semaglutida 7.0 MG",
           "marca": "Rybelsus",
-          "precio": 3400,
+          "precio": 3871,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002478"
         }
       ],
@@ -1204,35 +1304,49 @@
           "marca": "Wegovy",
           "precio": 3349,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011468"
+        },
+        {
+          "titulo": "Wegovy 30 Tabletas Caja",
+          "detalle": "Semaglutida 25.0 MG",
+          "marca": "Wegovy",
+          "precio": 8455,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011502"
+        },
+        {
+          "titulo": "Wegovy 30 Tabletas Caja",
+          "detalle": "Semaglutida 9.0 MG",
+          "marca": "Wegovy",
+          "precio": 5600,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011500"
         }
       ],
       "Rybelsus": [
         {
           "titulo": "Rybelsus 30 Tabletas Caja",
-          "detalle": "Semaglutida 3.0 MG",
+          "detalle": "Semaglutida 7.0 MG",
           "marca": "Rybelsus",
-          "precio": 2040,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002486"
+          "precio": 3871,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002478"
         },
         {
           "titulo": "Rybelsus 30 Tabletas Caja",
-          "detalle": "Semaglutida 7.0 MG",
+          "detalle": "Semaglutida 3.0 MG",
           "marca": "Rybelsus",
-          "precio": 3400,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002478"
+          "precio": 2147,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002486"
         },
         {
           "titulo": "Rybelsus 30 Tabletas Caja",
           "detalle": "Semaglutida 14.0 MG",
           "marca": "Rybelsus",
-          "precio": 3800,
+          "precio": 4339,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002540"
         },
         {
           "titulo": "Rybelsus 3 mg 10 Tabletas Caja",
           "detalle": "Semaglutida 3.0 MG",
           "marca": "Rybelsus",
-          "precio": 868,
+          "precio": 883,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-3-mg-10-tabletas-caja/p/000000000070003112"
         },
         {
@@ -1267,17 +1381,17 @@
       "Foundayz": [
         {
           "titulo": "Foundayz 30 Tabletas Caja",
-          "detalle": "Orforglipron 0.8 MG",
-          "marca": "Foundayz",
-          "precio": 3512,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/d---e---f/foundayz-30-tabletas-caja/p/000000000070011227"
-        },
-        {
-          "titulo": "Foundayz 30 Tabletas Caja",
           "detalle": "Orforglipron 2.5 MG",
           "marca": "Foundayz",
           "precio": 3940,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/d---e---f/foundayz-30-tabletas-caja/p/000000000070011228"
+        },
+        {
+          "titulo": "Foundayz 30 Tabletas Caja",
+          "detalle": "Orforglipron 0.8 MG",
+          "marca": "Foundayz",
+          "precio": 3512,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/d---e---f/foundayz-30-tabletas-caja/p/000000000070011227"
         },
         {
           "titulo": "Foundayz 30 Tabletas Caja",
@@ -1399,6 +1513,20 @@
           "marca": "Wegovy",
           "precio": 3349,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011468"
+        },
+        {
+          "titulo": "Wegovy 30 Tabletas Caja",
+          "detalle": "Semaglutida 25.0 MG",
+          "marca": "Wegovy",
+          "precio": 8455,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011502"
+        },
+        {
+          "titulo": "Wegovy 30 Tabletas Caja",
+          "detalle": "Semaglutida 9.0 MG",
+          "marca": "Wegovy",
+          "precio": 5600,
+          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011500"
         }
       ]
     }
