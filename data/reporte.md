@@ -1,32 +1,28 @@
-# Reporte de scan — 2026-12-06
+# Reporte de scan — 2026-12-14
 
-Catálogo total escaneado: **6,028 estudios** en 6 laboratorios.
+Catálogo total escaneado: **5,425 estudios** en 6 laboratorios.
 
 ## Cobertura por laboratorio
 
 | Lab | Modo | Catálogo | Confirmados | Arrastrados | Errores |
 |---|---|---:|---:|---:|---:|
-| Labbe | catalogo | 1065 | 479 | 20 | 0 |
+| Labbe | catalogo | 1066 | 479 | 20 | 0 |
 | Polanco | ✗ falló | — | 0 | — | — |
-| Chopo | catalogo | 739 | 202 | 193 | 946 |
-| Salud Digna | api | 592 | 291 | 29 | 0 |
-| LAPI | catalogo | 1560 | 511 | 35 | 0 |
+| Chopo | catalogo | 726 | 197 | 198 | 963 |
+| Salud Digna | ✗ falló | — | 0 | — | — |
+| LAPI | catalogo | 1561 | 511 | 35 | 0 |
 | OLAB | catalogo · sitemap caído, fichas de respaldo | 2072 | 392 | 43 | 0 |
 
 _"Confirmados" son precios leídos del laboratorio esta corrida. "Arrastrados"
 son los que no se pudieron emparejar y conservan el valor anterior._
 
-## ⚠️ Cambios sospechosos: 2
+## ⚠️ Cambios sospechosos: 0
 
 _Saltos de más de 3× en cualquier dirección. Casi nunca son promociones:
 revisa el emparejamiento antes de publicar._
 
-| Estudio | Lab | Antes | Ahora | Δ |
-|---|---|---:|---:|---:|
-| Helicobacter Pylori (PCR) | Chopo | 453.59 | 2626 | 478.9% |
-| Interleucina 6 | OLAB | 1448 | 7235 | 399.7% |
 
-## Emparejamientos por similitud: 366
+## Emparejamientos por similitud: 277
 
 _Los exactos y por alias son seguros. Estos son inferidos y conviene validarlos:
 lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
@@ -38,11 +34,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Labbe | Colesterol LDL | Colesterol de Baja Densidad (LDL) | 0.825 | 174 |
 | Chopo | Helicobacter Pylori (PCR) | AC IgG A HELICOBACTER PYLORI | 0.825 | 2626 |
 | Chopo | Coombs Indirecto | COOMBS INDIRECTO RASTREO DE ANTICUERPOS | 0.825 | 719.55 |
-| Salud Digna | Anticuerpos Heterofilos | AC. HETEROFILOS (PAUL BUNNELL) | 0.825 | 255 |
-| Salud Digna | Adenosin deaminasa | ADENOSIN DEAMINASA (FLUIDOS BIOLOGICOS) | 0.825 | 794 |
-| Salud Digna | CA-125 (Marcador Tumoral Ovario) | ANTIGENO CA 125 --OVARIO-- | 0.825 | 250 |
-| Salud Digna | C-Telopéptidos | C- TELOPEPTIDOS (CROSSLAPS CTX) | 0.825 | 1200 |
-| Salud Digna | Electroforesis de Hemoglobina | DETECCION VARIANTES HEMOGLOBINA (ELECTROFORESIS) | 0.825 | 1324 |
 | LAPI | CA 15-3 (Marcador Tumoral Mama) | CA 15-3 (Marcador de cáncer de mama) | 0.825 | 572 |
 | LAPI | Marcadores Tumorales Páncreas (CA 19-9) | CA 19-9 | 0.825 | 572 |
 | LAPI | Colesterol HDL | Colesterol de Alta Densidad (HDL) | 0.825 | 171 |
@@ -64,10 +55,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Chopo | Mano 1 Proyección | RX DE MANO BILATERAL 1 PROYECCIÓN | 0.86 | 673.4 |
 | Chopo | Papanicolaou en Base Líquida | CITOLOGÍA CERVICAL EN BASE LÍQUIDA (PAPANICOLAOU BASE LÍQUIDA) | 0.86 | 370.5 |
 | Chopo | C1 Esterasa Inhibidor | INHIBIDOR DE C1 ESTERASA ACTIVIDAD FUNCIONAL | 0.86 | 1537.9 |
-| Salud Digna | Ac. Anti - Descarboxilasa Ac. Glutámico | AC. ANTI-DESCARBOXILASA DEL ACIDO GLUTAMICO (GAD) | 0.86 | 1138 |
-| Salud Digna | CA 15-3 (Marcador Tumoral Mama) | ANTIGENO CA 15 3 --MAMA-- | 0.86 | 294 |
-| Salud Digna | CA 27-29 | ANTIGENO CA 27-29 --MAMA-- | 0.86 | 939 |
-| Salud Digna | Neisseria gonorrhoeae por PCR | NEISSERIA GONORRHOEAE POR PCR CUALITATIVA (HOMBRE) | 0.86 | 1070 |
 | OLAB | Antígeno Prostático Específico (PSA Total) | ANTÍGENO PROSTÁTICO ESPECÍFICO COMPLEX (CPSA) | 0.86 | 23342 |
 | OLAB | Abdomen de Pie y Decubito | RX ABDOMEN AP DE PIE Y EN DECUBITO | 0.86 | 666 |
 | OLAB | Rx Cuello Lateral (Rino Faringe) | RX CUELLO LATERAL PARA TEJIDOS BLANDOS | 0.86 | 533 |
@@ -105,39 +92,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Chopo | Codo Bilateral | RX DE CODO BILATERAL | 0.883 | 434.85 |
 | Chopo | Citológia de Líquido | CITOLOGÍA DE LÍQUIDOS VARIOS | 0.883 | 472.55 |
 | Chopo | Hormona Antidiurética | HORMONA ANTIDIURÉTICA (VASOPRESINA) | 0.883 | 1802.45 |
-| Salud Digna | Acido Láctico | ACIDO LACTICO EN PLASMA (LACTATO) | 0.883 | 370 |
-| Salud Digna | Actividad de Renina Plasmatica (APR) | ACTIVIDAD DE RENINA | 0.883 | 780 |
-| Salud Digna | Alfa-Fetoproteína (marcador Prenatal) | ALFA FETOPROTEINA --AFP-- | 0.883 | 275 |
-| Salud Digna | AC Anti-Cardiolipina | ANTICUERPOS ANTI CARDIOLIPINAS IGM | 0.883 | 407 |
-| Salud Digna | Ac Anti-Nucleares | ANTICUERPOS ANTI NUCLEARES ANA | 0.883 | 419 |
-| Salud Digna | Ac Anti-Smith (anti-Sm) | ANTICUERPOS ANTI SMITH (SM) | 0.883 | 475 |
-| Salud Digna | HLA - B27 | ANTIGENO HLA B27 | 0.883 | 650 |
-| Salud Digna | Complemento C3 | C3 COMPONENTE DE COMPLEMENTO | 0.883 | 250 |
-| Salud Digna | Complemento C4 | C4 COMPONENTE DE COMPLEMENTO | 0.883 | 250 |
-| Salud Digna | Complemento C5 | C5 COMPONENTE DE COMPLEMENTO | 0.883 | 1806 |
-| Salud Digna | Calcio en Orina | CALCIO EN ORINA AL AZAR | 0.883 | 81 |
-| Salud Digna | Citología en Orina | CITOLOGIA EXFOLIATIVA DE ORINA | 0.883 | 625 |
-| Salud Digna | Cultivo de Secreción | CULTIVO DE SECRECION NASAL | 0.883 | 253 |
-| Salud Digna | Cultivo de Exudado Vaginal | CULTIVO VAGINAL | 0.883 | 330 |
-| Salud Digna | Cultivo de Exudado Vulvar | CULTIVO VULVAR | 0.883 | 297 |
-| Salud Digna | Deshidrogenasa Láctica (DHL) | DESHIDROGENASA LACTICA (LDH) | 0.883 | 143 |
-| Salud Digna | Factor II | FACTOR II DE COAGULACION | 0.883 | 490 |
-| Salud Digna | Factor IX | FACTOR IX DE COAGULACION | 0.883 | 570 |
-| Salud Digna | Factor V | FACTOR V DE COAGULACION | 0.883 | 570 |
-| Salud Digna | Factor VII | FACTOR VII DE COAGULACION | 0.883 | 550 |
-| Salud Digna | Ácido Fólico | FOLATOS (ACIDO FOLICO) | 0.883 | 267 |
-| Salud Digna | Fosfatasa Alcalina | FOSFATASA ALCALINA (ALP) | 0.883 | 99 |
-| Salud Digna | Grupo Sanguíneo y Rh | GRUPO SANGUÍNEO Y FACTOR RH | 0.883 | 70 |
-| Salud Digna | Resistencia a la insulina | INDICE DE RESISTENCIA A LA INSULINA | 0.883 | 308 |
-| Salud Digna | Inmunofenotipo de Leucemias (Sangre) | INMUNOFENOTIPO INTEGRAL DE LEUCEMIAS | 0.883 | 4465 |
-| Salud Digna | Inmunofijacion en Orina | INMUNOFIJACION DE PROTEINAS EN ORINA | 0.883 | 1450 |
-| Salud Digna | Subclases de Inmunoglobulina IgG | INMUNOGLOBULINAS IGG | 0.883 | 242 |
-| Salud Digna | Magnesio en Orina | MAGNESIO EN ORINA OCASIONAL | 0.883 | 105 |
-| Salud Digna | Nicotina en Orina | NICOTINA EN ORINA -COTININA- | 0.883 | 390 |
-| Salud Digna | Hormona Antidiurética | VASOPRESINA (HORMONA ANTIDIURETICA) | 0.883 | 1100 |
-| Salud Digna | Vitamina B1 ( Thiamina ) | VITAMINA B1 --TIAMINA-- | 0.883 | 1012 |
-| Salud Digna | Vitamina B12 | VITAMINA B12 ---COBALAMINA | 0.883 | 363 |
-| Salud Digna | Vitamina B6 | VITAMINA B6--PIRIDOXINA | 0.883 | 1730 |
 | LAPI | Ac. Anti-Endomisiales IgA | Ac. Anti - Endomisiales | 0.883 | 642 |
 | LAPI | Ac Anti-Smith (anti-Sm) | Ac. Anti - SM | 0.883 | 917 |
 | LAPI | Calcio en Orina | Calcio en Orina Ocasional | 0.883 | 135 |
@@ -147,7 +101,7 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | LAPI | Hormona de crecimiento | Hormona de Crecimiento ( HGH ) | 0.883 | 346 |
 | LAPI | Inmunoglobulina G | Inmunoglobulina G ( IgG ) | 0.883 | 407 |
 | LAPI | Inmunoglobulina M | Inmunoglobulina M ( IgM ) | 0.883 | 407 |
-| LAPI | Telerradiografía de Torax | RX Telerradiografía de Tórax | 0.883 | 553 |
+| LAPI | Telerradiografía de Torax | RX Telerradiografía de Tórax | 0.883 | 409 |
 | LAPI | Atlas Axis | Rx Atlas Axis | 0.883 | 604 |
 | LAPI | Calcaneo Bilateral | Rx Calcaneo Bilateral | 0.883 | 630 |
 | LAPI | Calcaneo Unilateral | Rx Calcaneo Unilateral | 0.883 | 488 |
@@ -195,7 +149,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Sangre Oculta en Heces | SANGRE OCULTA EN HECES CUANTITATIVA | 0.883 | 479 |
 | OLAB | Sodio en Orina | SODIO EN ORINA AL AZAR | 0.883 | 213 |
 | OLAB | Talio en Orina Ocasional | TALIO EN ORINA | 0.883 | 1013 |
-| Salud Digna | Anticuerpos anti receptor NMDA (NR1 y NR2) | Ac. Anti-Receptor NMDA IgG NR1 y NR2 Anti Neuronal | 0.9 | 9700 |
 | OLAB | Vitamina D (1,25-dihidroxicolecalciferol) | VITAMINA D 1,25 DI-HIDROXI (CALCITRIOL) | 0.9 | 2177 |
 | Labbe | Química Sanguínea 6 Elementos | Química Sanguínea (6) | 0.912 | 619 |
 | Labbe | Química Sanguínea de 3 Elementos | Química Sanguínea (3) | 0.912 | 353 |
@@ -220,19 +173,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Chopo | Serie Osea Metastasica | RX PARA SERIE ÓSEA METASTÁSICA | 0.912 | 1110.2 |
 | Chopo | Cubito y Radio Bilateral (Antebrazo) | RX DE CÚBITO Y RADIO BILATERAL | 0.912 | 643.5 |
 | Chopo | Ac. Anti-Escleroderma (Scl-70) | AC ScL-70 | 0.912 | 989.31 |
-| Salud Digna | Ac. Anti - Receptor de Acetilcolina | ANTICUERPOS ANTI RECEPTOR DE ACETILCOLINA (BLOQUEA | 0.912 | 1870 |
-| Salud Digna | 17 - Hidroxi - Esteroides | 17 HIDROXI CORTICO ESTEROIDES | 0.912 | 470 |
-| Salud Digna | Ac. Anti - Músculo Estriado | ANTICUERPOS ANTI MUSCULO ESQUELETICO (ESTRIADO) | 0.912 | 1065 |
-| Salud Digna | Ac. Anti - Toxocara canis IgG | ANTICUERPOS ANTI TOXOCARA IGG | 0.912 | 2205 |
-| Salud Digna | Helicobacter Pylori en Heces | ANTIGENO DE HELICOBACTER PYLORI EN HECES | 0.912 | 420 |
-| Salud Digna | Complemento Hemolítico CH 50 % | COMPLEMENTO HEMOLITICO AL 50 % | 0.912 | 509 |
-| Salud Digna | Factor Von-Willebrand Funcional | FACTOR DE VON WILLEBRAND | 0.912 | 1080 |
-| Salud Digna | Factor V (Leiden) | FACTOR V (MUTACION LEIDEN) | 0.912 | 4280 |
-| Salud Digna | Hormona paratiroidea (PTH) | HORMONA PARATIROIDEA -PARATHORMONA PTH- | 0.912 | 450 |
-| Salud Digna | Carga Viral para Hepatitis C | PCR PARA HEPATITIS C (CARGA VIRAL) | 0.912 | 1520 |
-| Salud Digna | Peptido Cerebral Natriuretico (NT Pro-BNP) | PEPTIDO NATRIURETICO CEREBRAL --BNP-- | 0.912 | 580 |
-| Salud Digna | Proteína a Asociada a Embarazo (papp-A) | PROTEINA A PLASMATICA ASOCIADA AL EMBARAZO | 0.912 | 628 |
-| Salud Digna | Vitamina E (Alfa Tocoferol) | VITAMINA E (TOCOFEROL) | 0.912 | 783 |
 | LAPI | Ac. Anti - Echinococcus Granulosus | Ac. Anti - Echinococcus Granulosus IgG | 0.912 | 1992 |
 | LAPI | Ac Anti-gliadina IgG | Ac. Anti - Gliadina (IgG, IgA) | 0.912 | 850 |
 | LAPI | Ac. Anti-Músculo liso | Ac. Anti - Músculo Liso (SMA) | 0.912 | 1102 |
@@ -287,13 +227,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Chopo | Senos Paranasales 3 Proyecciones | RX DE SENOS PARANASALES 3 PROYECCIONES | 0.93 | 616.2 |
 | Chopo | Antígeno Prostático Específico (PSA Total) | ANTÍGENO PROSTÁTICO ESPECÍFICO TOTAL EN SUERO | 0.93 | 321.1 |
 | Chopo | Senos Paranasales 1 Proyección | RX DE SENOS PARANASALES 1 PROYECCIÓN | 0.93 | 740.36 |
-| Salud Digna | Ac. Anti - Brucella ( Rosa de Bengala ) | AC. ANTI-BRUCELLA SSP -ROSA DE BENGALA- | 0.93 | 187 |
-| Salud Digna | Ac. Anti-Escleroderma (Scl-70) | AC. ANTI-ESCLERODERMA (SCL-70) IGG | 0.93 | 385 |
-| Salud Digna | Ac. Anti - Mycoplasma pneumoniae IgG, IgM | ANTICUERPOS ANTI MYCOPLASMA PNEUMONIAE IGM | 0.93 | 553 |
-| Salud Digna | Ac. Anti - Péptido Cíclico Citrulinado | ANTICUERPOS ANTI PEPTIDO CICLICO CITRULINADO -CCP- | 0.93 | 250 |
-| Salud Digna | Antígeno Superficie Hepatitis B | ANTIGENO -S- DE SUPERFICIE HEPATITIS B -AUSTRALIA- | 0.93 | 315 |
-| Salud Digna | Somatomedina C (IGF-1) | SOMATOMEDINA C (FACTOR IGF - 1) | 0.93 | 503 |
-| Salud Digna | Linfocitos T y B Subpoblaciones | SUBPOBLACIONES LINFOCITICAS (LINFOCITOS T Y B) | 0.93 | 1790 |
 | LAPI | Senos Paranasales 3 Proyecciones | RX Senos Paranasales 3 Proyecciones | 0.93 | 892 |
 | LAPI | Cubito y Radio Bilateral (Antebrazo) | Rx Cubito y Radio Bilateral (Antebrazo) | 0.93 | 660 |
 | LAPI | Femur Bilateral, Ap y Lateral | Rx Femur Bilateral, Ap y Lateral | 0.93 | 1236 |
@@ -310,7 +243,6 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Curva de tolerancia 5 horas | CURVA DE TOLERANCIA A LA GLUCOSA DE 5 HORAS | 0.93 | 639 |
 | OLAB | Glucosa 6 Fosfato Deshidrogenasa | GLUCOSA 6 FOSFATO DESHIDROGENASA (CUALITATIVA) | 0.93 | 595 |
 | Chopo | Vitamina D (1,25-dihidroxicolecalciferol) | 1, 25 DIHIDROXI VITAMINA D (CALCITRIOL) | 0.942 | 3606.85 |
-| Salud Digna | Ac. Anti - Transglutaminasa IgG e IgA | AC ANTI TRANSGLUTAMINASA TISULAR IGG E IGA | 0.942 | 910 |
 | LAPI | Pie 2 Proy. (Ap y Lat.) | RX Pie 2 Proy. (Ap y Lat) | 0.942 | 473 |
 | LAPI | Pierna Ap Lateral (Tibia y Perone) | Rx Pierna Ap Lateral (Tibia y Perone) | 0.942 | 485 |
 | OLAB | Ac. Anti - Hepatitis B Core (IgM) | AC. ANTI-HEPATITIS B CORE IgM (Anti- HBc IgM) | 0.942 | 1270 |
@@ -337,42 +269,17 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | Chopo | Lísis de Euglobulina | LISIS DE EUGLOBULINAS DEL PLASMA | 1 | 125.45 |
 | Chopo | Antígeno Carcinoembrionario (CEA) | ANTIGENO CARCINOEMBRIONARIO EN SUERO | 1 | 1113.45 |
 | Chopo | Rx Cuello Lateral (Rino Faringe) | RX DE CUELLO LATERAL | 1 | 717.6 |
-| Salud Digna | Ac. Anti - Receptor de TSH (Ac.TR) | AC. ANTI-RECEPTOR DE LA TSH | 1 | 1160 |
-| Salud Digna | Ácido valproico (valproato) | ACIDO VALPROICO | 1 | 337 |
-| Salud Digna | Antitrombina III (Funcional) | ANTI TROMBINA III | 1 | 475 |
-| Salud Digna | Ac. Anti - LKM (Microsomales Higado, Riñon) | ANTICUERPOS ANTI LKM | 1 | 1020 |
-| Salud Digna | Ac. Anti-Ribonucleoproteína (RNP) | ANTICUERPOS ANTI RIBONUCLEOPROTEINA | 1 | 520 |
-| Salud Digna | Ac. Anti SSB (Anti La) | ANTICUERPOS ANTI SSB (LA) | 1 | 390 |
-| Salud Digna | Apolipoproteina B | APOLIPOPROTEINAS B | 1 | 410 |
-| Salud Digna | Bilirrubina Indirecta | BILIRRUBINAS INDIRECTA | 1 | 55 |
-| Salud Digna | Bilirrubina Total | BILIRRUBINAS TOTAL | 1 | 99 |
-| Salud Digna | Cultivo de Herida | CULTIVO DE HERIDAS | 1 | 285 |
-| Salud Digna | Cultivo de Hongos ( Sabouraud ) | CULTIVO DE HONGOS | 1 | 285 |
-| Salud Digna | Cultivo de Aerobios | CULTIVO DE SANGRE AEROBIO | 1 | 509 |
-| Salud Digna | DHEA-S (Sulfato de Dehidroepiandrosterona) | DEHIDROEPIANDROSTERONA SULFATO DHEAS | 1 | 273 |
-| Salud Digna | Cultivo de Exudado Faríngeo | EXUDADO FARINGEO --CULTIVO FARINGEO-- | 1 | 285 |
-| Salud Digna | Factor X de Coagulación | FACTOR XIII DE COAGULACION | 1 | 345 |
-| Salud Digna | Inmunoglobulina A ( IgA ) | INMUNOGLOBULINAS IGA | 1 | 263 |
-| Salud Digna | Beta-2 microglobulina | MICROGLOBULINA (BETA 2 MICROGLOBULINA) EN SUERO | 1 | 390 |
-| Salud Digna | Proteína C Reactiva (PCR) | PROTEINA C REACTIVA | 1 | 70 |
-| Salud Digna | Proteina S de Coagulación (Antigénica) | PROTEINA S DE LA COAGULACION | 1 | 1020 |
-| Salud Digna | Prueba de Embarazo en Sangre (Beta-HCG) | PRUEBA DE EMBARAZO | 1 | 135 |
-| Salud Digna | T3 libre (triyodotironina libre) | T3 LIBRE | 1 | 198 |
-| Salud Digna | T3 total (triyodotironina) | T3 TOTAL | 1 | 198 |
-| Salud Digna | T4 libre (tiroxina libre) | T4 LIBRE | 1 | 147 |
-| Salud Digna | T4 total (tiroxina) | T4 TOTAL | 1 | 198 |
-| Salud Digna | TSH (Hormona Estimulante de Tiroides) | TSH | 1 | 171 |
 | LAPI | Ac. Anti - Chagas IgG (Trypanosoma cruzi) | Ac. Anti - Chagas IgG | 1 | 2370 |
 | LAPI | Ac. Anti-Herpes I IgG | Ac. Anti - Herpes I IgM | 1 | 534 |
 | LAPI | Ácido valproico (valproato) | Acido Valproico | 1 | 466 |
-| LAPI | Antígeno Prostático Específico (PSA Total) | Antígeno Prostático Específico | 1 | 317 |
+| LAPI | Antígeno Prostático Específico (PSA Total) | Antígeno Prostático Específico | 1 | 233 |
 | LAPI | CA 72-4 (Colon) | CA 72-4 | 1 | 1303 |
 | LAPI | Deshidrogenasa Láctica (DHL) | Deshidrogenasa Láctica | 1 | 171 |
 | LAPI | LH (Hormona Luteinizante) | L. H. (Hormona Luteinizante) | 1 | 356 |
-| LAPI | Proteína C Reactiva (PCR) | Proteína C. Reactiva | 1 | 419 |
-| LAPI | TSH (Hormona Estimulante de Tiroides) | TSH (H. Estimulante de Tiroides) | 1 | 189 |
+| LAPI | Proteína C Reactiva (PCR) | Proteína C. Reactiva | 1 | 311 |
+| LAPI | TSH (Hormona Estimulante de Tiroides) | TSH (H. Estimulante de Tiroides) | 1 | 89 |
 | LAPI | Tiempo de Tromboplastina Parcial (TTP) | Tiempo de Tromboplastina Parcial | 1 | 199 |
-| LAPI | Velocidad de Sedimentación Globular (VSG) | Velocidad de Sedimentación Globular | 1 | 112 |
+| LAPI | Velocidad de Sedimentación Globular (VSG) | Velocidad de Sedimentación Globular | 1 | 89 |
 | OLAB | Ac. Anti - Brucella ( Rosa de Bengala ) | AC. ANTI BRUCELLA | 1 | 515 |
 | OLAB | Ac. Anti - DNA de doble cadena (Nativo) | AC. ANTI-DNA DOBLE CADENA EN SUERO | 1 | 1093 |
 | OLAB | Ac. Anti-Herpes I IgG | AC. ANTI HERPES I IGM | 1 | 790 |
@@ -400,209 +307,30 @@ lo que esté mal se corrige agregando un alias en la hoja `Catalogo`._
 | OLAB | Tiempo de Tromboplastina Parcial (TTP) | TIEMPO PARCIAL DE TROMBOPLASTINA | 1 | 462 |
 | OLAB | Velocidad de Sedimentación Globular (VSG) | VELOCIDAD DE SEDIMENTACIÓN GLOBULAR | 1 | 284 |
 
-## Cambios de precio detectados: 579
+## Cambios de precio detectados: 23
 
 | Estudio | Lab | Publicado | Escaneado | Δ |
 |---|---|---:|---:|---:|
-| Biometría Hemática | Chopo | 275.4 | 281.45 | 2.2% |
-| Química Sanguínea 6 Elementos | Chopo | — | 445.9 | — |
-| Química Sanguínea 27 Elementos | Chopo | 926 | 927.55 | 0.2% |
-| Química Sanguínea 35 Elementos | Chopo | 982.8 | 1024.4 | 4.2% |
-| Química Sanguínea 45 Elementos | Chopo | 1015 | 1012.05 | -0.3% |
-| Glucosa en Suero | Chopo | 91.65 | 91 | -0.7% |
-| Glucosa en Suero | LAPI | 83 | 96 | 15.7% |
-| Hemoglobina Glicosilada (HbA1c) | Chopo | 505.05 | 499.84 | -1% |
-| Perfil de Lípidos | Chopo | 390.61 | 411.45 | 5.3% |
-| Perfil Tiroideo | Chopo | 943.2 | 1080.3 | 14.5% |
-| Perfil Tiroideo | OLAB | 1039 | 1093 | 5.2% |
-| Examen General de Orina (EGO) | Chopo | 142.2 | 144.95 | 1.9% |
-| Perfil Hormonal Masculino | Salud Digna | 1020 | 740 | -27.5% |
-| Testosterona Libre y Total | Chopo | 2658.5 | 2631.85 | -1% |
-| Antígeno Prostático Específico (PSA Total) | Chopo | 324.35 | 321.1 | -1% |
-| Antígeno Prostático Específico (PSA Total) | LAPI | 281 | 317 | 12.8% |
-| Antígeno Prostático Específico (PSA Total) | OLAB | 22657 | 23342 | 3% |
-| CA 15-3 (Marcador Tumoral Mama) | OLAB | 862 | 915 | 6.1% |
-| Marcadores Tumorales Páncreas (CA 19-9) | OLAB | 1590 | 1662 | 4.5% |
-| Perfil Ginecológico | LAPI | 1565 | 1398 | -10.7% |
-| Depuración de Creatinina | Chopo | 336.05 | 332.8 | -1% |
-| Deshidrogenasa Láctica (DHL) | Chopo | 238.51 | 253.51 | 6.3% |
-| Deshidrogenasa Láctica (DHL) | OLAB | 390 | 417 | 6.9% |
-| Coprocultivo | Chopo | 405 | 413.4 | 2.1% |
-| Urocultivo | Chopo | 570 | 464.1 | -18.6% |
-| Coproparasitoscópico (1 muestra) | OLAB | 204 | 222 | 8.8% |
-| Grupo Sanguíneo y Rh | Chopo | 144 | 150.15 | 4.3% |
-| Reacciones Febriles | Chopo | 90.9 | 162.5 | 78.8% |
-| Tiempo de Protrombina | Chopo | 179 | 224.25 | 25.3% |
-| Tiempo de Protrombina | OLAB | 302 | 319 | 5.6% |
-| Tiempo de Tromboplastina Parcial (TTP) | Chopo | — | 222.95 | — |
-| Tiempo de Tromboplastina Parcial (TTP) | OLAB | 435 | 462 | 6.2% |
-| Electrocardiograma en Reposo | Chopo | 434.2 | 416.65 | -4% |
-| Hemocultivo | Chopo | 930.6 | 950.3 | 2.1% |
-| Hemocultivo | OLAB | 817 | 870 | 6.5% |
-| Colposcopía | Chopo | 625 | 475.19 | -24% |
-| Mastografía | Chopo | 499.84 | 475.19 | -4.9% |
-| Mastografía | LAPI | 475 | 599 | 26.1% |
-| Bicarbonato en Sangre | Chopo | 152.1 | 172.9 | 13.7% |
-| Bilirrubina Total | Chopo | 90.9 | 84.51 | -7% |
-| Bilirrubina Total | OLAB | 168 | 186 | 10.7% |
-| Velocidad de Sedimentación Globular (VSG) | Chopo | — | 206.05 | — |
-| Colesterol Total | OLAB | 293 | 310 | 5.8% |
-| Creatinina Sérica | Chopo | 189.9 | 197.61 | 4.1% |
-| Urea en Suero | Chopo | 119.7 | 126.1 | 5.3% |
-| Urea en Suero | OLAB | 186 | 204 | 9.7% |
-| Ácido Úrico | Chopo | 135.89 | 139.1 | 2.4% |
-| Triglicéridos | Chopo | 139.5 | 142.34 | 2% |
-| Triglicéridos | OLAB | 222 | 239 | 7.7% |
-| Ácido Fólico | OLAB | 630 | 675 | 7.1% |
-| Progesterona | Chopo | 346.5 | 354.25 | 2.2% |
-| Progesterona | OLAB | 399 | 426 | 6.8% |
-| Prolactina | Chopo | 365 | 338 | -7.4% |
-| Estradiol en Suero | Chopo | 500.4 | 495.95 | -0.9% |
-| FSH (Hormona Folículo Estimulante) | OLAB | 390 | 417 | 6.9% |
-| LH (Hormona Luteinizante) | OLAB | 390 | 417 | 6.9% |
-| TSH (Hormona Estimulante de Tiroides) | Chopo | 374.4 | 382.21 | 2.1% |
-| Calcio Sérico | Chopo | 343.2 | 339.95 | -0.9% |
-| Calcio Sérico | OLAB | 248 | 266 | 7.3% |
-| Fósforo Sérico | Chopo | 342.91 | 350.35 | 2.2% |
-| Fósforo Sérico | OLAB | 417 | 444 | 6.5% |
-| Fosfatasa Alcalina | Chopo | 232.2 | 247 | 6.4% |
-| Fosfatasa Alcalina | OLAB | 230 | 248 | 7.8% |
-| Albúmina en Suero | Chopo | 292.49 | 310.71 | 6.2% |
-| Magnesio Sérico | Chopo | 507.65 | 502.45 | -1% |
-| Magnesio Sérico | OLAB | 524 | 559 | 6.7% |
-| Sodio Sérico | Chopo | 347.4 | 343.85 | -1% |
-| Sodio Sérico | OLAB | 310 | 328 | 5.8% |
-| Colesterol HDL | Chopo | 112.5 | 119.6 | 6.3% |
-| Colesterol HDL | OLAB | 1484 | 1555 | 4.8% |
-| Proteínas Totales | Chopo | 118.8 | 127.4 | 7.2% |
-| Proteínas Totales | OLAB | 310 | 328 | 5.8% |
-| Fibrinógeno | Chopo | 688.49 | 703.3 | 2.2% |
-| Fibrinógeno | OLAB | 417 | 444 | 6.5% |
-| Sangre Oculta en Heces | OLAB | 453 | 479 | 5.7% |
-| Electrolitos Séricos | Chopo | 457.2 | 466.7 | 2.1% |
-| Antígeno Carcinoembrionario (CEA) | Chopo | 1258.19 | 1113.45 | -11.5% |
-| Antígeno Carcinoembrionario (CEA) | OLAB | 1430 | 1502 | 5% |
-| Cultivo de Exudado Vaginal | Chopo | 208.8 | 234.66 | 12.4% |
-| Cultivo de Exudado Faríngeo | Chopo | 313.95 | 310.71 | -1% |
-| Perfil Renal Básico | LAPI | 528 | 470 | -11% |
-| Dímero D | OLAB | 968 | 1013 | 4.6% |
-| Glucosa Post-Prandial 2h | OLAB | 186 | 204 | 9.7% |
-| Perfil Cardíaco I | LAPI | 908 | 810 | -10.8% |
-| Hormona Antimulleriana | OLAB | 4382 | 4586 | 4.7% |
-| Procalcitonina | OLAB | 1946 | 2035 | 4.6% |
-| TGO (Transaminasa Glutámico Oxalacética) | Chopo | 261.89 | 267.8 | 2.3% |
-| TGP (Transaminasa Glutámico Pirúvica) | OLAB | 284 | 302 | 6.3% |
-| Perfil Embarazo | Chopo | 1453.5 | 1482.3 | 2% |
-| Helicobacter Pylori en Heces | Chopo | 2034.91 | 2162.55 | 6.3% |
-| Helicobacter Pylori en Heces | Salud Digna | 555 | 420 | -24.3% |
-| Chlamydia (Detección de Antígeno) | OLAB | 1004 | 1048 | 4.4% |
-| 17 - Hidroxi - Esteroides | Salud Digna | 533 | 470 | -11.8% |
-| 17 - Hidroxi - Esteroides | OLAB | 844 | 897 | 6.3% |
-| 17 Hidroxipregnenolona | OLAB | 1395 | 1457 | 4.4% |
-| 17-alfa-hidroxiprogesterona | Chopo | 1196.1 | 1222 | 2.2% |
-| 17-alfa-hidroxiprogesterona | OLAB | 693 | 737 | 6.3% |
-| 5 - Nucleotidasa | Chopo | 1438.2 | 1483.94 | 3.2% |
-| Abdomen de Pie y Decubito | Chopo | 1114.1 | 1103.04 | -1% |
-| AC Anti-Cardiolipina | OLAB | 773 | 826 | 6.9% |
-| AC Anti-Citoplasma de Neutrofilos(pyc) | OLAB | 1499 | 1509 | 0.7% |
-| AC Anti-Factor Intrinseco | Salud Digna | 707 | 670 | -5.2% |
-| AC Anti-Factor Intrinseco | OLAB | 1039 | 1093 | 5.2% |
-| AC Anti-Histoplasma Capsulatum | Chopo | 1251.91 | 1253.21 | 0.1% |
-| AC Anti-Histoplasma Capsulatum | Salud Digna | 768 | 760 | -1% |
-| Ac Anti-Smith (anti-Sm) | Chopo | 2034 | 2014.35 | -1% |
-| AC IgG Leche de Vaca | OLAB | 1457 | 1528 | 4.9% |
-| Ac. Anti - Bartonella henselae IgG e IgM | OLAB | 3013 | 3155 | 4.7% |
-| Ac. Anti - Brucella ( Rosa de Bengala ) | OLAB | 479 | 515 | 7.5% |
-| Ac. Anti - Brucella IgG | OLAB | 1946 | 2035 | 4.6% |
-| Ac. Anti - Candida IgG,IgA,IgM | OLAB | 2542 | 2657 | 4.5% |
-| Ac. Anti - Cardiolipinas IgA | OLAB | 604 | 639 | 5.8% |
-| Ac. Anti - Cardiolipinas IgG e IgM | OLAB | 1697 | 1777 | 4.7% |
-| Ac. Anti - Células Parietales | Salud Digna | 1269 | 820 | -35.4% |
-| Ac. Anti - Células Parietales | OLAB | 1093 | 1146 | 4.8% |
-| Ac. Anti - Chagas IgG (Trypanosoma cruzi) | OLAB | 1208 | 1270 | 5.1% |
-| Ac. Anti - Chlamydia trachomatis IgA | OLAB | 1119 | 1173 | 4.8% |
-| Ac. Anti - Chlamydia trachomatis IgG | Salud Digna | 462 | 480 | 3.9% |
-| Ac. Anti - Chlamydia trachomatis IgM | OLAB | 577 | 613 | 6.2% |
-| Ac. Anti - Cisticerco | OLAB | 1466 | 1537 | 4.8% |
-| Ac. Anti - Citomegalovirus IgM | OLAB | 630 | 675 | 7.1% |
-| Ac. Anti - DNA de doble cadena (Nativo) | Salud Digna | 420 | 310 | -26.2% |
-| Ac. Anti - DNA de doble cadena (Nativo) | OLAB | 1039 | 1093 | 5.2% |
-| Ac. Anti - Endomisio IgA | OLAB | 1617 | 1697 | 4.9% |
-| Ac. Anti - Fosfolipasa A2 (PLA2R) | OLAB | 6337 | 6595 | 4.1% |
-| Ac. Anti - Fosfolípidos IgG | OLAB | 799 | 853 | 6.8% |
-| Ac. Anti - Fosfolípidos IgM | OLAB | 453 | 479 | 5.7% |
-| Ac. Anti - Helicobacter pylori IgG | Salud Digna | 500 | 355 | -29% |
-| Ac. Anti - Hepatitis A (IgM) | OLAB | 639 | 684 | 7% |
-| Ac. Anti - Hepatitis B Core (IgM) | OLAB | 1208 | 1270 | 5.1% |
-| Ac. Anti - Hepatitis D | OLAB | 7262 | 7555 | 4% |
-| Ac. Anti - Hepatitis E IgG e IgM | OLAB | 2470 | 2586 | 4.7% |
-| Ac. Anti - Histona | Salud Digna | 648 | 560 | -13.6% |
-| Ac. Anti - Influenza A y B | OLAB | 1928 | 2017 | 4.6% |
-| Ac. Anti - Insulina | OLAB | 755 | 799 | 5.8% |
-| Ac. Anti - Islotes de Langerhans | Salud Digna | 812 | 780 | -3.9% |
-| Ac. Anti - Leptospira IgG e IgM | Salud Digna | 763 | 730 | -4.3% |
-| Ac. Anti - Leptospira IgG e IgM | OLAB | 2622 | 2746 | 4.7% |
-| Ac. Anti - Membrana Basal Glomerular | OLAB | 1546 | 1617 | 4.6% |
-| Ac. Anti - Mi - 2 | OLAB | 3715 | 3884 | 4.5% |
-| Ac. Anti - Mieloperoxidasa | OLAB | 897 | 942 | 5% |
-| Ac. Anti - Músculo Estriado | OLAB | 1635 | 1715 | 4.9% |
-| Ac. Anti - Mycobacterium Tuberculosis IgM | OLAB | 470 | 506 | 7.7% |
-| Ac. Anti - Nucleosoma | OLAB | 2204 | 2310 | 4.8% |
-| Ac. Anti - Plaquetarios | Salud Digna | 1990 | 1690 | -15.1% |
-| Ac. Anti - Proteinasa 3 | OLAB | 3164 | 3306 | 4.5% |
-| Ac. Anti - Receptor de Acetilcolina | Salud Digna | 3096 | 1870 | -39.6% |
-| Ac. Anti - Receptor de Acetilcolina | OLAB | 4435 | 4639 | 4.6% |
-| Ac. Anti - Receptor de TSH (Ac.TR) | Salud Digna | 1168 | 1160 | -0.7% |
-| Ac. Anti - Receptor de TSH (Ac.TR) | OLAB | 1324 | 1386 | 4.7% |
-| Ac. Anti - Rh | OLAB | 382 | 408 | 6.8% |
-| Ac. Anti - Rubeola IgM | OLAB | 639 | 684 | 7% |
-| Ac. Anti - Sarampión IgG e IgM (detección en sangre) | OLAB | 942 | 986 | 4.7% |
-| Ac. Anti - SCL - 70 | OLAB | 1190 | 1244 | 4.5% |
-| Ac. Anti - Transglutaminasa IgG e IgA | Salud Digna | 906 | 910 | 0.4% |
-| Ac. Anti - Varicela IgG | OLAB | 559 | 595 | 6.4% |
-| Ac. Anti - Zika IgG e IgM | OLAB | 2097 | 4417 | 110.6% |
-| Ac. Anti SSB (Anti La) | Salud Digna | 525 | 390 | -25.7% |
-| Ac. Anti SSB (Anti La) | OLAB | 915 | 959 | 4.8% |
-| Ac. Anti-Centrómero | Chopo | 718.2 | 755.95 | 5.3% |
-| Ac. Anti-Centrómero | OLAB | 1439 | 1510 | 4.9% |
-| Ac. Anti-Endomisiales IgA | Salud Digna | 735 | 720 | -2% |
-| Ac. Anti-Endomisiales IgA | OLAB | 1510 | 1582 | 4.8% |
-| Ac. Anti-Escleroderma (Scl-70) | Chopo | 968.4 | 989.31 | 2.2% |
-| Ac. Anti-Escleroderma (Scl-70) | Salud Digna | 374 | 385 | 2.9% |
-| Ac. Anti-Helicobacter pylori IgA | OLAB | 479 | 515 | 7.5% |
-| Ac. Anti-Helicobacter pylori IgM | Salud Digna | 490 | 350 | -28.6% |
-| Ac. Anti-Helicobacter pylori IgM | OLAB | 1004 | 1048 | 4.4% |
-| Ac. Anti-Herpes I IgG | OLAB | 746 | 790 | 5.9% |
-| Ac. Anti-Herpes II IgM | OLAB | 773 | 826 | 6.9% |
-| Ac. Anti-Mitocondriales | Salud Digna | 553 | 530 | -4.2% |
-| Ac. Anti-Mitocondriales | OLAB | 942 | 986 | 4.7% |
-| Ac. Anti-Músculo liso | Salud Digna | 554 | 500 | -9.7% |
-| Ac. Anti-Músculo liso | OLAB | 684 | 728 | 6.4% |
-| Ac. Anti-Peroxidasa tiroidea | OLAB | 1297 | 1359 | 4.8% |
-| Ac. Anti-Ribonucleoproteína (RNP) | Chopo | 1467.9 | 1363.05 | -7.1% |
-| Ac. Anti-Ribonucleoproteína (RNP) | Salud Digna | 525 | 520 | -1% |
-| Ac. Anti-Ribonucleoproteína (RNP) | OLAB | 1039 | 1093 | 5.2% |
-| Ac. Anti-Tiroglobulina | Chopo | 3859.2 | 4100.84 | 6.3% |
-| Ac. Anti-Tiroglobulina | OLAB | 613 | 657 | 7.2% |
-| Acido Láctico | Salud Digna | 456 | 370 | -18.9% |
-| Ácido valproico (valproato) | OLAB | 790 | 844 | 6.8% |
-| Acido Vanil - Mandelico | OLAB | 1262 | 1324 | 4.9% |
-| Acidos Biliares | OLAB | 1866 | 1955 | 4.8% |
-| Acidos Grasos Libres | Chopo | 623.7 | 707.84 | 13.5% |
-| Acidos Grasos Libres | OLAB | 444 | 470 | 5.9% |
-| Ácidos Orgánicos en Orina | Chopo | 16874.1 | 17409.6 | 3.2% |
-| Ácidos Orgánicos en Orina | OLAB | 6586 | 6853 | 4.1% |
-| Actividad de Renina Plasmatica (APR) | Salud Digna | 1830 | 780 | -57.4% |
-| Actividad de Renina Plasmatica (APR) | OLAB | 1173 | 1226 | 4.5% |
-| Actividad Triptica en Heces | OLAB | 1004 | 1048 | 4.4% |
-| Agregación Plaquetaria | OLAB | 2737 | 2862 | 4.6% |
-| Alcohol etílico en orina | Salud Digna | 130 | 125 | -3.8% |
-| Alcohol etílico en orina | OLAB | 1306 | 1368 | 4.7% |
-| Alcohol etílico en sangre | Salud Digna | 130 | 125 | -3.8% |
-| Alcohol etílico en sangre | OLAB | 3813 | 3990 | 4.6% |
-| Aldolasa | Chopo | 587.7 | 618.8 | 5.3% |
-| Aldolasa | OLAB | 604 | 639 | 5.8% |
-| Aldosterona | OLAB | 746 | 790 | 5.9% |
-| Aldosterona en Orina | Chopo | 672.3 | 672.75 | 0.1% |
-
-_… y 379 más (ver data/precios.json)._
+| Biometría Hemática | LAPI | 243 | 179 | -26.3% |
+| Química Sanguínea 6 Elementos | LAPI | 465 | 342 | -26.5% |
+| Química Sanguínea 35 Elementos | LAPI | 1100 | 814 | -26% |
+| Glucosa en Suero | LAPI | 96 | 89 | -7.3% |
+| Perfil de Lípidos | LAPI | 482 | 355 | -26.3% |
+| Insulina Basal | LAPI | 314 | 231 | -26.4% |
+| Examen General de Orina (EGO) | LAPI | 138 | 89 | -35.5% |
+| Antígeno Prostático Específico (PSA Total) | LAPI | 317 | 233 | -26.5% |
+| Perfil Ginecológico | LAPI | 1398 | 1160 | -17% |
+| Urocultivo | LAPI | 422 | 311 | -26.3% |
+| Grupo Sanguíneo y Rh | LAPI | 180 | 145 | -19.4% |
+| Electrocardiograma en Reposo | LAPI | 473 | 412 | -12.9% |
+| Perfil Básico | LAPI | 843 | 698 | -17.2% |
+| Velocidad de Sedimentación Globular (VSG) | LAPI | 112 | 89 | -20.5% |
+| Testosterona Total | LAPI | 380 | 279 | -26.6% |
+| Cortisol Sérico | LAPI | 390 | 289 | -25.9% |
+| Prolactina | LAPI | 399 | 297 | -25.6% |
+| TSH (Hormona Estimulante de Tiroides) | LAPI | 189 | 89 | -52.9% |
+| Proteína C Reactiva (PCR) | LAPI | 419 | 311 | -25.8% |
+| Cultivo de Exudado Vaginal | LAPI | 367 | 271 | -26.2% |
+| Resistencia a la insulina | LAPI | 440 | 324 | -26.4% |
+| Telerradiografía de Torax | LAPI | 553 | 409 | -26% |
+| Testosterona libre | LAPI | 351 | 303 | -13.7% |

@@ -1,4 +1,4 @@
-# Medicamentos GLP-1 — 2026-12-06
+# Medicamentos GLP-1 — 2026-12-14
 
 | Fuente | Precios | Productos hallados | Errores |
 |---|---:|---:|---:|

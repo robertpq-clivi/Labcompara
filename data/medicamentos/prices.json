@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:23:28.323Z",
+  "generated_at": "2026-12-14T04:26:04.591Z",
   "currency": "MXN",
   "prices": {
     "Ozempic 0.25/0.5 mg (1 pluma)": {
@@ -548,7 +548,7 @@
           "title": "Wegovy Tabletas 1.5 mg 30 Tabs"
         },
         "Guadalajara": {
-          "price": 2650,
+          "price": 2511,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-1.5-mg--30-tabletas.-1490630.html",
           "title": "Wegovy 1.5 mg, 30 Tabletas."
         },
@@ -562,7 +562,7 @@
       "Clivi": 2999,
       "Ahorro": 2512,
       "Benavides": null,
-      "Guadalajara": 2650,
+      "Guadalajara": 2511,
       "SanPablo": 3349,
       "Revert": null
     },
@@ -579,7 +579,7 @@
           "title": "Wegovy Tabletas 4 mg 30 Tabs"
         },
         "Guadalajara": {
-          "price": 3190,
+          "price": 3075,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-4-mg--30-tabletas.-1490591.html",
           "title": "Wegovy 4 mg, 30 Tabletas."
         },
@@ -593,7 +593,7 @@
       "Clivi": 2999,
       "Ahorro": 3075,
       "Benavides": null,
-      "Guadalajara": 3190,
+      "Guadalajara": 3075,
       "SanPablo": 4100,
       "Revert": null
     },
@@ -610,12 +610,12 @@
           "title": "Wegovy Tabletas 9 mg 30 Tabs"
         },
         "Guadalajara": {
-          "price": 3990,
+          "price": 3871,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-9-mg--30-tabletas.-1490621.html",
           "title": "Wegovy 9 mg, 30 Tabletas."
         },
         "SanPablo": {
-          "price": 5600,
+          "price": 5530,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011500",
           "title": "Wegovy 30 Tabletas Caja",
           "detalle": "Semaglutida 9.0 MG"
@@ -624,8 +624,8 @@
       "Clivi": 5499,
       "Ahorro": 3920,
       "Benavides": null,
-      "Guadalajara": 3990,
-      "SanPablo": 5600,
+      "Guadalajara": 3871,
+      "SanPablo": 5530,
       "Revert": null
     },
     "Wegovy tableta 25 mg (30 tabletas)": {
@@ -641,12 +641,12 @@
           "title": "Wegovy Tabletas 25 mg 30 Tabs"
         },
         "Guadalajara": {
-          "price": 4650,
+          "price": 4510,
           "url": "https://www.farmaciasguadalajara.com/diabetes-y-endocrinas/antidiabeticos/wegovy-25-mg--30-tabletas.-1490117.html",
           "title": "Wegovy 25 mg, 30 Tabletas."
         },
         "SanPablo": {
-          "price": 8455,
+          "price": 8200,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/v---w--x/wegovy-30-tabletas-caja/p/000000000070011502",
           "title": "Wegovy 30 Tabletas Caja",
           "detalle": "Semaglutida 25.0 MG"
@@ -655,8 +655,8 @@
       "Clivi": 5999,
       "Ahorro": 4758,
       "Benavides": null,
-      "Guadalajara": 4650,
-      "SanPablo": 8455,
+      "Guadalajara": 4510,
+      "SanPablo": 8200,
       "Revert": null
     },
     "Rybelsus 3 mg (30 tabletas)": {
