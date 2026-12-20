@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:26:04.591Z",
+  "generated_at": "2026-12-20T17:57:07.624Z",
   "currency": "MXN",
   "prices": {
     "Ozempic 0.25/0.5 mg (1 pluma)": {
@@ -88,7 +88,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 5867,
+          "price": 5860,
           "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada",
           "title": "2.5 mg Tirzepatida/0.6 ml Solución",
           "detalle": "mounjaro 2 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada"
@@ -112,7 +112,7 @@
       },
       "Clivi": 5499,
       "Ahorro": 3520,
-      "Benavides": 5867,
+      "Benavides": 5860,
       "Guadalajara": 3590,
       "SanPablo": 5862,
       "Revert": 3649
@@ -130,7 +130,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 5969,
+          "price": 5968,
           "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada",
           "title": "5 mg Tirzepatida/0.6 ml Solución",
           "detalle": "mounjaro 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada"
@@ -138,7 +138,7 @@
         "Ahorro": {
           "price": 4781,
           "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html",
-          "title": "Mounjaro Kwikpen 5Mg/0.6Ml 3 ml"
+          "title": "Mounjaro Kwikpen 5Mg/0.6Ml "
         },
         "Guadalajara": {
           "price": 4775,
@@ -153,7 +153,7 @@
       },
       "Clivi": 6499,
       "Ahorro": 4781,
-      "Benavides": 5969,
+      "Benavides": 5968,
       "Guadalajara": 4775,
       "SanPablo": 5983,
       "Revert": 4849
@@ -171,7 +171,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 7821,
+          "price": 7817,
           "url": "https://www.benavides.com.mx/mounjaro-7-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada",
           "title": "7.5 mg Tirzepatida/0.6 ml Solución",
           "detalle": "mounjaro 7 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada"
@@ -195,7 +195,7 @@
       },
       "Clivi": 7499,
       "Ahorro": 6634,
-      "Benavides": 7821,
+      "Benavides": 7817,
       "Guadalajara": 6255,
       "SanPablo": 7876,
       "Revert": 6349
@@ -213,7 +213,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 7819,
+          "price": 7818,
           "url": "https://www.benavides.com.mx/mounjaro-10-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada",
           "title": "10 mg Tirzepatida/0.6 ml Solución Inyectable",
           "detalle": "mounjaro 10 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada"
@@ -237,7 +237,7 @@
       },
       "Clivi": 7499,
       "Ahorro": 6634,
-      "Benavides": 7819,
+      "Benavides": 7818,
       "Guadalajara": 6255,
       "SanPablo": 7835,
       "Revert": 6349
@@ -255,7 +255,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 9688,
+          "price": 9658,
           "url": "https://www.benavides.com.mx/mounjaro-12-5-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada",
           "title": "12.5 mg Tirzepatida/0.6 ml Solución Inyectable",
           "detalle": "mounjaro 12 5 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada"
@@ -279,7 +279,7 @@
       },
       "Clivi": 9999,
       "Ahorro": 7760,
-      "Benavides": 9688,
+      "Benavides": 9658,
       "Guadalajara": 7750,
       "SanPablo": 10076,
       "Revert": 8499
@@ -297,7 +297,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 9688,
+          "price": 9658,
           "url": "https://www.benavides.com.mx/mounjaro-15-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada",
           "title": "15 mg Tirzepatida/0.6 ml Solución Inyectable",
           "detalle": "mounjaro 15 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada"
@@ -320,7 +320,7 @@
       },
       "Clivi": 9999,
       "Ahorro": 7760,
-      "Benavides": 9688,
+      "Benavides": 9658,
       "Guadalajara": 7750,
       "SanPablo": 8608,
       "Revert": 9999
@@ -338,7 +338,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 3177,
+          "price": 3176,
           "url": "https://www.benavides.com.mx/wegovy-0-25-mg-semaglutida-solucion-inyectable-1-pluma-precargada",
           "title": "0.25 mg Semaglutida Solución Inyectable",
           "detalle": "wegovy 0 25 mg semaglutida solucion inyectable 1 pluma precargada"
@@ -362,7 +362,7 @@
       },
       "Clivi": 4299,
       "Ahorro": 2384,
-      "Benavides": 3177,
+      "Benavides": 3176,
       "Guadalajara": 2385,
       "SanPablo": 3178,
       "Revert": 2299
@@ -422,7 +422,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 5244,
+          "price": 5243,
           "url": "https://www.benavides.com.mx/wegovy-1-mg-semaglutida-solucion-inyectable-1-pluma-precargada",
           "title": "1 mg Semaglutida Solución Inyectable",
           "detalle": "wegovy 1 mg semaglutida solucion inyectable 1 pluma precargada"
@@ -446,7 +446,7 @@
       },
       "Clivi": 5499,
       "Ahorro": 3934,
-      "Benavides": 5244,
+      "Benavides": 5243,
       "Guadalajara": 3940,
       "SanPablo": 5244,
       "Revert": 3899
@@ -464,7 +464,7 @@
           "title": "Precio verificado manualmente"
         },
         "Benavides": {
-          "price": 6643,
+          "price": 6641,
           "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada",
           "title": "1.7 mg Semaglutida Solución Inyectable",
           "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada"
@@ -488,7 +488,7 @@
       },
       "Clivi": 6999,
       "Ahorro": 4650,
-      "Benavides": 6643,
+      "Benavides": 6641,
       "Guadalajara": 4650,
       "SanPablo": 6643,
       "Revert": 4599

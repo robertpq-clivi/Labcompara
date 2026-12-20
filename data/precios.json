@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T04:24:59.078Z",
+  "generado": "2026-12-20T17:55:56.396Z",
   "fuente": "scan-labs.js",
   "labs": [
     "Labbe",
@@ -11,8 +11,12 @@
   ],
   "meta": {
     "Salud Digna": {
-      "ok": false,
-      "error": "HTTP 404 en https://api.emarketingsd.org/Citas/Citas2/SubEstudiosPorSucursalPP?estudio%5Bid%5D=2&sucursal%5Bid%5D=1&filtro=1&busqueda="
+      "ok": true,
+      "estudios": 591,
+      "errores": 0,
+      "urls": 1,
+      "ms": 526,
+      "verificado": true
     },
     "Polanco": {
       "ok": false,
@@ -23,15 +27,15 @@
       "estudios": 1066,
       "errores": 0,
       "urls": 1095,
-      "ms": 136042,
+      "ms": 126296,
       "verificado": true
     },
     "Chopo": {
       "ok": true,
-      "estudios": 726,
-      "errores": 963,
-      "urls": 1689,
-      "ms": 745255,
+      "estudios": 1299,
+      "errores": 391,
+      "urls": 1690,
+      "ms": 731663,
       "verificado": true,
       "agotado": true
     },
@@ -40,15 +44,15 @@
       "estudios": 1561,
       "errores": 0,
       "urls": 1561,
-      "ms": 91187,
+      "ms": 84727,
       "verificado": true
     },
     "OLAB": {
       "ok": true,
-      "estudios": 2072,
+      "estudios": 2068,
       "errores": 0,
       "urls": 2077,
-      "ms": 374505,
+      "ms": 369923,
       "verificado": true,
       "respaldo": "Zyte HTTP 520: {\"type\":\"/download/temporary-error\",\"title\":\"Website Ban\",\"status\":520,\"detail\":\"Zyte API could not get a ban-free response in a reasonable time. See https://docs.zyte.com/zyte-api/usage/errors.html#b"
     }
@@ -65,14 +69,16 @@
       "fuente": "publicado"
     },
     "Chopo": {
-      "emparejados": 197,
-      "arrastrados": 198,
-      "catalogo": 726,
+      "emparejados": 336,
+      "arrastrados": 59,
+      "catalogo": 1299,
       "fuente": "scan"
     },
     "Salud Digna": {
-      "emparejados": 0,
-      "fuente": "publicado"
+      "emparejados": 292,
+      "arrastrados": 29,
+      "catalogo": 591,
+      "fuente": "scan"
     },
     "LAPI": {
       "emparejados": 511,
@@ -83,7 +89,7 @@
     "OLAB": {
       "emparejados": 392,
       "arrastrados": 43,
-      "catalogo": 2072,
+      "catalogo": 2068,
       "fuente": "scan"
     }
   },
@@ -94,9 +100,9 @@
       "Polanco": 310.5,
       "Chopo": 281.45,
       "Salud Digna": 115,
-      "LAPI": 179,
+      "LAPI": 243,
       "OLAB": 284,
-      "avg": 248,
+      "avg": 259,
       "cheapest": "Salud Digna"
     },
     {
@@ -105,9 +111,9 @@
       "Polanco": 563.49,
       "Chopo": 445.9,
       "Salud Digna": 110,
-      "LAPI": 342,
+      "LAPI": 465,
       "OLAB": 499,
-      "avg": 430,
+      "avg": 450,
       "cheapest": "Salud Digna"
     },
     {
@@ -127,9 +133,9 @@
       "Polanco": 1818,
       "Chopo": 1024.4,
       "Salud Digna": 260,
-      "LAPI": 814,
+      "LAPI": 1100,
       "OLAB": 906,
-      "avg": 1017,
+      "avg": 1065,
       "cheapest": "Salud Digna"
     },
     {
@@ -149,9 +155,9 @@
       "Polanco": 124.2,
       "Chopo": 91,
       "Salud Digna": 55,
-      "LAPI": 89,
+      "LAPI": 96,
       "OLAB": null,
-      "avg": 101,
+      "avg": 103,
       "cheapest": "Salud Digna"
     },
     {
@@ -171,9 +177,9 @@
       "Polanco": 473.8,
       "Chopo": 411.45,
       "Salud Digna": 230,
-      "LAPI": 355,
+      "LAPI": 482,
       "OLAB": 419,
-      "avg": 457,
+      "avg": 478,
       "cheapest": "Salud Digna"
     },
     {
@@ -182,10 +188,10 @@
       "Polanco": 1470,
       "Chopo": 1168,
       "Salud Digna": 280,
-      "LAPI": 231,
+      "LAPI": 314,
       "OLAB": 942,
-      "avg": 747,
-      "cheapest": "LAPI"
+      "avg": 760,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Perfil Tiroideo",
@@ -204,9 +210,9 @@
       "Polanco": 166.75,
       "Chopo": 144.95,
       "Salud Digna": 65,
-      "LAPI": 89,
+      "LAPI": 138,
       "OLAB": 169,
-      "avg": 157,
+      "avg": 165,
       "cheapest": "Salud Digna"
     },
     {
@@ -259,31 +265,31 @@
       "Polanco": 339.25,
       "Chopo": 321.1,
       "Salud Digna": 195,
-      "LAPI": 233,
+      "LAPI": 317,
       "OLAB": 23342,
-      "avg": 4146,
+      "avg": 4160,
       "cheapest": "Salud Digna"
     },
     {
       "name": "CA-125 (Marcador Tumoral Ovario)",
       "Labbe": 583,
       "Polanco": 3193.2,
-      "Chopo": 1293.3,
+      "Chopo": 1307.8,
       "Salud Digna": 250,
       "LAPI": 452,
       "OLAB": 1288,
-      "avg": 1177,
+      "avg": 1179,
       "cheapest": "Salud Digna"
     },
     {
       "name": "CA 15-3 (Marcador Tumoral Mama)",
       "Labbe": 583,
       "Polanco": 4438.8,
-      "Chopo": 1822.6,
+      "Chopo": 1804.4,
       "Salud Digna": 294,
       "LAPI": 572,
       "OLAB": 915,
-      "avg": 1438,
+      "avg": 1435,
       "cheapest": "Salud Digna"
     },
     {
@@ -301,11 +307,11 @@
       "name": "Marcadores Tumorales Páncreas (CA 19-9)",
       "Labbe": 709,
       "Polanco": 5887.8,
-      "Chopo": 2340.9,
+      "Chopo": 1791.4,
       "Salud Digna": null,
       "LAPI": 572,
       "OLAB": 1662,
-      "avg": 2234,
+      "avg": 2124,
       "cheapest": "LAPI"
     },
     {
@@ -380,9 +386,9 @@
       "Polanco": 3270,
       "Chopo": 1245,
       "Salud Digna": 595,
-      "LAPI": 1160,
+      "LAPI": 1398,
       "OLAB": 759,
-      "avg": 1403,
+      "avg": 1442,
       "cheapest": "Salud Digna"
     },
     {
@@ -424,10 +430,10 @@
       "Polanco": 998,
       "Chopo": 464.1,
       "Salud Digna": null,
-      "LAPI": 311,
+      "LAPI": 422,
       "OLAB": 529,
-      "avg": 536,
-      "cheapest": "LAPI"
+      "avg": 558,
+      "cheapest": "Labbe"
     },
     {
       "name": "Coproparasitoscópico (1 muestra)",
@@ -446,9 +452,9 @@
       "Polanco": 230,
       "Chopo": 150.15,
       "Salud Digna": 70,
-      "LAPI": 145,
+      "LAPI": 180,
       "OLAB": 179,
-      "avg": 162,
+      "avg": 168,
       "cheapest": "Salud Digna"
     },
     {
@@ -523,9 +529,9 @@
       "Polanco": 460,
       "Chopo": 416.65,
       "Salud Digna": 125,
-      "LAPI": 412,
+      "LAPI": 473,
       "OLAB": 339,
-      "avg": 395,
+      "avg": 405,
       "cheapest": "Salud Digna"
     },
     {
@@ -600,9 +606,9 @@
       "Polanco": null,
       "Chopo": 769.5,
       "Salud Digna": 150,
-      "LAPI": 698,
+      "LAPI": 843,
       "OLAB": null,
-      "avg": 739,
+      "avg": 775,
       "cheapest": "Salud Digna"
     },
     {
@@ -710,9 +716,9 @@
       "Polanco": 221.95,
       "Chopo": 206.05,
       "Salud Digna": null,
-      "LAPI": 89,
+      "LAPI": 112,
       "OLAB": 284,
-      "avg": 188,
+      "avg": 192,
       "cheapest": "LAPI"
     },
     {
@@ -807,55 +813,55 @@
       "name": "Testosterona Total",
       "Labbe": 469,
       "Polanco": 2667.6,
-      "Chopo": 1075,
+      "Chopo": 1120.61,
       "Salud Digna": 185,
-      "LAPI": 279,
+      "LAPI": 380,
       "OLAB": 849,
-      "avg": 921,
+      "avg": 945,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Ferritina",
       "Labbe": 545,
       "Polanco": 1743.3,
-      "Chopo": 765.9,
+      "Chopo": 806,
       "Salud Digna": 297,
       "LAPI": 440,
       "OLAB": 799,
-      "avg": 765,
+      "avg": 772,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Vitamina B12",
       "Labbe": 608,
       "Polanco": 2288.48,
-      "Chopo": 1990.8,
+      "Chopo": 2033.2,
       "Salud Digna": 363,
       "LAPI": 294,
       "OLAB": 1484,
-      "avg": 1171,
+      "avg": 1178,
       "cheapest": "LAPI"
     },
     {
       "name": "Ácido Fólico",
       "Labbe": 496,
       "Polanco": 1584.9,
-      "Chopo": 657,
+      "Chopo": 698.1,
       "Salud Digna": 267,
       "LAPI": 401,
       "OLAB": 675,
-      "avg": 680,
+      "avg": 687,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Cortisol Sérico",
       "Labbe": 485,
       "Polanco": null,
-      "Chopo": 1432.8,
+      "Chopo": 1448.85,
       "Salud Digna": 210,
-      "LAPI": 289,
+      "LAPI": 390,
       "OLAB": 1190,
-      "avg": 721,
+      "avg": 745,
       "cheapest": "Salud Digna"
     },
     {
@@ -875,9 +881,9 @@
       "Polanco": 887.4,
       "Chopo": 338,
       "Salud Digna": 226,
-      "LAPI": 297,
+      "LAPI": 399,
       "OLAB": 355,
-      "avg": 433,
+      "avg": 450,
       "cheapest": "Salud Digna"
     },
     {
@@ -895,22 +901,22 @@
       "name": "FSH (Hormona Folículo Estimulante)",
       "Labbe": null,
       "Polanco": 989.1,
-      "Chopo": 402.3,
+      "Chopo": 398.45,
       "Salud Digna": null,
       "LAPI": 282,
       "OLAB": 417,
-      "avg": 523,
+      "avg": 522,
       "cheapest": "LAPI"
     },
     {
       "name": "LH (Hormona Luteinizante)",
       "Labbe": 363,
       "Polanco": 1080.9,
-      "Chopo": 385.2,
+      "Chopo": 381.55,
       "Salud Digna": 236,
       "LAPI": 356,
       "OLAB": 417,
-      "avg": 473,
+      "avg": 472,
       "cheapest": "Salud Digna"
     },
     {
@@ -919,42 +925,42 @@
       "Polanco": 908.1,
       "Chopo": 382.21,
       "Salud Digna": 171,
-      "LAPI": 89,
+      "LAPI": 189,
       "OLAB": null,
-      "avg": 398,
-      "cheapest": "LAPI"
+      "avg": 418,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Proteína C Reactiva (PCR)",
       "Labbe": 851,
       "Polanco": 478.4,
-      "Chopo": 411,
+      "Chopo": 423.81,
       "Salud Digna": 70,
-      "LAPI": 311,
+      "LAPI": 419,
       "OLAB": 399,
-      "avg": 420,
+      "avg": 440,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Factor Reumatoide",
       "Labbe": 249,
       "Polanco": 782.1,
-      "Chopo": 302.4,
+      "Chopo": 308.75,
       "Salud Digna": 138,
       "LAPI": 275,
       "OLAB": 1146,
-      "avg": 482,
+      "avg": 483,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Antiestreptolisinas",
       "Labbe": 255,
       "Polanco": 649.8,
-      "Chopo": 238.51,
+      "Chopo": 243.75,
       "Salud Digna": null,
       "LAPI": 250,
       "OLAB": null,
-      "avg": 348,
+      "avg": 350,
       "cheapest": "Chopo"
     },
     {
@@ -1060,11 +1066,11 @@
       "name": "DHEA-S (Sulfato de Dehidroepiandrosterona)",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 1234.8,
+      "Chopo": 1261,
       "Salud Digna": 273,
       "LAPI": 407,
       "OLAB": 942,
-      "avg": 714,
+      "avg": 721,
       "cheapest": "Salud Digna"
     },
     {
@@ -1093,11 +1099,11 @@
       "name": "Sangre Oculta en Heces",
       "Labbe": 193,
       "Polanco": 873.9,
-      "Chopo": 322.2,
+      "Chopo": 328.91,
       "Salud Digna": 55,
       "LAPI": 233,
       "OLAB": 479,
-      "avg": 359,
+      "avg": 360,
       "cheapest": "Salud Digna"
     },
     {
@@ -1128,9 +1134,9 @@
       "Polanco": 749.7,
       "Chopo": 234.66,
       "Salud Digna": 330,
-      "LAPI": 271,
+      "LAPI": 367,
       "OLAB": null,
-      "avg": 396,
+      "avg": 420,
       "cheapest": "Chopo"
     },
     {
@@ -1159,11 +1165,11 @@
       "name": "Antígeno Superficie Hepatitis B",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 800.1,
+      "Chopo": 825.5,
       "Salud Digna": 315,
       "LAPI": 385,
       "OLAB": null,
-      "avg": 500,
+      "avg": 509,
       "cheapest": "Salud Digna"
     },
     {
@@ -1258,22 +1264,22 @@
       "name": "Coproparasitoscópico 3 Muestras",
       "Labbe": 297,
       "Polanco": 782.1,
-      "Chopo": 260.11,
+      "Chopo": 265.85,
       "Salud Digna": null,
       "LAPI": 240,
       "OLAB": 319,
-      "avg": 380,
+      "avg": 381,
       "cheapest": "LAPI"
     },
     {
       "name": "Procalcitonina",
       "Labbe": 987,
       "Polanco": 7245,
-      "Chopo": 2676.6,
+      "Chopo": 2733.9,
       "Salud Digna": 775,
       "LAPI": 1066,
       "OLAB": 2035,
-      "avg": 2464,
+      "avg": 2474,
       "cheapest": "Salud Digna"
     },
     {
@@ -1478,11 +1484,11 @@
       "name": "17 Hidroxipregnenolona",
       "Labbe": null,
       "Polanco": 6647.4,
-      "Chopo": 1912.5,
+      "Chopo": 2131.35,
       "Salud Digna": null,
       "LAPI": null,
       "OLAB": 1457,
-      "avg": 3339,
+      "avg": 3412,
       "cheapest": "OLAB"
     },
     {
@@ -1522,11 +1528,11 @@
       "name": "AC Anti-Cardiolipina",
       "Labbe": null,
       "Polanco": 1747.8,
-      "Chopo": 644.4,
-      "Salud Digna": 407,
+      "Chopo": 671.45,
+      "Salud Digna": 295,
       "LAPI": null,
       "OLAB": 826,
-      "avg": 906,
+      "avg": 885,
       "cheapest": "Salud Digna"
     },
     {
@@ -1577,11 +1583,11 @@
       "name": "Ac Anti-Nucleares",
       "Labbe": 811,
       "Polanco": 3898.8,
-      "Chopo": 1618.2,
+      "Chopo": 1602.9,
       "Salud Digna": 419,
       "LAPI": 795,
       "OLAB": 790,
-      "avg": 1389,
+      "avg": 1386,
       "cheapest": "Salud Digna"
     },
     {
@@ -1599,11 +1605,11 @@
       "name": "AC IgG Leche de Vaca",
       "Labbe": null,
       "Polanco": 1333.8,
-      "Chopo": 559.8,
+      "Chopo": 594.74,
       "Salud Digna": null,
       "LAPI": null,
       "OLAB": 1528,
-      "avg": 1141,
+      "avg": 1152,
       "cheapest": "Chopo"
     },
     {
@@ -1654,11 +1660,11 @@
       "name": "Ac. Anti - Brucella ( Rosa de Bengala )",
       "Labbe": 450,
       "Polanco": 1058.4,
-      "Chopo": 249.3,
+      "Chopo": 260,
       "Salud Digna": 187,
       "LAPI": 441,
       "OLAB": 515,
-      "avg": 483,
+      "avg": 485,
       "cheapest": "Salud Digna"
     },
     {
@@ -1699,10 +1705,10 @@
       "Labbe": 717,
       "Polanco": 1747.8,
       "Chopo": null,
-      "Salud Digna": 1470,
+      "Salud Digna": 816,
       "LAPI": 717,
       "OLAB": 639,
-      "avg": 1058,
+      "avg": 927,
       "cheapest": "OLAB"
     },
     {
@@ -1710,10 +1716,10 @@
       "Labbe": 628,
       "Polanco": 1651.5,
       "Chopo": null,
-      "Salud Digna": 407,
+      "Salud Digna": 295,
       "LAPI": 616,
       "OLAB": null,
-      "avg": 826,
+      "avg": 798,
       "cheapest": "Salud Digna"
     },
     {
@@ -1797,11 +1803,11 @@
       "name": "Ac. Anti - Cisticerco",
       "Labbe": 534,
       "Polanco": null,
-      "Chopo": 766.79,
+      "Chopo": 767.65,
       "Salud Digna": null,
       "LAPI": 524,
       "OLAB": 1537,
-      "avg": 840,
+      "avg": 841,
       "cheapest": "LAPI"
     },
     {
@@ -1841,11 +1847,11 @@
       "name": "Ac. Anti - DNA de Una Cadena",
       "Labbe": 534,
       "Polanco": null,
-      "Chopo": 1422,
+      "Chopo": 1511.25,
       "Salud Digna": null,
       "LAPI": 524,
       "OLAB": 1039,
-      "avg": 880,
+      "avg": 902,
       "cheapest": "LAPI"
     },
     {
@@ -1885,11 +1891,11 @@
       "name": "Ac. Anti - Fosfolípidos IgG",
       "Labbe": 564,
       "Polanco": null,
-      "Chopo": 395.11,
+      "Chopo": 403.65,
       "Salud Digna": null,
       "LAPI": 506,
       "OLAB": 853,
-      "avg": 580,
+      "avg": 582,
       "cheapest": "Chopo"
     },
     {
@@ -1907,11 +1913,11 @@
       "name": "Ac. Anti - Fosfolípidos IgM",
       "Labbe": 487,
       "Polanco": null,
-      "Chopo": 380.7,
+      "Chopo": 388.7,
       "Salud Digna": null,
       "LAPI": 406,
       "OLAB": 479,
-      "avg": 438,
+      "avg": 440,
       "cheapest": "Chopo"
     },
     {
@@ -1930,11 +1936,11 @@
       "Labbe": 509,
       "Polanco": null,
       "Chopo": null,
-      "Salud Digna": 553,
+      "Salud Digna": 340,
       "LAPI": 499,
       "OLAB": null,
-      "avg": 520,
-      "cheapest": "LAPI"
+      "avg": 449,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Ac. Anti - Hepatitis A (IgM)",
@@ -2006,12 +2012,12 @@
       "name": "Ac. Anti - Insulina",
       "Labbe": 685,
       "Polanco": 3084.3,
-      "Chopo": 742.5,
-      "Salud Digna": 850,
+      "Chopo": 689.65,
+      "Salud Digna": 583,
       "LAPI": 672,
       "OLAB": 799,
-      "avg": 1139,
-      "cheapest": "LAPI"
+      "avg": 1085,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Ac. Anti - Islotes de Langerhans",
@@ -2051,11 +2057,11 @@
       "Labbe": 900,
       "Polanco": null,
       "Chopo": null,
-      "Salud Digna": 1020,
+      "Salud Digna": 700,
       "LAPI": 883,
       "OLAB": null,
-      "avg": 934,
-      "cheapest": "LAPI"
+      "avg": 828,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Ac. Anti - Membrana Basal Glomerular",
@@ -2128,10 +2134,10 @@
       "Labbe": 1046,
       "Polanco": null,
       "Chopo": null,
-      "Salud Digna": 1060,
+      "Salud Digna": 768,
       "LAPI": 1026,
       "OLAB": 506,
-      "avg": 910,
+      "avg": 837,
       "cheapest": "OLAB"
     },
     {
@@ -2172,10 +2178,10 @@
       "Labbe": 835,
       "Polanco": 2992.5,
       "Chopo": null,
-      "Salud Digna": 1230,
+      "Salud Digna": 888,
       "LAPI": 819,
       "OLAB": null,
-      "avg": 1469,
+      "avg": 1384,
       "cheapest": "LAPI"
     },
     {
@@ -2271,10 +2277,10 @@
       "Labbe": 1395,
       "Polanco": null,
       "Chopo": null,
-      "Salud Digna": 1050,
+      "Salud Digna": 762,
       "LAPI": 1170,
       "OLAB": null,
-      "avg": 1205,
+      "avg": 1109,
       "cheapest": "Salud Digna"
     },
     {
@@ -2337,10 +2343,10 @@
       "Labbe": 715,
       "Polanco": 4287.6,
       "Chopo": null,
-      "Salud Digna": 2205,
+      "Salud Digna": 1216,
       "LAPI": 715,
       "OLAB": null,
-      "avg": 1981,
+      "avg": 1733,
       "cheapest": "Labbe"
     },
     {
@@ -2436,11 +2442,11 @@
       "Labbe": 441,
       "Polanco": 1230.3,
       "Chopo": null,
-      "Salud Digna": 553,
+      "Salud Digna": 400,
       "LAPI": 432,
       "OLAB": 515,
-      "avg": 634,
-      "cheapest": "LAPI"
+      "avg": 604,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Ac. Anti-Helicobacter pylori IgM",
@@ -2501,11 +2507,11 @@
       "name": "Ac. Anti-Músculo liso",
       "Labbe": 1955,
       "Polanco": 5105.7,
-      "Chopo": 2091.61,
+      "Chopo": 2071.55,
       "Salud Digna": 500,
       "LAPI": 1102,
       "OLAB": 728,
-      "avg": 1914,
+      "avg": 1910,
       "cheapest": "Salud Digna"
     },
     {
@@ -2578,11 +2584,11 @@
       "name": "Ácido valproico (valproato)",
       "Labbe": 475,
       "Polanco": 1930.5,
-      "Chopo": 774.9,
-      "Salud Digna": 337,
+      "Chopo": 823.55,
+      "Salud Digna": 260,
       "LAPI": 466,
       "OLAB": 844,
-      "avg": 805,
+      "avg": 800,
       "cheapest": "Salud Digna"
     },
     {
@@ -2656,10 +2662,10 @@
       "Labbe": 5420,
       "Polanco": 3783.6,
       "Chopo": null,
-      "Salud Digna": 794,
+      "Salud Digna": 695,
       "LAPI": 1624,
       "OLAB": null,
-      "avg": 2905,
+      "avg": 2881,
       "cheapest": "Salud Digna"
     },
     {
@@ -2677,22 +2683,22 @@
       "name": "Alcohol etílico en orina",
       "Labbe": 326,
       "Polanco": 756.9,
-      "Chopo": 307.81,
+      "Chopo": 330.19,
       "Salud Digna": 125,
       "LAPI": 320,
       "OLAB": 1368,
-      "avg": 534,
+      "avg": 538,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Alcohol etílico en sangre",
       "Labbe": 326,
       "Polanco": 1506.6,
-      "Chopo": 331.2,
+      "Chopo": 341.9,
       "Salud Digna": 125,
       "LAPI": 320,
       "OLAB": 3990,
-      "avg": 1100,
+      "avg": 1102,
       "cheapest": "Salud Digna"
     },
     {
@@ -2710,11 +2716,11 @@
       "name": "Aldosterona",
       "Labbe": 757,
       "Polanco": 2189.7,
-      "Chopo": 715.5,
+      "Chopo": 730.6,
       "Salud Digna": 409,
       "LAPI": 742,
       "OLAB": 790,
-      "avg": 934,
+      "avg": 936,
       "cheapest": "Salud Digna"
     },
     {
@@ -2743,11 +2749,11 @@
       "name": "Alfa -2 - Macroglobulina en suero",
       "Labbe": 732,
       "Polanco": null,
-      "Chopo": 169.2,
+      "Chopo": 183.29,
       "Salud Digna": null,
       "LAPI": 718,
       "OLAB": 1635,
-      "avg": 814,
+      "avg": 817,
       "cheapest": "Chopo"
     },
     {
@@ -2765,44 +2771,44 @@
       "name": "Alfa-Fetoproteína (marcador Prenatal)",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 1363.5,
+      "Chopo": 1300,
       "Salud Digna": 275,
       "LAPI": null,
       "OLAB": 1626,
-      "avg": 1088,
+      "avg": 1067,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Aluminio (Orina)",
       "Labbe": 1121,
       "Polanco": null,
-      "Chopo": 226.8,
+      "Chopo": 238.55,
       "Salud Digna": null,
       "LAPI": 739,
       "OLAB": 1137,
-      "avg": 806,
+      "avg": 809,
       "cheapest": "Chopo"
     },
     {
       "name": "Aluminio (Suero)",
       "Labbe": 1121,
       "Polanco": 2988,
-      "Chopo": 321.3,
-      "Salud Digna": 1138,
+      "Chopo": 364.65,
+      "Salud Digna": 724,
       "LAPI": 454,
       "OLAB": 1217,
-      "avg": 1207,
+      "avg": 1145,
       "cheapest": "Chopo"
     },
     {
       "name": "Amiba en fresco",
       "Labbe": 135,
       "Polanco": null,
-      "Chopo": 166.49,
+      "Chopo": 120.25,
       "Salud Digna": 60,
       "LAPI": 132,
       "OLAB": 284,
-      "avg": 155,
+      "avg": 146,
       "cheapest": "Salud Digna"
     },
     {
@@ -2853,7 +2859,7 @@
       "name": "Amiodarone",
       "Labbe": 2897,
       "Polanco": null,
-      "Chopo": 1554.3,
+      "Chopo": 1555.44,
       "Salud Digna": null,
       "LAPI": 2840,
       "OLAB": 1955,
@@ -2886,11 +2892,11 @@
       "name": "Androstenediona",
       "Labbe": 336,
       "Polanco": 1725.3,
-      "Chopo": 639,
+      "Chopo": 665.6,
       "Salud Digna": 305,
       "LAPI": 394,
       "OLAB": null,
-      "avg": 680,
+      "avg": 685,
       "cheapest": "Salud Digna"
     },
     {
@@ -2908,11 +2914,11 @@
       "name": "Anfetaminas en Orina",
       "Labbe": 302,
       "Polanco": 756.9,
-      "Chopo": 166.49,
+      "Chopo": 178.76,
       "Salud Digna": null,
       "LAPI": 296,
       "OLAB": null,
-      "avg": 380,
+      "avg": 383,
       "cheapest": "Chopo"
     },
     {
@@ -2963,11 +2969,11 @@
       "name": "Anticuerpos Heterofilos",
       "Labbe": null,
       "Polanco": 1214.1,
-      "Chopo": 367.2,
+      "Chopo": 412.75,
       "Salud Digna": 255,
       "LAPI": null,
       "OLAB": 2017,
-      "avg": 963,
+      "avg": 975,
       "cheapest": "Salud Digna"
     },
     {
@@ -2985,11 +2991,11 @@
       "name": "Antigeno e Virus Hepatitis B (HBeAg)",
       "Labbe": null,
       "Polanco": 1023.5,
-      "Chopo": 384.3,
+      "Chopo": 400.4,
       "Salud Digna": 425,
       "LAPI": null,
       "OLAB": 577,
-      "avg": 602,
+      "avg": 606,
       "cheapest": "Chopo"
     },
     {
@@ -3007,11 +3013,11 @@
       "name": "Antígeno Prostático Libre",
       "Labbe": 527,
       "Polanco": null,
-      "Chopo": 643.5,
+      "Chopo": 637.65,
       "Salud Digna": null,
       "LAPI": 527,
       "OLAB": null,
-      "avg": 566,
+      "avg": 564,
       "cheapest": "Labbe"
     },
     {
@@ -3062,11 +3068,11 @@
       "name": "Arsénico en Sangre",
       "Labbe": 1003,
       "Polanco": 3501,
-      "Chopo": 694.81,
-      "Salud Digna": 1090,
+      "Chopo": 716.95,
+      "Salud Digna": 932,
       "LAPI": 984,
       "OLAB": 1324,
-      "avg": 1433,
+      "avg": 1410,
       "cheapest": "Chopo"
     },
     {
@@ -3084,11 +3090,11 @@
       "name": "Azúcares Reductores en Heces",
       "Labbe": 148,
       "Polanco": 310.5,
-      "Chopo": 248.4,
+      "Chopo": 261.3,
       "Salud Digna": 38,
       "LAPI": 145,
       "OLAB": null,
-      "avg": 178,
+      "avg": 181,
       "cheapest": "Salud Digna"
     },
     {
@@ -3117,22 +3123,22 @@
       "name": "Barbitúricos en Orina",
       "Labbe": 302,
       "Polanco": 1487.7,
-      "Chopo": 184.5,
-      "Salud Digna": 576,
+      "Chopo": 190.45,
+      "Salud Digna": 331,
       "LAPI": 296,
       "OLAB": null,
-      "avg": 569,
+      "avg": 521,
       "cheapest": "Chopo"
     },
     {
       "name": "Benzodiacepinas en Orina",
       "Labbe": 293,
       "Polanco": null,
-      "Chopo": 182.7,
+      "Chopo": 179.39,
       "Salud Digna": 435,
       "LAPI": 288,
       "OLAB": null,
-      "avg": 300,
+      "avg": 299,
       "cheapest": "Chopo"
     },
     {
@@ -3194,22 +3200,22 @@
       "name": "CA 27-29",
       "Labbe": 1115,
       "Polanco": 3610.8,
-      "Chopo": 1521.65,
+      "Chopo": 1506.7,
       "Salud Digna": 939,
       "LAPI": 1115,
       "OLAB": 1190,
-      "avg": 1582,
+      "avg": 1579,
       "cheapest": "Salud Digna"
     },
     {
       "name": "CA 72-4 (Colon)",
       "Labbe": 1329,
       "Polanco": 9774.9,
-      "Chopo": 4005.9,
-      "Salud Digna": 658,
+      "Chopo": 3719.95,
+      "Salud Digna": 445,
       "LAPI": 1303,
       "OLAB": 3137,
-      "avg": 3368,
+      "avg": 3285,
       "cheapest": "Salud Digna"
     },
     {
@@ -3249,11 +3255,11 @@
       "name": "Cadmio en Sangre",
       "Labbe": 803,
       "Polanco": null,
-      "Chopo": 296.1,
-      "Salud Digna": 1086,
+      "Chopo": 311.34,
+      "Salud Digna": 608,
       "LAPI": 787,
       "OLAB": 1253,
-      "avg": 845,
+      "avg": 752,
       "cheapest": "Chopo"
     },
     {
@@ -3337,22 +3343,22 @@
       "name": "Canabinoides en Orina",
       "Labbe": 293,
       "Polanco": 1690.2,
-      "Chopo": 333,
+      "Chopo": 353.6,
       "Salud Digna": null,
       "LAPI": 288,
       "OLAB": null,
-      "avg": 651,
+      "avg": 656,
       "cheapest": "LAPI"
     },
     {
       "name": "Carbamazepina",
       "Labbe": 468,
       "Polanco": null,
-      "Chopo": 271.8,
+      "Chopo": 291.86,
       "Salud Digna": null,
       "LAPI": 459,
       "OLAB": 684,
-      "avg": 471,
+      "avg": 476,
       "cheapest": "Chopo"
     },
     {
@@ -3360,10 +3366,10 @@
       "Labbe": 1082,
       "Polanco": 773.1,
       "Chopo": 284.05,
-      "Salud Digna": 586,
+      "Salud Digna": 399,
       "LAPI": 1082,
       "OLAB": null,
-      "avg": 761,
+      "avg": 724,
       "cheapest": "Chopo"
     },
     {
@@ -3447,22 +3453,22 @@
       "name": "Ciclosporina",
       "Labbe": 1718,
       "Polanco": 3461.4,
-      "Chopo": 1265.4,
+      "Chopo": 1357.85,
       "Salud Digna": 615,
       "LAPI": 1684,
       "OLAB": 1528,
-      "avg": 1712,
+      "avg": 1727,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Cistatina C",
       "Labbe": 1207,
       "Polanco": 2737.8,
-      "Chopo": 1053.65,
+      "Chopo": 1043.25,
       "Salud Digna": 625,
       "LAPI": 1305,
       "OLAB": 915,
-      "avg": 1307,
+      "avg": 1306,
       "cheapest": "Salud Digna"
     },
     {
@@ -3491,11 +3497,11 @@
       "name": "Citología de Moco Fecal",
       "Labbe": 135,
       "Polanco": null,
-      "Chopo": 359.1,
+      "Chopo": 381.55,
       "Salud Digna": 68,
       "LAPI": 132,
       "OLAB": 550,
-      "avg": 249,
+      "avg": 253,
       "cheapest": "Salud Digna"
     },
     {
@@ -3568,11 +3574,11 @@
       "name": "Clonazepam",
       "Labbe": 907,
       "Polanco": 3427.2,
-      "Chopo": 1224,
+      "Chopo": 1199.9,
       "Salud Digna": null,
       "LAPI": 907,
       "OLAB": null,
-      "avg": 1616,
+      "avg": 1610,
       "cheapest": "Labbe"
     },
     {
@@ -3591,10 +3597,10 @@
       "Labbe": 210,
       "Polanco": null,
       "Chopo": null,
-      "Salud Digna": 180,
+      "Salud Digna": 122,
       "LAPI": 206,
       "OLAB": null,
-      "avg": 199,
+      "avg": 179,
       "cheapest": "Salud Digna"
     },
     {
@@ -3612,44 +3618,44 @@
       "name": "Cobre en Orina",
       "Labbe": 1046,
       "Polanco": null,
-      "Chopo": 202.5,
+      "Chopo": 221.65,
       "Salud Digna": null,
       "LAPI": 338,
       "OLAB": null,
-      "avg": 529,
+      "avg": 535,
       "cheapest": "Chopo"
     },
     {
       "name": "Cobre en Orina 24 Horas",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 279,
-      "Salud Digna": 773,
+      "Chopo": 304.85,
+      "Salud Digna": 551,
       "LAPI": null,
       "OLAB": 1128,
-      "avg": 727,
+      "avg": 661,
       "cheapest": "Chopo"
     },
     {
       "name": "Cobre Sérico",
       "Labbe": 1046,
       "Polanco": 1069.2,
-      "Chopo": 385.2,
-      "Salud Digna": 773,
+      "Chopo": 397.15,
+      "Salud Digna": 534,
       "LAPI": 754,
       "OLAB": 1173,
-      "avg": 867,
+      "avg": 829,
       "cheapest": "Chopo"
     },
     {
       "name": "Cocaína en Orina",
       "Labbe": 302,
       "Polanco": 756.9,
-      "Chopo": 198,
+      "Chopo": 210.6,
       "Salud Digna": null,
       "LAPI": 296,
       "OLAB": null,
-      "avg": 388,
+      "avg": 391,
       "cheapest": "Chopo"
     },
     {
@@ -3678,11 +3684,11 @@
       "name": "Complejos Inmunes Circulantes",
       "Labbe": 444,
       "Polanco": 2127.6,
-      "Chopo": 886.51,
+      "Chopo": 932.76,
       "Salud Digna": null,
       "LAPI": 436,
       "OLAB": 1030,
-      "avg": 985,
+      "avg": 994,
       "cheapest": "LAPI"
     },
     {
@@ -3700,7 +3706,18 @@
       "name": "Complemento C3",
       "Labbe": 1177,
       "Polanco": 1242,
-      "Chopo": 287.99,
+      "Chopo": 302.9,
+      "Salud Digna": 250,
+      "LAPI": 1154,
+      "OLAB": 559,
+      "avg": 781,
+      "cheapest": "Salud Digna"
+    },
+    {
+      "name": "Complemento C4",
+      "Labbe": 1177,
+      "Polanco": 1242,
+      "Chopo": 287.96,
       "Salud Digna": 250,
       "LAPI": 1154,
       "OLAB": 559,
@@ -3708,36 +3725,25 @@
       "cheapest": "Salud Digna"
     },
     {
-      "name": "Complemento C4",
-      "Labbe": 1177,
-      "Polanco": 1242,
-      "Chopo": 273.6,
-      "Salud Digna": 250,
-      "LAPI": 1154,
-      "OLAB": 559,
-      "avg": 776,
-      "cheapest": "Salud Digna"
-    },
-    {
       "name": "Complemento C5",
       "Labbe": 1622,
       "Polanco": 2161.8,
       "Chopo": null,
-      "Salud Digna": 1806,
+      "Salud Digna": 999,
       "LAPI": 1622,
       "OLAB": 2577,
-      "avg": 1958,
-      "cheapest": "Labbe"
+      "avg": 1796,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Complemento Hemolítico CH 50 %",
       "Labbe": 17406,
       "Polanco": null,
-      "Chopo": 906.3,
+      "Chopo": 925.6,
       "Salud Digna": 509,
       "LAPI": null,
       "OLAB": 5173,
-      "avg": 5999,
+      "avg": 6003,
       "cheapest": "Salud Digna"
     },
     {
@@ -3777,11 +3783,11 @@
       "name": "Coproparasitoscópico 2 Muestras",
       "Labbe": 200,
       "Polanco": 758.7,
-      "Chopo": 314.09,
+      "Chopo": 321.1,
       "Salud Digna": null,
       "LAPI": 196,
       "OLAB": 275,
-      "avg": 349,
+      "avg": 350,
       "cheapest": "LAPI"
     },
     {
@@ -3800,11 +3806,11 @@
       "Labbe": 454,
       "Polanco": 2909.7,
       "Chopo": null,
-      "Salud Digna": null,
+      "Salud Digna": 353,
       "LAPI": 445,
       "OLAB": null,
-      "avg": 1270,
-      "cheapest": "LAPI"
+      "avg": 1040,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Cortisol Sérico (Vespertino)",
@@ -3821,11 +3827,11 @@
       "name": "Cotinina (Nicotina)",
       "Labbe": 401,
       "Polanco": null,
-      "Chopo": 2025,
+      "Chopo": 2172.96,
       "Salud Digna": null,
       "LAPI": 394,
       "OLAB": null,
-      "avg": 940,
+      "avg": 989,
       "cheapest": "LAPI"
     },
     {
@@ -3887,29 +3893,29 @@
       "name": "Cromo en Sangre",
       "Labbe": 803,
       "Polanco": 3622.5,
-      "Chopo": 564.31,
-      "Salud Digna": 1100,
+      "Chopo": 523.9,
+      "Salud Digna": 799,
       "LAPI": 787,
       "OLAB": 1430,
-      "avg": 1384,
+      "avg": 1328,
       "cheapest": "Chopo"
     },
     {
       "name": "Cromogranina A",
       "Labbe": 2056,
       "Polanco": 4682.7,
-      "Chopo": 1726.21,
+      "Chopo": 1834.3,
       "Salud Digna": 893,
       "LAPI": 2016,
       "OLAB": 1893,
-      "avg": 2211,
+      "avg": 2229,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Cuadruple Marcador con Interpretacion Genetista",
       "Labbe": 3877,
       "Polanco": 8737.7,
-      "Chopo": 1687.5,
+      "Chopo": 1688.7,
       "Salud Digna": null,
       "LAPI": null,
       "OLAB": 3093,
@@ -4162,11 +4168,11 @@
       "name": "Cyfra 21.1 (Marcador Tumoral)",
       "Labbe": 1329,
       "Polanco": null,
-      "Chopo": 1119.6,
+      "Chopo": 1155.06,
       "Salud Digna": null,
       "LAPI": 978,
       "OLAB": 2719,
-      "avg": 1536,
+      "avg": 1545,
       "cheapest": "LAPI"
     },
     {
@@ -4206,11 +4212,11 @@
       "name": "Dehidroepiandrosterona (DHEA)",
       "Labbe": 308,
       "Polanco": 2449.8,
-      "Chopo": 908.11,
+      "Chopo": 927.55,
       "Salud Digna": 205,
       "LAPI": 328,
       "OLAB": 657,
-      "avg": 809,
+      "avg": 813,
       "cheapest": "Salud Digna"
     },
     {
@@ -4218,10 +4224,10 @@
       "Labbe": 2318,
       "Polanco": 14420.7,
       "Chopo": null,
-      "Salud Digna": 2035,
+      "Salud Digna": 1315,
       "LAPI": 2318,
       "OLAB": null,
-      "avg": 5273,
+      "avg": 5093,
       "cheapest": "Salud Digna"
     },
     {
@@ -4239,11 +4245,11 @@
       "name": "Digoxina",
       "Labbe": 489,
       "Polanco": 2007.9,
-      "Chopo": 408.6,
+      "Chopo": 459.55,
       "Salud Digna": 125,
       "LAPI": 480,
       "OLAB": 1333,
-      "avg": 807,
+      "avg": 816,
       "cheapest": "Salud Digna"
     },
     {
@@ -4305,11 +4311,11 @@
       "name": "Electroforesis de Hemoglobina",
       "Labbe": 1173,
       "Polanco": null,
-      "Chopo": 629.1,
-      "Salud Digna": 1324,
+      "Chopo": 655.85,
+      "Salud Digna": 956,
       "LAPI": 1150,
       "OLAB": 790,
-      "avg": 1013,
+      "avg": 945,
       "cheapest": "Chopo"
     },
     {
@@ -4317,11 +4323,11 @@
       "Labbe": 1168,
       "Polanco": 1260,
       "Chopo": 432.25,
-      "Salud Digna": 570,
+      "Salud Digna": 396,
       "LAPI": 1145,
       "OLAB": 1306,
-      "avg": 980,
-      "cheapest": "Chopo"
+      "avg": 951,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Electroforesis de Proteina en Orina",
@@ -4371,11 +4377,11 @@
       "name": "Enolasa Neurona Especifica",
       "Labbe": null,
       "Polanco": 3440.7,
-      "Chopo": 1005.3,
+      "Chopo": 1109.55,
       "Salud Digna": 555,
       "LAPI": null,
       "OLAB": 2284,
-      "avg": 1821,
+      "avg": 1847,
       "cheapest": "Salud Digna"
     },
     {
@@ -4470,11 +4476,11 @@
       "name": "Estriol Total",
       "Labbe": 1035,
       "Polanco": null,
-      "Chopo": 3121.2,
+      "Chopo": 3220.1,
       "Salud Digna": null,
       "LAPI": 1015,
       "OLAB": null,
-      "avg": 1724,
+      "avg": 1757,
       "cheapest": "LAPI"
     },
     {
@@ -4493,10 +4499,10 @@
       "Labbe": 668,
       "Polanco": 7003.8,
       "Chopo": 3078.4,
-      "Salud Digna": 1370,
+      "Salud Digna": 988,
       "LAPI": 439,
       "OLAB": null,
-      "avg": 2512,
+      "avg": 2435,
       "cheapest": "LAPI"
     },
     {
@@ -4514,11 +4520,11 @@
       "name": "Factor de Necrosis Tumoral Alfa",
       "Labbe": 1028,
       "Polanco": null,
-      "Chopo": 1022.4,
+      "Chopo": 1054.95,
       "Salud Digna": null,
       "LAPI": 1008,
       "OLAB": 2773,
-      "avg": 1458,
+      "avg": 1466,
       "cheapest": "LAPI"
     },
     {
@@ -4559,10 +4565,10 @@
       "Labbe": 3338,
       "Polanco": 9949.5,
       "Chopo": null,
-      "Salud Digna": 4280,
+      "Salud Digna": 3290,
       "LAPI": 3273,
       "OLAB": 3919,
-      "avg": 4952,
+      "avg": 4754,
       "cheapest": "LAPI"
     },
     {
@@ -4581,10 +4587,10 @@
       "Labbe": 2916,
       "Polanco": null,
       "Chopo": 511.55,
-      "Salud Digna": 1144,
+      "Salud Digna": 910,
       "LAPI": 1044,
       "OLAB": 8773,
-      "avg": 2878,
+      "avg": 2831,
       "cheapest": "Chopo"
     },
     {
@@ -4646,11 +4652,11 @@
       "name": "Fenobarbital",
       "Labbe": 258,
       "Polanco": 1502.1,
-      "Chopo": 360.9,
+      "Chopo": 1071.85,
       "Salud Digna": 320,
       "LAPI": 253,
       "OLAB": 710,
-      "avg": 567,
+      "avg": 686,
       "cheapest": "LAPI"
     },
     {
@@ -4679,11 +4685,11 @@
       "name": "Fosfatasa Acida y Fracción Prostática",
       "Labbe": 752,
       "Polanco": null,
-      "Chopo": 480.36,
+      "Chopo": 490.1,
       "Salud Digna": null,
       "LAPI": 737,
       "OLAB": null,
-      "avg": 656,
+      "avg": 660,
       "cheapest": "Chopo"
     },
     {
@@ -4713,10 +4719,10 @@
       "Labbe": 737,
       "Polanco": 2217.6,
       "Chopo": 446.55,
-      "Salud Digna": 554,
+      "Salud Digna": 475,
       "LAPI": 522,
       "OLAB": 1110,
-      "avg": 931,
+      "avg": 918,
       "cheapest": "Chopo"
     },
     {
@@ -4734,23 +4740,23 @@
       "name": "Gabapentina",
       "Labbe": 2841,
       "Polanco": 2969.1,
-      "Chopo": 774,
+      "Chopo": 814.45,
       "Salud Digna": null,
       "LAPI": 2785,
       "OLAB": 2399,
-      "avg": 2354,
+      "avg": 2362,
       "cheapest": "Chopo"
     },
     {
       "name": "Gastrina",
       "Labbe": 773,
       "Polanco": null,
-      "Chopo": 589.5,
-      "Salud Digna": 600,
+      "Chopo": 626.6,
+      "Salud Digna": 415,
       "LAPI": 439,
       "OLAB": null,
-      "avg": 600,
-      "cheapest": "LAPI"
+      "avg": 563,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Genotipo Hepatitis C",
@@ -4855,22 +4861,22 @@
       "name": "Haptoglobina",
       "Labbe": 610,
       "Polanco": 1883.7,
-      "Chopo": 637.2,
+      "Chopo": 664.3,
       "Salud Digna": 433,
       "LAPI": 598,
       "OLAB": 2373,
-      "avg": 1089,
+      "avg": 1094,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Helicobacter Pylori (PCR)",
       "Labbe": 4801,
       "Polanco": 4968,
-      "Chopo": 2626,
+      "Chopo": 463.45,
       "Salud Digna": null,
       "LAPI": 4707,
       "OLAB": 10133,
-      "avg": 5447,
+      "avg": 5014,
       "cheapest": "Chopo"
     },
     {
@@ -4932,11 +4938,11 @@
       "name": "Histamina",
       "Labbe": null,
       "Polanco": 10430.1,
-      "Chopo": 4274.1,
+      "Chopo": 4277.65,
       "Salud Digna": 1140,
       "LAPI": null,
       "OLAB": 2408,
-      "avg": 4563,
+      "avg": 4564,
       "cheapest": "Salud Digna"
     },
     {
@@ -4987,11 +4993,11 @@
       "name": "Hormona de crecimiento",
       "Labbe": 359,
       "Polanco": 720,
-      "Chopo": 271.8,
+      "Chopo": 283.4,
       "Salud Digna": 243,
       "LAPI": 346,
       "OLAB": 453,
-      "avg": 399,
+      "avg": 401,
       "cheapest": "Salud Digna"
     },
     {
@@ -5053,22 +5059,22 @@
       "name": "Inhibina A",
       "Labbe": 1665,
       "Polanco": 6554.7,
-      "Chopo": 1477.81,
+      "Chopo": 1372.15,
       "Salud Digna": null,
       "LAPI": 1392,
       "OLAB": null,
-      "avg": 2772,
-      "cheapest": "LAPI"
+      "avg": 2746,
+      "cheapest": "Chopo"
     },
     {
       "name": "Inhibina B",
       "Labbe": 1804,
       "Polanco": 6210,
-      "Chopo": 2527.2,
+      "Chopo": 2685.81,
       "Salud Digna": 2136,
       "LAPI": 1392,
       "OLAB": 4488,
-      "avg": 3093,
+      "avg": 3119,
       "cheapest": "LAPI"
     },
     {
@@ -5119,33 +5125,33 @@
       "name": "Inmunoglobulina D ( IgD )",
       "Labbe": 952,
       "Polanco": 2934.9,
-      "Chopo": 979.2,
-      "Salud Digna": 542,
+      "Chopo": 1040.65,
+      "Salud Digna": 436,
       "LAPI": 952,
       "OLAB": 1244,
-      "avg": 1267,
+      "avg": 1260,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Inmunoglobulina E (IgE)",
       "Labbe": 1110,
       "Polanco": null,
-      "Chopo": 1345.5,
+      "Chopo": 1374.1,
       "Salud Digna": null,
       "LAPI": 1089,
       "OLAB": null,
-      "avg": 1182,
+      "avg": 1191,
       "cheapest": "LAPI"
     },
     {
       "name": "Inmunoglobulina Estimulante de Tiroides",
       "Labbe": 3936,
       "Polanco": null,
-      "Chopo": 8783.1,
+      "Chopo": 9152.64,
       "Salud Digna": null,
       "LAPI": 3859,
       "OLAB": 10195,
-      "avg": 6693,
+      "avg": 6786,
       "cheapest": "LAPI"
     },
     {
@@ -5185,11 +5191,11 @@
       "name": "Interleucina 6",
       "Labbe": 1000,
       "Polanco": 4905.9,
-      "Chopo": 1742.4,
+      "Chopo": 1617.85,
       "Salud Digna": 750,
       "LAPI": 810,
       "OLAB": 7235,
-      "avg": 2741,
+      "avg": 2720,
       "cheapest": "Salud Digna"
     },
     {
@@ -5240,44 +5246,44 @@
       "name": "Lactogeno Placentario",
       "Labbe": 2864,
       "Polanco": null,
-      "Chopo": 1448.1,
+      "Chopo": 1569.1,
       "Salud Digna": null,
       "LAPI": 2864,
       "OLAB": 3404,
-      "avg": 2645,
+      "avg": 2675,
       "cheapest": "Chopo"
     },
     {
       "name": "Lamotrigina",
       "Labbe": 2130,
       "Polanco": 4682.7,
-      "Chopo": 1704.6,
+      "Chopo": 1582.75,
       "Salud Digna": 950,
       "LAPI": 1433,
       "OLAB": 1902,
-      "avg": 2134,
+      "avg": 2113,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Leptina",
       "Labbe": 680,
       "Polanco": 2778.3,
-      "Chopo": 1030.5,
+      "Chopo": 1073.8,
       "Salud Digna": 550,
       "LAPI": 680,
       "OLAB": 1786,
-      "avg": 1251,
+      "avg": 1258,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Levetiracetam",
       "Labbe": 2980,
       "Polanco": null,
-      "Chopo": 3430.8,
+      "Chopo": 3539.9,
       "Salud Digna": 1347,
       "LAPI": 2922,
       "OLAB": 3777,
-      "avg": 2891,
+      "avg": 2913,
       "cheapest": "Salud Digna"
     },
     {
@@ -5351,32 +5357,32 @@
       "Labbe": null,
       "Polanco": 5841.9,
       "Chopo": 1504.1,
-      "Salud Digna": 1674,
+      "Salud Digna": 1070,
       "LAPI": null,
       "OLAB": 1119,
-      "avg": 2535,
-      "cheapest": "OLAB"
+      "avg": 2384,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Litio Sérico",
       "Labbe": 509,
       "Polanco": 1218.6,
-      "Chopo": 492.3,
+      "Chopo": 507.65,
       "Salud Digna": 210,
       "LAPI": 499,
       "OLAB": 506,
-      "avg": 572,
+      "avg": 575,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Macroprolactina",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 1712.71,
+      "Chopo": 1819.99,
       "Salud Digna": 526,
       "LAPI": 3334,
       "OLAB": 3190,
-      "avg": 2191,
+      "avg": 2217,
       "cheapest": "Salud Digna"
     },
     {
@@ -5394,11 +5400,11 @@
       "name": "Manganeso",
       "Labbe": null,
       "Polanco": 908.1,
-      "Chopo": 328.5,
-      "Salud Digna": 922,
+      "Chopo": 348.41,
+      "Salud Digna": 519,
       "LAPI": null,
       "OLAB": 1279,
-      "avg": 859,
+      "avg": 764,
       "cheapest": "Chopo"
     },
     {
@@ -5449,22 +5455,22 @@
       "name": "Mercurio en Orina",
       "Labbe": 1046,
       "Polanco": null,
-      "Chopo": 162.9,
+      "Chopo": 183.29,
       "Salud Digna": null,
       "LAPI": 1026,
       "OLAB": null,
-      "avg": 745,
+      "avg": 752,
       "cheapest": "Chopo"
     },
     {
       "name": "Mercurio en Sangre",
       "Labbe": 783,
       "Polanco": 2925.9,
-      "Chopo": 527.39,
-      "Salud Digna": 1038,
+      "Chopo": 555.11,
+      "Salud Digna": 798,
       "LAPI": 482,
       "OLAB": 773,
-      "avg": 1088,
+      "avg": 1053,
       "cheapest": "LAPI"
     },
     {
@@ -5482,11 +5488,11 @@
       "name": "Metadona en Orina",
       "Labbe": 488,
       "Polanco": null,
-      "Chopo": 249.3,
+      "Chopo": 231.41,
       "Salud Digna": null,
       "LAPI": 479,
       "OLAB": 639,
-      "avg": 464,
+      "avg": 459,
       "cheapest": "Chopo"
     },
     {
@@ -5494,32 +5500,32 @@
       "Labbe": 287,
       "Polanco": 650.7,
       "Chopo": 144.95,
-      "Salud Digna": 1025,
+      "Salud Digna": 701,
       "LAPI": 281,
       "OLAB": 2230,
-      "avg": 770,
+      "avg": 716,
       "cheapest": "Chopo"
     },
     {
       "name": "Mioglobina",
       "Labbe": 1446,
       "Polanco": 3542.4,
-      "Chopo": 1493.09,
+      "Chopo": 1524.9,
       "Salud Digna": 468,
       "LAPI": 986,
       "OLAB": null,
-      "avg": 1587,
+      "avg": 1593,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Mioglobina en Orina Ocasional",
       "Labbe": 1446,
       "Polanco": 3671.1,
-      "Chopo": 574.2,
+      "Chopo": 562.9,
       "Salud Digna": null,
       "LAPI": 1417,
       "OLAB": 1422,
-      "avg": 1706,
+      "avg": 1704,
       "cheapest": "Chopo"
     },
     {
@@ -5570,22 +5576,22 @@
       "name": "Niquel",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 396,
-      "Salud Digna": 804,
+      "Chopo": 429,
+      "Salud Digna": 420,
       "LAPI": null,
       "OLAB": 1759,
-      "avg": 986,
-      "cheapest": "Chopo"
+      "avg": 869,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Opiaceos en Orina",
       "Labbe": 293,
       "Polanco": null,
-      "Chopo": 333.91,
+      "Chopo": 358.15,
       "Salud Digna": null,
       "LAPI": 288,
       "OLAB": null,
-      "avg": 305,
+      "avg": 313,
       "cheapest": "LAPI"
     },
     {
@@ -5615,10 +5621,10 @@
       "Labbe": 867,
       "Polanco": null,
       "Chopo": 492.05,
-      "Salud Digna": 553,
+      "Salud Digna": 505,
       "LAPI": 653,
       "OLAB": 2604,
-      "avg": 1034,
+      "avg": 1024,
       "cheapest": "Chopo"
     },
     {
@@ -5636,11 +5642,11 @@
       "name": "Oxcarbazepina",
       "Labbe": 1266,
       "Polanco": 2368.8,
-      "Chopo": 531,
-      "Salud Digna": 1153,
+      "Chopo": 591.5,
+      "Salud Digna": 907,
       "LAPI": 1210,
       "OLAB": 2373,
-      "avg": 1484,
+      "avg": 1453,
       "cheapest": "Chopo"
     },
     {
@@ -5702,11 +5708,11 @@
       "name": "Peptido C",
       "Labbe": 2555,
       "Polanco": 3093.3,
-      "Chopo": 1259.1,
+      "Chopo": 1286.35,
       "Salud Digna": 349,
       "LAPI": 2505,
       "OLAB": 888,
-      "avg": 1775,
+      "avg": 1779,
       "cheapest": "Salud Digna"
     },
     {
@@ -5746,11 +5752,11 @@
       "name": "Perfil hepatitis A, B, C",
       "Labbe": 7385,
       "Polanco": 3352.25,
-      "Chopo": 4140.9,
+      "Chopo": 4101.5,
       "Salud Digna": null,
       "LAPI": 7241,
       "OLAB": null,
-      "avg": 5530,
+      "avg": 5520,
       "cheapest": "Polanco"
     },
     {
@@ -5857,10 +5863,10 @@
       "Labbe": 803,
       "Polanco": 1011.6,
       "Chopo": null,
-      "Salud Digna": 559,
+      "Salud Digna": 436,
       "LAPI": 787,
       "OLAB": 2382,
-      "avg": 1109,
+      "avg": 1084,
       "cheapest": "Salud Digna"
     },
     {
@@ -5922,40 +5928,40 @@
       "name": "Pregnenolona",
       "Labbe": 3264,
       "Polanco": 7150.5,
-      "Chopo": 2165.41,
+      "Chopo": 2323.76,
       "Salud Digna": 2174,
       "LAPI": 3264,
       "OLAB": null,
-      "avg": 3604,
-      "cheapest": "Chopo"
+      "avg": 3635,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Primidona",
       "Labbe": 632,
       "Polanco": null,
-      "Chopo": 566.1,
+      "Chopo": 525.85,
       "Salud Digna": null,
       "LAPI": 619,
       "OLAB": 1199,
-      "avg": 754,
+      "avg": 744,
       "cheapest": "Chopo"
     },
     {
       "name": "Proinsulina",
       "Labbe": 1603,
       "Polanco": null,
-      "Chopo": 6073.2,
+      "Chopo": 6266,
       "Salud Digna": null,
       "LAPI": 1603,
       "OLAB": 3270,
-      "avg": 3137,
+      "avg": 3186,
       "cheapest": "Labbe"
     },
     {
       "name": "Propoxifeno en Orina",
       "Labbe": 805,
       "Polanco": null,
-      "Chopo": 707.4,
+      "Chopo": 707.84,
       "Salud Digna": null,
       "LAPI": 789,
       "OLAB": 373,
@@ -5977,11 +5983,11 @@
       "name": "Proteína a Asociada a Embarazo (papp-A)",
       "Labbe": null,
       "Polanco": null,
-      "Chopo": 657,
+      "Chopo": 644.15,
       "Salud Digna": 628,
       "LAPI": null,
       "OLAB": 7546,
-      "avg": 2944,
+      "avg": 2939,
       "cheapest": "Salud Digna"
     },
     {
@@ -6010,11 +6016,11 @@
       "name": "Proteína epididimal humana 4 (HE4)",
       "Labbe": null,
       "Polanco": 8210.7,
-      "Chopo": 3398.39,
+      "Chopo": 3471,
       "Salud Digna": null,
       "LAPI": 2028,
       "OLAB": null,
-      "avg": 4546,
+      "avg": 4570,
       "cheapest": "LAPI"
     },
     {
@@ -6054,33 +6060,33 @@
       "name": "Protoporfirina de Zinc",
       "Labbe": 536,
       "Polanco": null,
-      "Chopo": 158.4,
+      "Chopo": 180.04,
       "Salud Digna": null,
       "LAPI": 526,
       "OLAB": 897,
-      "avg": 529,
+      "avg": 535,
       "cheapest": "Chopo"
     },
     {
       "name": "Prueba Inmunológica de Embarazo",
       "Labbe": 323,
       "Polanco": null,
-      "Chopo": 303.31,
+      "Chopo": 315.9,
       "Salud Digna": null,
       "LAPI": 317,
       "OLAB": null,
-      "avg": 314,
+      "avg": 319,
       "cheapest": "Chopo"
     },
     {
       "name": "Quantiferón TB Gold",
       "Labbe": 1976,
       "Polanco": 8958.6,
-      "Chopo": 3304.81,
-      "Salud Digna": 4598,
+      "Chopo": 3375.45,
+      "Salud Digna": 3965,
       "LAPI": 1937,
       "OLAB": null,
-      "avg": 4155,
+      "avg": 4042,
       "cheapest": "LAPI"
     },
     {
@@ -6142,11 +6148,11 @@
       "name": "Renina",
       "Labbe": 801,
       "Polanco": null,
-      "Chopo": 1071.9,
-      "Salud Digna": 663,
+      "Chopo": 995.15,
+      "Salud Digna": 477,
       "LAPI": 986,
       "OLAB": null,
-      "avg": 880,
+      "avg": 815,
       "cheapest": "Salud Digna"
     },
     {
@@ -6155,9 +6161,9 @@
       "Polanco": null,
       "Chopo": null,
       "Salud Digna": 308,
-      "LAPI": 324,
+      "LAPI": 440,
       "OLAB": 559,
-      "avg": 434,
+      "avg": 463,
       "cheapest": "Salud Digna"
     },
     {
@@ -6197,11 +6203,11 @@
       "name": "Risperidona",
       "Labbe": 2363,
       "Polanco": 10465.2,
-      "Chopo": 4502.7,
+      "Chopo": 4738.5,
       "Salud Digna": null,
       "LAPI": 2317,
       "OLAB": null,
-      "avg": 4912,
+      "avg": 4971,
       "cheapest": "LAPI"
     },
     {
@@ -6263,11 +6269,11 @@
       "name": "Selenio",
       "Labbe": null,
       "Polanco": 5589,
-      "Chopo": 1468.8,
+      "Chopo": 1545.7,
       "Salud Digna": 900,
       "LAPI": null,
       "OLAB": 3982,
-      "avg": 2985,
+      "avg": 3004,
       "cheapest": "Salud Digna"
     },
     {
@@ -6329,11 +6335,11 @@
       "name": "Sirolimus",
       "Labbe": null,
       "Polanco": 5457.6,
-      "Chopo": 944.99,
+      "Chopo": 1004.26,
       "Salud Digna": null,
       "LAPI": null,
       "OLAB": 1422,
-      "avg": 2608,
+      "avg": 2628,
       "cheapest": "Chopo"
     },
     {
@@ -6384,7 +6390,7 @@
       "name": "Subclases de Inmunoglobulina IgA",
       "Labbe": 2363,
       "Polanco": 7981.2,
-      "Chopo": 3302.1,
+      "Chopo": 3304.6,
       "Salud Digna": null,
       "LAPI": 2317,
       "OLAB": null,
@@ -6461,29 +6467,29 @@
       "name": "T4 total (tiroxina)",
       "Labbe": 253,
       "Polanco": 1333.8,
-      "Chopo": 542.71,
+      "Chopo": 554.45,
       "Salud Digna": 198,
       "LAPI": 248,
       "OLAB": 622,
-      "avg": 533,
+      "avg": 535,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Tacrolimus en sangre",
       "Labbe": 1246,
       "Polanco": 5957.1,
-      "Chopo": 2361.6,
+      "Chopo": 2485.6,
       "Salud Digna": 810,
       "LAPI": 664,
       "OLAB": null,
-      "avg": 2208,
+      "avg": 2233,
       "cheapest": "LAPI"
     },
     {
       "name": "Talio en Orina Ocasional",
       "Labbe": 1245,
       "Polanco": null,
-      "Chopo": 673.21,
+      "Chopo": 674.05,
       "Salud Digna": null,
       "LAPI": 1221,
       "OLAB": 1013,
@@ -6529,10 +6535,10 @@
       "Polanco": null,
       "Chopo": null,
       "Salud Digna": null,
-      "LAPI": 409,
+      "LAPI": 553,
       "OLAB": 533,
-      "avg": 922,
-      "cheapest": "LAPI"
+      "avg": 970,
+      "cheapest": "OLAB"
     },
     {
       "name": "Teofilina",
@@ -6549,23 +6555,23 @@
       "name": "Testosterona biodisponible",
       "Labbe": 1372,
       "Polanco": 9269.1,
-      "Chopo": 4031.95,
+      "Chopo": 4152.85,
       "Salud Digna": null,
       "LAPI": 1345,
       "OLAB": 2470,
-      "avg": 3698,
+      "avg": 3722,
       "cheapest": "LAPI"
     },
     {
       "name": "Testosterona libre",
       "Labbe": 324,
       "Polanco": 2748.6,
-      "Chopo": 1207.7,
+      "Chopo": 1159.59,
       "Salud Digna": 310,
-      "LAPI": 303,
+      "LAPI": 351,
       "OLAB": 1022,
       "avg": 986,
-      "cheapest": "LAPI"
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Tiempo de Sangrado",
@@ -6626,23 +6632,23 @@
       "name": "Tolueno en Sangre",
       "Labbe": 685,
       "Polanco": 1656,
-      "Chopo": 684.9,
+      "Chopo": 671.45,
       "Salud Digna": null,
       "LAPI": 671,
       "OLAB": 2266,
-      "avg": 1193,
+      "avg": 1190,
       "cheapest": "LAPI"
     },
     {
       "name": "Topiramato",
       "Labbe": 1732,
       "Polanco": 1552.5,
-      "Chopo": 614.7,
-      "Salud Digna": 1040,
+      "Chopo": 653.25,
+      "Salud Digna": 648,
       "LAPI": 1588,
       "OLAB": 2639,
-      "avg": 1528,
-      "cheapest": "Chopo"
+      "avg": 1469,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Torax ( Ap )",
@@ -6747,22 +6753,22 @@
       "name": "Troponina I",
       "Labbe": 999,
       "Polanco": null,
-      "Chopo": 1029.6,
+      "Chopo": 1062.1,
       "Salud Digna": 553,
       "LAPI": 979,
       "OLAB": null,
-      "avg": 890,
+      "avg": 898,
       "cheapest": "Salud Digna"
     },
     {
       "name": "Troponina T",
       "Labbe": 1598,
       "Polanco": 4951.8,
-      "Chopo": 1996.2,
+      "Chopo": 2039.05,
       "Salud Digna": null,
       "LAPI": 1566,
       "OLAB": 2693,
-      "avg": 2561,
+      "avg": 2570,
       "cheapest": "LAPI"
     },
     {
@@ -6879,33 +6885,33 @@
       "name": "Yodo Proteico",
       "Labbe": 307,
       "Polanco": 873.9,
-      "Chopo": 207,
-      "Salud Digna": 235,
+      "Chopo": 192.4,
+      "Salud Digna": 135,
       "LAPI": 301,
       "OLAB": 586,
-      "avg": 418,
-      "cheapest": "Chopo"
+      "avg": 399,
+      "cheapest": "Salud Digna"
     },
     {
       "name": "Zinc en Orina",
       "Labbe": 1692,
       "Polanco": 2295,
-      "Chopo": 225.9,
+      "Chopo": 249.6,
       "Salud Digna": null,
       "LAPI": 928,
       "OLAB": null,
-      "avg": 1285,
+      "avg": 1291,
       "cheapest": "Chopo"
     },
     {
       "name": "Zinc Sérico",
       "Labbe": 468,
       "Polanco": 1469.7,
-      "Chopo": 586.8,
-      "Salud Digna": 871,
+      "Chopo": 617.5,
+      "Salud Digna": 630,
       "LAPI": 459,
       "OLAB": null,
-      "avg": 771,
+      "avg": 729,
       "cheapest": "LAPI"
     }
   ]

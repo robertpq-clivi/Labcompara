@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T04:26:04.591Z",
+  "generado": "2026-12-20T17:57:07.624Z",
   "crudo": {
     "Benavides": {
       "Ozempic": [
@@ -25,57 +25,57 @@
           "titulo": "15 mg Tirzepatida/0.6 ml Solución Inyectable",
           "detalle": "mounjaro 15 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 9688,
+          "precio": 9658,
           "url": "https://www.benavides.com.mx/mounjaro-15-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
         },
         {
           "titulo": "2.5 mg Tirzepatida/0.6 ml Solución",
           "detalle": "mounjaro 2 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 5867,
+          "precio": 5860,
           "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "10 mg Tirzepatida/0.6 ml Solución Inyectable",
-          "detalle": "mounjaro 10 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
-          "marca": "Mounjaro",
-          "precio": 7819,
-          "url": "https://www.benavides.com.mx/mounjaro-10-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "7.5 mg Tirzepatida/0.6 ml Solución",
-          "detalle": "mounjaro 7 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
-          "marca": "Mounjaro",
-          "precio": 7821,
-          "url": "https://www.benavides.com.mx/mounjaro-7-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
-        },
-        {
-          "titulo": "5 mg/0.5 ml Tirzepatida Solución Inyectable",
-          "detalle": "mounjaro 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
-          "marca": "Mounjaro",
-          "precio": 1693,
-          "url": "https://www.benavides.com.mx/mounjaro-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
         },
         {
           "titulo": "5 mg Tirzepatida/0.6 ml Solución",
           "detalle": "mounjaro 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 5969,
+          "precio": 5968,
           "url": "https://www.benavides.com.mx/mounjaro-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
         },
         {
           "titulo": "12.5 mg Tirzepatida/0.6 ml Solución Inyectable",
           "detalle": "mounjaro 12 5 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
           "marca": "Mounjaro",
-          "precio": 9688,
+          "precio": 9658,
           "url": "https://www.benavides.com.mx/mounjaro-12-5-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
         },
         {
           "titulo": "2.5 mg/0.5 ml Tirzepatida Solución Inyectable",
           "detalle": "mounjaro 2 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
           "marca": "Mounjaro",
-          "precio": 1678,
+          "precio": 1677,
           "url": "https://www.benavides.com.mx/mounjaro-2-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
+        },
+        {
+          "titulo": "10 mg Tirzepatida/0.6 ml Solución Inyectable",
+          "detalle": "mounjaro 10 mg tirzepatida 0 6 ml solucion inyectable 1 jeringa prellenada",
+          "marca": "Mounjaro",
+          "precio": 7818,
+          "url": "https://www.benavides.com.mx/mounjaro-10-mg-tirzepatida-0-6-ml-solucion-inyectable-1-jeringa-prellenada"
+        },
+        {
+          "titulo": "7.5 mg Tirzepatida/0.6 ml Solución",
+          "detalle": "mounjaro 7 5 mg tirzepatida 0 6 ml solucion 1 jeringa prellenada",
+          "marca": "Mounjaro",
+          "precio": 7817,
+          "url": "https://www.benavides.com.mx/mounjaro-7-5-mg-tirzepatida-0-6-ml-solucion-1-jeringa-prellenada"
+        },
+        {
+          "titulo": "5 mg/0.5 ml Tirzepatida Solución Inyectable",
+          "detalle": "mounjaro 5 mg 0 5 ml tirzepatida solucion inyectable 1 frasco ampula",
+          "marca": "Mounjaro",
+          "precio": 1692,
+          "url": "https://www.benavides.com.mx/mounjaro-5-mg-0-5-ml-tirzepatida-solucion-inyectable-1-frasco-ampula"
         },
         {
           "titulo": "5.5 mg Orforglipron",
@@ -102,6 +102,14 @@
           "url": "https://www.benavides.com.mx/wegovy-25-mg-semaglutida-30-tabletas"
         },
         {
+          "titulo": "1.7 mg Semaglutida Solución Inyectable",
+          "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada",
+          "activos": "Semaglutida",
+          "marca": "Wegovy",
+          "precio": 6641,
+          "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
+        },
+        {
           "titulo": "9 mg Semaglutida",
           "detalle": "wegovy 9 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
@@ -118,14 +126,6 @@
           "url": "https://www.benavides.com.mx/wegovy-4-mg-semaglutida-30-tabletas"
         },
         {
-          "titulo": "1.7 mg Semaglutida Solución Inyectable",
-          "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada",
-          "activos": "Semaglutida",
-          "marca": "Wegovy",
-          "precio": 6643,
-          "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
-        },
-        {
           "titulo": "1.5 mg Semaglutida",
           "detalle": "wegovy 1 5 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
@@ -138,7 +138,7 @@
           "detalle": "wegovy 1 mg semaglutida solucion inyectable 1 pluma precargada",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 5244,
+          "precio": 5243,
           "url": "https://www.benavides.com.mx/wegovy-1-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
         },
         {
@@ -162,7 +162,7 @@
           "detalle": "wegovy 0 25 mg semaglutida solucion inyectable 1 pluma precargada",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 3177,
+          "precio": 3176,
           "url": "https://www.benavides.com.mx/wegovy-0-25-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
         }
       ],
@@ -240,6 +240,14 @@
           "url": "https://www.benavides.com.mx/wegovy-25-mg-semaglutida-30-tabletas"
         },
         {
+          "titulo": "1.7 mg Semaglutida Solución Inyectable",
+          "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada",
+          "activos": "Semaglutida",
+          "marca": "Wegovy",
+          "precio": 6641,
+          "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
+        },
+        {
           "titulo": "9 mg Semaglutida",
           "detalle": "wegovy 9 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
@@ -256,14 +264,6 @@
           "url": "https://www.benavides.com.mx/wegovy-4-mg-semaglutida-30-tabletas"
         },
         {
-          "titulo": "1.7 mg Semaglutida Solución Inyectable",
-          "detalle": "wegovy 1 7 mg semaglutida solucion inyectable 1 pluma precargada",
-          "activos": "Semaglutida",
-          "marca": "Wegovy",
-          "precio": 6643,
-          "url": "https://www.benavides.com.mx/wegovy-1-7-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
-        },
-        {
           "titulo": "1.5 mg Semaglutida",
           "detalle": "wegovy 1 5 mg semaglutida 30 tabletas",
           "activos": "Semaglutida",
@@ -276,7 +276,7 @@
           "detalle": "wegovy 1 mg semaglutida solucion inyectable 1 pluma precargada",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 5244,
+          "precio": 5243,
           "url": "https://www.benavides.com.mx/wegovy-1-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
         },
         {
@@ -300,7 +300,7 @@
           "detalle": "wegovy 0 25 mg semaglutida solucion inyectable 1 pluma precargada",
           "activos": "Semaglutida",
           "marca": "Wegovy",
-          "precio": 3177,
+          "precio": 3176,
           "url": "https://www.benavides.com.mx/wegovy-0-25-mg-semaglutida-solucion-inyectable-1-pluma-precargada"
         }
       ]
@@ -325,19 +325,14 @@
           "url": "https://www.fahorro.com/mounjaro-15mg-0-6ml.html"
         },
         {
-          "titulo": "Mounjaro Kwikpen 12.5Mg/0.6Ml 3 ml",
-          "precio": 7760,
-          "url": "https://www.fahorro.com/mounjaro-kwikpen-12-5mg-0-6ml-3-ml.html"
-        },
-        {
           "titulo": "Mounjaro Kwikpen 10Mg/0.6Ml 3 ml",
           "precio": 6634,
           "url": "https://www.fahorro.com/mounjaro-kwikpen-10mg-0-6ml-3-ml.html"
         },
         {
-          "titulo": "Mounjaro 2.5 mg/0.5 ml 1 Frasco",
-          "precio": 1694,
-          "url": "https://www.fahorro.com/mounjaro-2-5-mg-0-5-ml.html"
+          "titulo": "Mounjaro Kwikpen 12.5Mg/0.6Ml 3 ml",
+          "precio": 7760,
+          "url": "https://www.fahorro.com/mounjaro-kwikpen-12-5mg-0-6ml-3-ml.html"
         },
         {
           "titulo": "Mounjaro 5 mg/0.5 ml 1 Frasco",
@@ -345,7 +340,12 @@
           "url": "https://www.fahorro.com/mounjaro-5-mg-0-5-ml.html"
         },
         {
-          "titulo": "Mounjaro Kwikpen 5Mg/0.6Ml 3 ml",
+          "titulo": "Mounjaro 2.5 mg/0.5 ml 1 Frasco",
+          "precio": 1694,
+          "url": "https://www.fahorro.com/mounjaro-2-5-mg-0-5-ml.html"
+        },
+        {
+          "titulo": "Mounjaro Kwikpen 5Mg/0.6Ml ",
           "precio": 4781,
           "url": "https://www.fahorro.com/mounjaro-kwikpen-5mg-0-6ml-3-ml.html"
         },
@@ -431,16 +431,6 @@
       ],
       "Foundayz": [
         {
-          "titulo": "Foundayz 5.5 mg 30 Tabs",
-          "precio": 4459,
-          "url": "https://www.fahorro.com/foundayz-5-5-mg-30-tabs.html"
-        },
-        {
-          "titulo": "Foundayz 9.0 mg 30 Tabs",
-          "precio": 5290,
-          "url": "https://www.fahorro.com/foundayz-9-0-mg-30-tabs.html"
-        },
-        {
           "titulo": "Foundayz 2.5 mg 30 Tabs",
           "precio": 4075,
           "url": "https://www.fahorro.com/foundayz-2-5-mg-30-tabs.html"
@@ -449,6 +439,26 @@
           "titulo": "Foundayz 0.8 mg 30 Tabs",
           "precio": 3695,
           "url": "https://www.fahorro.com/foundayz-0-8-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Foundayz 9.0 mg 30 Tabs",
+          "precio": 5290,
+          "url": "https://www.fahorro.com/foundayz-9-0-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Foundayz 5.5 mg 30 Tabs",
+          "precio": 4459,
+          "url": "https://www.fahorro.com/foundayz-5-5-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Foundayz 17.2 mg 30 Tabs",
+          "precio": 6308,
+          "url": "https://www.fahorro.com/foundayz-17-2-mg-30-tabs.html"
+        },
+        {
+          "titulo": "Foundayz 14.5 mg 30 Tabs",
+          "precio": 5562,
+          "url": "https://www.fahorro.com/foundayz-14-5-mg-30-tabs.html"
         }
       ],
       "Wegovy tableta": [
@@ -1162,27 +1172,6 @@
           "marca": "Foundayz",
           "precio": 4945,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/d---e---f/foundayz-30-tabletas-caja/p/000000000070011226"
-        },
-        {
-          "titulo": "Rybelsus 30 Tabletas Caja",
-          "detalle": "Semaglutida 14.0 MG",
-          "marca": "Rybelsus",
-          "precio": 4339,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002540"
-        },
-        {
-          "titulo": "Rybelsus 30 Tabletas Caja",
-          "detalle": "Semaglutida 3.0 MG",
-          "marca": "Rybelsus",
-          "precio": 2147,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002486"
-        },
-        {
-          "titulo": "Rybelsus 30 Tabletas Caja",
-          "detalle": "Semaglutida 7.0 MG",
-          "marca": "Rybelsus",
-          "precio": 3871,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-30-tabletas-caja/p/000000000070002478"
         }
       ],
       "Wegovy": [
@@ -1278,34 +1267,6 @@
           "marca": "Rybelsus",
           "precio": 883,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/p---q---r/rybelsus-3-mg-10-tabletas-caja/p/000000000070003112"
-        },
-        {
-          "titulo": "Mounjaro 10 MG 2.4 ML Solución Caja",
-          "detalle": "Tirzepatida 10.0 MG",
-          "marca": "Mounjaro",
-          "precio": 7835,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-10-mg-2-4-ml-solucion-caja/p/000000000070009212"
-        },
-        {
-          "titulo": "Mounjaro 2.5 MG 2.4 ML Solución Caja",
-          "detalle": "Tirzepatida 2.5 MG",
-          "marca": "Mounjaro",
-          "precio": 5862,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-2-5-mg-2-4-ml-solucion-caja/p/000000000070009211"
-        },
-        {
-          "titulo": "Mounjaro 7.5 MG 2.4 ML Solución Caja",
-          "detalle": "Tirzepatida 7.5 MG",
-          "marca": "Mounjaro",
-          "precio": 7876,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-7-5-mg-2-4-ml-solucion-caja/p/000000000070009210"
-        },
-        {
-          "titulo": "Mounjaro 5.0 MG 2.4 ML Solución Caja",
-          "detalle": "Tirzepatida 5.0 MG",
-          "marca": "Mounjaro",
-          "precio": 5967,
-          "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/m---n---o/mounjaro-5-0-mg-2-4-ml-solucion-caja/p/000000000070009209"
         }
       ],
       "Foundayz": [
@@ -1341,14 +1302,14 @@
           "titulo": "Foundayz 30 Tabletas Caja",
           "detalle": "Orforglipron 17.2 MG",
           "marca": "Foundayz",
-          "precio": 6663,
+          "precio": 6307,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/d---e---f/foundayz-30-tabletas-caja/p/000000000070011711"
         },
         {
           "titulo": "Foundayz 30 Tabletas Caja",
           "detalle": "Orforglipron 14.5 MG",
           "marca": "Foundayz",
-          "precio": 6210,
+          "precio": 5878,
           "url": "https://www.farmaciasanpablo.com.mx/medicamentos/supervision-medica/d---e---f/foundayz-30-tabletas-caja/p/000000000070011710"
         },
         {
