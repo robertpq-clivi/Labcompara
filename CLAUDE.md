@@ -108,6 +108,7 @@ estricta + `--apply` para escribir (sin la bandera es dry-run).
 | `npm run blog:estudios` | 25 páginas de laboratorio | `scripts/estudios-blog-copy.json` |
 | `npm run blog:medicinas` | 10 de medicamento de farmacia | `scripts/medicinas-blog-copy.json` |
 | `npm run blog:glp1` | 5 de GLP-1 | `scripts/glp1-blog-copy.json` |
+| `npm run glp1:tabla` | la tabla de precios estática de `/glp1`, entre los marcadores `tabla-precios` | — (sale de `hechosTodas()`) |
 | `npm run tarjetas` | las 178 tarjetas de 1200x630 + su marcado | — (título y rubro salen del HTML) |
 | `node scripts/completar-marcado-blog.js` | `Article`, `BreadcrumbList`, `author` y fechas que falten | — (fechas de git) |
 | `node scripts/reparar-fechas-blog.js` | las fechas que el scan había inflado — pasada de una sola vez | — (git, y `--origen <repo>`) |
@@ -118,6 +119,15 @@ Tipos de página en `generar-blog-estudios.js`: `estudio`, `canasta`, `ranking`,
 `guia` y `labs`. Todos comparten esqueleto: la respuesta arriba, tablas, por qué
 varía, CTA, y sólo después el contenido de fondo — quien busca «paracetamol
 precio» quiere el número, no un ensayo.
+
+### La tabla estática de `/glp1`
+
+El comparador carga sus precios por `fetch`, así que su HTML no traía una sola
+cifra: para un rastreador que no ejecuta JavaScript, la página que debería
+responder «cuánto cuesta Ozempic» era un formulario. `tabla-precios-glp1.js`
+escribe entre dos marcadores el precio de entrada y el de la dosis más alta de
+cada tratamiento, con enlace a su página de precio. Corre en el ciclo semanal y
+`test-feed.js` falla si lo publicado no coincide con el scan — no se edita a mano.
 
 ### El mes en el título
 
