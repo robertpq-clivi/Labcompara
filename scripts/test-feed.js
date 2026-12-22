@@ -206,6 +206,17 @@ function revisarCifras() {
     }
   }
 
+  // La tabla de precios de /glp1 es el único lugar donde el comparador publica
+  // cifras en HTML estático. La escribe tabla-precios-glp1.js desde el scan: si
+  // alguien la edita a mano, o el generador se cae del ciclo semanal, la tabla
+  // se queda con precios viejos junto a un comparador que muestra los nuevos.
+  {
+    const T = require('./tabla-precios-glp1');
+    const hoy = T.publicado(), debe = T.bloque();
+    if (!hoy) malas.push('pages/medicamentos.html: faltan los marcadores tabla-precios');
+    else if (debe && hoy !== debe) malas.push('pages/medicamentos.html: la tabla de precios no coincide con el scan (npm run glp1:tabla:apply)');
+  }
+
   return malas;
 }
 

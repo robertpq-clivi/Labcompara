@@ -233,6 +233,36 @@
       ],
       "destination": "https://medcompara.com.mx/$1",
       "permanent": true
+    },
+    {
+      "source": "/blog/cada-cuanto-hacerte-examenes-de-sangre",
+      "destination": "/blog/cada-cuanto-hacerse-examenes-de-sangre",
+      "permanent": true
+    },
+    {
+      "source": "/blog/guia-examenes-de-sangre",
+      "destination": "/blog/guia-completa-examenes-de-sangre",
+      "permanent": true
+    },
+    {
+      "source": "/blog/diferencias-entre-laboratorios-mexico",
+      "destination": "/blog/diferencias-entre-laboratorios-en-mexico",
+      "permanent": true
+    },
+    {
+      "source": "/blog/errores-comunes-analisis-clinico",
+      "destination": "/blog/errores-comunes-antes-de-un-analisis-clinico",
+      "permanent": true
+    },
+    {
+      "source": "/blog/que-revisar-antes-estudios-clinicos",
+      "destination": "/blog/que-revisar-antes-de-hacerte-estudios-clinicos",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tipos-analisis-clinicos-comunes",
+      "destination": "/blog/tipos-de-analisis-clinicos-mas-comunes",
+      "permanent": true
     }
   ]
 }

@@ -150,6 +150,56 @@
     ]
   },
   {
+    "slug": "rybelsus-precio-mexico",
+    "familia": "Rybelsus",
+    "corto": "Rybelsus",
+    "articulo": "el",
+    "titulo": "Rybelsus precio {{MES_ANIO}}: cuánto cuesta en México",
+    "h1": "Precio de Rybelsus en México",
+    "metaDescription": "Rybelsus: la caja de {{INICIAL}} cuesta de {{INICIAL_MIN}} a {{INICIAL_MAX}} según la farmacia. Compara {{N_FARMACIAS}} farmacias, actualizado cada semana.",
+    "intro": "Rybelsus es semaglutida en tableta: se toma una al día y cada caja cubre un mes, así que su precio es un gasto mensual, no una compra única. La de inicio va de {{INICIAL_MIN}} a {{INICIAL_MAX}} según la farmacia.",
+    "respuesta": "La caja de {{INICIAL}} cuesta desde {{INICIAL_MIN}} en {{INICIAL_BARATA}} y hasta {{INICIAL_MAX}} en la farmacia más cara: {{INICIAL_AHORRO}} de diferencia por el mismo producto. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "porQueVaria": [
+      "Es un medicamento de patente: el precio lo fija el laboratorio y lo que cambia entre farmacias es el margen.",
+      "Las cadenas grandes negocian mejor y suelen quedar abajo; en el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones.",
+      "La dosis sube durante la titulación, y con ella el gasto mensual. Presupuesta la dosis de mantenimiento, no la de inicio.",
+      "Las promociones de cada cadena cambian de una semana a otra, y no todas aplican a la misma dosis."
+    ],
+    "queEs": "Rybelsus es semaglutida en tableta de toma diaria, el mismo activo de Ozempic y Wegovy sin inyección. Está aprobado para diabetes tipo 2: mejora el control de la glucosa, y como efecto asociado reduce el apetito. Se toma en ayunas, con un trago pequeño de agua, y se espera al menos media hora antes de comer, beber o tomar otros medicamentos.",
+    "receta": {
+      "estado": "Requiere receta médica",
+      "texto": "Rybelsus se vende con receta médica en México. No es un producto de mostrador y su uso requiere titulación de dosis y seguimiento: la indicación la hace tu médico."
+    },
+    "elegir": [
+      "Confirma la dosis exacta de tu receta: la caja de inicio y la de mantenimiento tienen precios distintos.",
+      "Compara antes de surtir. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}} por caja, y se repite cada mes.",
+      "Revisa la caducidad y que el empaque venga sellado; desconfía de precios muy por debajo del rango.",
+      "Considera el costo del tratamiento completo, no el de la primera caja: la dosis sube durante los primeros meses."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta Rybelsus en México?",
+        "a": "La caja de {{INICIAL}} va de {{INICIAL_MIN}} a {{INICIAL_MAX}} según la farmacia. Entre las {{N_PRES}} presentaciones comparadas, el rango es de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde sale más barato Rybelsus?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. Confirma existencia antes de ir."
+      },
+      {
+        "q": "¿Rybelsus necesita receta?",
+        "a": "Sí. Se vende con receta médica y requiere titulación de dosis y seguimiento."
+      },
+      {
+        "q": "¿Cuánto dura una caja de Rybelsus?",
+        "a": "Un mes: se toma una tableta al día y la caja cubre el mes completo."
+      },
+      {
+        "q": "¿Rybelsus es lo mismo que Ozempic?",
+        "a": "Los dos son semaglutida. Rybelsus es la tableta de toma diaria y Ozempic la inyección semanal; las dosis no son equivalentes entre sí. Cuál corresponde lo decide tu médico."
+      }
+    ]
+  },
+  {
     "slug": "precio-tirzepatida-mexico",
     "familia": "Mounjaro",
     "corto": "tirzepatida",

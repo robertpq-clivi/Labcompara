@@ -1,0 +1,20 @@
+# Medcompara
+
+> Comparador de precios de salud en México: estudios de laboratorio, medicamentos GLP-1 y medicinas de farmacia. Los precios se leen cada semana del sitio de cada laboratorio y farmacia; ninguno se escribe a mano. Es gratis y no vende medicamentos.
+
+## Comparadores
+
+- [Medicamentos GLP-1](https://medcompara.com.mx/glp1): Ozempic, Mounjaro, Wegovy, Rybelsus y Foundayz entre farmacias y planes con seguimiento médico.
+- [Estudios de laboratorio](https://medcompara.com.mx/laboratorio): estudios clínicos entre Salud Digna, Chopo, OLAB, Labbe, LAPI y Polanco.
+- [Medicinas de farmacia](https://medcompara.com.mx/medicinas): medicamentos de uso común entre las principales cadenas.
+
+## Datos
+
+- [Precios GLP-1 (JSON)](https://medcompara.com.mx/data/medicamentos/prices.json): precio por presentación y farmacia, con la fecha del scan.
+- [Precios de laboratorio (JSON)](https://medcompara.com.mx/data/precios.json)
+- [Precios de medicinas (JSON)](https://medcompara.com.mx/data/medicinas/prices.json)
+
+## Guías
+
+- [Blog](https://medcompara.com.mx/blog): guías de precio por medicamento y por estudio, y comparativas entre laboratorios.
+- [Farmacias que comparamos](https://medcompara.com.mx/farmacias)
