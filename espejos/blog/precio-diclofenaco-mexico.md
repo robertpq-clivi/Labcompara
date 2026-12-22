@@ -143,8 +143,8 @@ Esta página compara precios; no sustituye una consulta médica. La dosis, la du
 
 - [Precio de naproxeno en México](https://medcompara.com.mx/blog/precio-naproxeno-mexico)
 - [Precio de losartán en México](https://medcompara.com.mx/blog/precio-losartan-mexico)
+- [Precio de loratadina en México](https://medcompara.com.mx/blog/precio-loratadina-mexico)
 - [Precio de clonazepam en México](https://medcompara.com.mx/blog/precio-clonazepam-mexico)
-- [Precio de amoxicilina en México](https://medcompara.com.mx/blog/precio-amoxicilina-mexico)
 - [Comparar precios de medicinas entre farmacias](https://medcompara.com.mx/medicinas)
 
 ---

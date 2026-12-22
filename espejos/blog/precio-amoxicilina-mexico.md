@@ -146,10 +146,10 @@ Esta página compara precios; no sustituye una consulta médica. La dosis, la du
 
 ### 📚 Precios de otros medicamentos
 
+- [Precio de azitromicina en México](https://medcompara.com.mx/blog/precio-azitromicina-mexico)
 - [Precio de clonazepam en México](https://medcompara.com.mx/blog/precio-clonazepam-mexico)
 - [Precio de ketorolaco en México](https://medcompara.com.mx/blog/precio-ketorolaco-mexico)
 - [Precio de naproxeno en México](https://medcompara.com.mx/blog/precio-naproxeno-mexico)
-- [Precio de metformina en México](https://medcompara.com.mx/blog/precio-metformina-mexico)
 - [Comparar precios de medicinas entre farmacias](https://medcompara.com.mx/medicinas)
 
 ---

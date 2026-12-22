@@ -334,5 +334,485 @@
       { "q": "¿Qué es más fuerte, diclofenaco o ibuprofeno?", "a": "El diclofenaco tiene un efecto antiinflamatorio más potente y por eso se usa en dolor musculoesquelético intenso; también tiene más riesgo gástrico y cardiovascular, así que se usa por periodos cortos." },
       { "q": "¿Se puede tomar diclofenaco todos los días?", "a": "No sin indicación médica. Está pensado para tratamientos cortos; el uso prolongado requiere valoración por sus efectos gástricos, renales y cardiovasculares." }
     ]
+  },
+  {
+    "med": "Loratadina",
+    "titulo": "Loratadina precio {{MES_ANIO}}: cuánto cuesta la caja",
+    "h1": "Precio de la loratadina en México",
+    "metaDescription": "Loratadina precio en México: desde {{MIN}}. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias y revisa el costo por {{UNIDAD}}.",
+    "intro": "La loratadina es el antialérgico que más se compra sin receta en México, y la misma caja cambia mucho de precio entre farmacias: la de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}}.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos.",
+      "Revisa que sea loratadina sola. Las versiones «D» llevan además un descongestionante, cuestan más y no son para todas las personas.",
+      "Tabletas y jarabe no se comparan entre sí: el jarabe es la presentación pediátrica y su precio va por frasco."
+    ],
+    "receta": {
+      "estado": "Venta libre",
+      "texto": "La loratadina sola se vende sin receta en México. Las combinaciones con descongestionante tienen más restricciones de uso: pregunta al farmacéutico antes de elegirlas."
+    },
+    "paraQue": "La loratadina es un antihistamínico de segunda generación. Alivia los síntomas de la rinitis alérgica (estornudos, escurrimiento, comezón en nariz y ojos) y de la urticaria. No trata la causa de la alergia ni sirve para el resfriado común.",
+    "comoSeToma": "Se toma una vez al día, con o sin alimento. En niños la dosis depende de la edad y el peso, y se da en jarabe; la indica el pediatra o el farmacéutico. Si los síntomas no ceden en unos días, conviene una valoración médica.",
+    "cuidados": [
+      "Da menos sueño que los antihistamínicos antiguos, pero a algunas personas sí las adormece: observa cómo te cae antes de manejar.",
+      "Las versiones con descongestionante no son recomendables en personas con hipertensión o problemas cardiacos sin consultar antes.",
+      "En embarazo, lactancia o enfermedad del hígado, consulta a tu médico antes de tomarla.",
+      "Si necesitas antialérgico todos los días por semanas, lo que hace falta es identificar la alergia, no otra caja."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la loratadina en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar loratadina más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La loratadina necesita receta?",
+        "a": "No. La loratadina sola es de venta libre en México. Las combinaciones con descongestionante tienen más restricciones de uso."
+      },
+      {
+        "q": "¿La loratadina da sueño?",
+        "a": "Mucho menos que los antihistamínicos de primera generación, aunque a algunas personas sí les provoca somnolencia."
+      },
+      {
+        "q": "¿Cuál es la diferencia entre loratadina y loratadina D?",
+        "a": "La versión D añade un descongestionante nasal. Cuesta más y no es adecuada para personas con presión alta o problemas del corazón sin indicación médica."
+      }
+    ]
+  },
+  {
+    "med": "Levonorgestrel",
+    "titulo": "Pastilla del día siguiente: precio {{MES_ANIO}}",
+    "h1": "Precio de la pastilla del día siguiente en México",
+    "metaDescription": "Pastilla del día siguiente (levonorgestrel): de {{DEST_MIN}} a {{DEST_MAX}} la caja de {{DEST_CAJA}}. Compara {{N_FARMACIAS}} farmacias antes de comprar.",
+    "intro": "La pastilla del día siguiente se compra con prisa, y es justo cuando menos se compara: la misma caja de levonorgestrel de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}} según la farmacia.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo. Entre las {{N_PRES}} presentaciones comparadas, que incluyen también anticonceptivos de uso diario con levonorgestrel, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "No esperes a encontrar el mejor precio: su eficacia baja con cada hora. Compara aquí en un minuto y compra en la farmacia que te quede más cerca.",
+      "Hay dos esquemas de emergencia, una tableta única o dos tabletas, y los dos contienen la misma cantidad total de levonorgestrel. Elige por precio y disponibilidad.",
+      "La marca no cambia el efecto: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}.",
+      "En la tabla también aparecen cajas de 21 y 28 tabletas: son anticonceptivos de uso diario, otro producto, y no sirven como pastilla de emergencia."
+    ],
+    "receta": {
+      "estado": "Venta libre",
+      "texto": "La anticoncepción de emergencia con levonorgestrel se vende sin receta en México. Los anticonceptivos de uso diario conviene iniciarlos con orientación médica."
+    },
+    "paraQue": "El levonorgestrel en dosis de emergencia reduce la probabilidad de embarazo después de una relación sin protección o de una falla del método, sobre todo porque retrasa la ovulación. No interrumpe un embarazo ya establecido y no protege contra infecciones de transmisión sexual.",
+    "comoSeToma": "Se toma lo antes posible después de la relación sin protección; funciona mejor en las primeras horas y su uso está indicado dentro de las primeras 72 horas. Sigue las instrucciones de la caja que compres, porque el esquema de una tableta y el de dos se toman distinto.",
+    "cuidados": [
+      "Si vomitas poco después de tomarla, consulta a un médico o farmacéutico: puede ser necesario repetirla.",
+      "Es un método de emergencia, no de uso regular: es menos eficaz que un anticonceptivo de uso continuo.",
+      "Tu siguiente menstruación puede adelantarse o atrasarse. Si se retrasa más de una semana, hazte una prueba de embarazo.",
+      "No protege contra infecciones de transmisión sexual; si hubo riesgo, pide orientación médica."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la pastilla del día siguiente en México?",
+        "a": "La caja de levonorgestrel de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia."
+      },
+      {
+        "q": "¿Dónde comprar la pastilla del día siguiente más barata?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones con levonorgestrel. No retrases la toma por buscar precio."
+      },
+      {
+        "q": "¿La pastilla del día siguiente necesita receta?",
+        "a": "No. En México se vende sin receta."
+      },
+      {
+        "q": "¿Hasta cuándo se puede tomar?",
+        "a": "Cuanto antes, mejor. Su uso está indicado dentro de las primeras 72 horas después de la relación sin protección, y su eficacia disminuye con el tiempo."
+      },
+      {
+        "q": "¿La pastilla del día siguiente es abortiva?",
+        "a": "No. Actúa sobre todo retrasando la ovulación y no interrumpe un embarazo ya establecido."
+      }
+    ]
+  },
+  {
+    "med": "Azitromicina",
+    "titulo": "Azitromicina precio {{MES_ANIO}}: cuánto cuesta la caja",
+    "h1": "Precio de la azitromicina en México",
+    "metaDescription": "Azitromicina precio en México: de {{DEST_MIN}} a {{DEST_MAX}} la caja de {{DEST_CAJA}}. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias.",
+    "intro": "La azitromicina es de los antibióticos más recetados del país y uno de los que más cambia de precio según la marca y la farmacia: la caja de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}}.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Compra exactamente lo que dice tu receta: las cajas de tres, cuatro y cinco tabletas corresponden a esquemas distintos.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos.",
+      "La suspensión es la presentación pediátrica; su precio va por frasco y depende de la concentración que indicó el pediatra."
+    ],
+    "receta": {
+      "estado": "Requiere receta médica (antibiótico)",
+      "texto": "Como todos los antibióticos en México, la azitromicina se surte solo con receta médica, que la farmacia retiene o sella. Sin receta no deben vendértela."
+    },
+    "paraQue": "La azitromicina es un antibiótico de la familia de los macrólidos. Se usa en infecciones bacterianas de vías respiratorias, de piel y en algunas infecciones de transmisión sexual. No sirve contra la gripe, el resfriado ni otras infecciones por virus.",
+    "comoSeToma": "El esquema suele ser corto, de pocos días, y lo define el médico según la infección. Se toma a la misma hora cada día y se termina completo aunque te sientas mejor antes.",
+    "cuidados": [
+      "No la tomes por tu cuenta ni con una receta vieja: usar antibióticos sin indicación favorece la resistencia bacteriana.",
+      "Avisa a tu médico si tienes arritmias, problemas del corazón o enfermedad del hígado.",
+      "Los antiácidos con aluminio o magnesio pueden reducir su absorción: sepáralos de la toma.",
+      "Si aparece diarrea intensa o persistente, suspende y consulta."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la azitromicina en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar azitromicina más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La azitromicina necesita receta?",
+        "a": "Sí. Es un antibiótico y en México se surte solo con receta médica, que la farmacia retiene o sella."
+      },
+      {
+        "q": "¿La azitromicina sirve para la gripe?",
+        "a": "No. La gripe y el resfriado son infecciones por virus y los antibióticos no actúan contra ellos."
+      },
+      {
+        "q": "¿Por qué hay cajas de tres y de cinco tabletas?",
+        "a": "Porque corresponden a esquemas de tratamiento distintos. Compra la que indica tu receta."
+      }
+    ]
+  },
+  {
+    "med": "Dexametasona",
+    "titulo": "Dexametasona precio {{MES_ANIO}}: cuánto cuesta en México",
+    "h1": "Precio de la dexametasona en México",
+    "metaDescription": "Dexametasona precio en México: desde {{MIN}}. Compara {{N_PRES}} presentaciones (tabletas, inyectable y gotas) entre {{N_FARMACIAS}} farmacias.",
+    "intro": "La dexametasona se vende en tabletas, inyectable y gotas, y su precio cambia tanto por la presentación como por la farmacia: la caja de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}}.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Confirma la presentación de tu receta: tabletas, ampolletas y gotas no son intercambiables y sus precios no se comparan entre sí.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos.",
+      "Compra solo lo indicado. Es un medicamento para tratamientos definidos por el médico, no para tener de reserva en casa."
+    ],
+    "receta": {
+      "estado": "Requiere receta médica",
+      "texto": "La dexametasona se vende con receta médica en México. Es un corticoide potente y su uso sin supervisión tiene riesgos reales."
+    },
+    "paraQue": "La dexametasona es un corticoide de acción prolongada. Se usa para controlar inflamación intensa y reacciones alérgicas graves, y en enfermedades autoinmunes, respiratorias y otros cuadros que define el médico. No es un analgésico de uso común.",
+    "comoSeToma": "La dosis y la duración las indica el médico según el padecimiento. Las tabletas se toman con alimento. Después de un tratamiento prolongado no se suspende de golpe: se retira de forma gradual.",
+    "cuidados": [
+      "Eleva la glucosa: si vives con diabetes, vigila tus niveles durante el tratamiento.",
+      "Puede subir la presión, irritar el estómago y ocultar los signos de una infección.",
+      "No la uses por tu cuenta para dolor, gripe o para subir de peso: sus efectos adversos aumentan con el tiempo de uso.",
+      "Avisa a tu médico si tienes úlcera, glaucoma, osteoporosis o una infección activa."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la dexametasona en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar dexametasona más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La dexametasona necesita receta?",
+        "a": "Sí. Se vende con receta médica en todas sus presentaciones."
+      },
+      {
+        "q": "¿Se puede dejar la dexametasona de golpe?",
+        "a": "Después de un tratamiento prolongado, no. La suspensión se hace de forma gradual y la indica el médico."
+      },
+      {
+        "q": "¿La dexametasona sube el azúcar?",
+        "a": "Sí, puede elevar la glucosa. En personas con diabetes conviene vigilarla de cerca durante el tratamiento."
+      }
+    ]
+  },
+  {
+    "med": "Alprazolam",
+    "titulo": "Alprazolam precio {{MES_ANIO}}: cuánto cuesta y receta",
+    "h1": "Precio del alprazolam en México",
+    "metaDescription": "Alprazolam precio en México: de {{MIN}} a {{MAX}} según dosis y caja. Qué receta pide la farmacia y cómo comparar {{N_FARMACIAS}} farmacias.",
+    "intro": "El alprazolam es de venta controlada: se surte solo con receta y su precio depende mucho de la dosis, del tamaño de la caja y de la marca. Entre las {{N_PRES}} presentaciones comparadas va de {{MIN}} a {{MAX}}.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}}, {{DEST_AHORRO}} de diferencia. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Comparado entre {{N_FARMACIAS}} farmacias, el rango de todas las presentaciones va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Lleva la receta vigente y una identificación: la farmacia retiene la receta al surtirla.",
+      "Confirma existencia antes de ir. No todas las sucursales manejan medicamentos controlados.",
+      "Compara la misma dosis y el mismo número de tabletas: la diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}.",
+      "El genérico y el de marca llevan el mismo activo; pregunta por el genérico si tu receta lo permite."
+    ],
+    "receta": {
+      "estado": "Venta controlada: receta retenida",
+      "texto": "El alprazolam es un psicotrópico. Se surte únicamente con receta médica, que la farmacia retiene y registra. No se vende sin receta ni por canales informales."
+    },
+    "paraQue": "El alprazolam es una benzodiacepina. Se usa en trastornos de ansiedad y en crisis de pánico. Actúa sobre el sistema nervioso central, y por eso su prescripción y su retiro deben ser supervisados.",
+    "comoSeToma": "La dosis la establece el médico y suele iniciarse baja. No se suspende de golpe: el retiro de una benzodiacepina se hace de forma gradual y bajo supervisión para evitar síntomas de abstinencia.",
+    "cuidados": [
+      "Produce somnolencia y disminuye los reflejos: no manejes hasta saber cómo te afecta.",
+      "No lo combines con alcohol ni con otros depresores del sistema nervioso.",
+      "El uso prolongado genera tolerancia y dependencia. Cualquier cambio de dosis se decide en consulta.",
+      "Nunca lo compartas: una receta es para una persona."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta el alprazolam en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar alprazolam más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿Qué receta piden para comprar alprazolam?",
+        "a": "Receta médica vigente, que la farmacia retiene y registra al surtirla. Sin receta no se vende."
+      },
+      {
+        "q": "¿Se puede dejar de tomar alprazolam de golpe?",
+        "a": "No. La suspensión debe ser gradual y supervisada por tu médico para evitar síntomas de abstinencia."
+      },
+      {
+        "q": "¿El alprazolam genérico funciona igual?",
+        "a": "Contiene el mismo activo en la misma dosis. El cambio entre presentaciones conviene comentarlo con tu médico tratante."
+      }
+    ]
+  },
+  {
+    "med": "Butilhioscina",
+    "titulo": "Butilhioscina precio {{MES_ANIO}}: cuánto cuesta la caja",
+    "h1": "Precio de la butilhioscina en México",
+    "metaDescription": "Butilhioscina precio en México: de {{DEST_MIN}} a {{DEST_MAX}} la caja de {{DEST_CAJA}}. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias.",
+    "intro": "La butilhioscina es el antiespasmódico más conocido para los cólicos, y entre la marca y el genérico hay una diferencia de precio grande: la caja de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}}.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos.",
+      "Revisa si es butilhioscina sola o combinada. Las versiones con analgésico son otro producto, con otro precio y otras precauciones.",
+      "Para un cólico ocasional basta la caja chica; si los cólicos se repiten, lo que conviene es una consulta."
+    ],
+    "receta": {
+      "estado": "Depende de la presentación",
+      "texto": "La condición de venta cambia según la presentación: las ampolletas y varias cajas piden receta médica. Revisa la leyenda de la caja o pregunta en el mostrador antes de ir."
+    },
+    "paraQue": "La butilhioscina es un antiespasmódico: relaja el músculo del aparato digestivo, de las vías biliares y urinarias y del útero. Se usa para aliviar cólicos abdominales y menstruales. Quita el espasmo, no la causa que lo provoca.",
+    "comoSeToma": "Se toma cuando hay cólico, siguiendo la dosis de la caja o la que indicó el médico, y por pocos días. El inyectable lo aplica personal de salud.",
+    "cuidados": [
+      "Si el dolor abdominal es intenso, viene con fiebre, vómito o abdomen duro, no lo tapes con un antiespasmódico: acude a urgencias.",
+      "No se recomienda en personas con glaucoma, crecimiento de próstata con dificultad para orinar o taquicardia sin consultar antes.",
+      "Puede causar boca seca, visión borrosa o palpitaciones.",
+      "Las versiones combinadas con analgésico tienen precauciones adicionales: lee la caja."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la butilhioscina en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar butilhioscina más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La butilhioscina necesita receta?",
+        "a": "Depende de la presentación. Las ampolletas y varias cajas piden receta médica; revisa la leyenda de la caja o pregunta en la farmacia."
+      },
+      {
+        "q": "¿Butilhioscina y Buscapina son lo mismo?",
+        "a": "Buscapina es una marca de butilhioscina. El genérico lleva el mismo activo en la misma dosis."
+      },
+      {
+        "q": "¿Para qué cólicos sirve la butilhioscina?",
+        "a": "Para cólicos abdominales y menstruales, porque relaja el músculo que se contrae. No trata la causa del cólico."
+      }
+    ]
+  },
+  {
+    "med": "Sertralina",
+    "titulo": "Sertralina precio {{MES_ANIO}}: cuánto cuesta la caja",
+    "h1": "Precio de la sertralina en México",
+    "metaDescription": "Sertralina precio en México: de {{DEST_MIN}} a {{DEST_MAX}} la caja de {{DEST_CAJA}}. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias.",
+    "intro": "La sertralina es un tratamiento de meses, así que la diferencia de precio entre farmacias se paga muchas veces: la caja de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}}.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Saca la cuenta por mes, no por caja: hay cajas de dos semanas y de un mes, y la más barata no siempre es la que rinde más.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos.",
+      "Antes de cambiar de marca o de laboratorio a mitad del tratamiento, coméntalo con tu médico."
+    ],
+    "receta": {
+      "estado": "Requiere receta médica",
+      "texto": "La sertralina se vende con receta médica en México. Es un antidepresivo y su inicio, sus ajustes y su retiro los lleva un médico."
+    },
+    "paraQue": "La sertralina es un antidepresivo de la familia de los inhibidores selectivos de la recaptura de serotonina. Se usa en depresión, trastornos de ansiedad, crisis de pánico y trastorno obsesivo-compulsivo.",
+    "comoSeToma": "Se toma una vez al día, a la misma hora. El efecto completo tarda varias semanas en notarse. La dosis la ajusta el médico, y el tratamiento no se suspende de golpe: se retira de forma gradual.",
+    "cuidados": [
+      "En las primeras semanas pueden aparecer náusea, insomnio o más inquietud; suelen ceder. Si no, avisa a tu médico.",
+      "Si aparecen pensamientos de hacerte daño, sobre todo al inicio o al cambiar de dosis, busca atención de inmediato.",
+      "No la combines con otros antidepresivos ni con suplementos como la hierba de San Juan sin indicación médica.",
+      "Evita el alcohol durante el tratamiento."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la sertralina en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar sertralina más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La sertralina necesita receta?",
+        "a": "Sí. Se vende con receta médica."
+      },
+      {
+        "q": "¿Cuánto tarda en hacer efecto la sertralina?",
+        "a": "El efecto completo suele tardar varias semanas. No la suspendas por no notar mejoría en los primeros días: coméntalo con tu médico."
+      },
+      {
+        "q": "¿Se puede dejar la sertralina de golpe?",
+        "a": "No. El retiro se hace de forma gradual y lo indica el médico."
+      }
+    ]
+  },
+  {
+    "med": "Pregabalina",
+    "titulo": "Pregabalina precio {{MES_ANIO}}: cuánto cuesta la caja",
+    "h1": "Precio de la pregabalina en México",
+    "metaDescription": "Pregabalina precio en México: de {{MIN}} a {{MAX}} según dosis y caja. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias.",
+    "intro": "La pregabalina se vende en muchas dosis y tamaños de caja, y entre la marca y el genérico la diferencia es grande: la caja de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}} según la farmacia.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Compara la misma dosis y el mismo número de cápsulas: hay cajas de dos semanas y de un mes, y no rinden igual.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos.",
+      "Es un tratamiento continuo: calcula el costo mensual a la dosis de tu receta, no el de la primera caja."
+    ],
+    "receta": {
+      "estado": "Requiere receta médica",
+      "texto": "La pregabalina se vende con receta médica en México. Su dosis se ajusta poco a poco y su retiro también lo indica el médico."
+    },
+    "paraQue": "La pregabalina se usa en el dolor neuropático, como el de la neuropatía diabética o el que queda después de un herpes zóster, en la fibromialgia, como complemento en algunos tipos de epilepsia y en el trastorno de ansiedad generalizada.",
+    "comoSeToma": "La dosis la define el médico y se sube de forma gradual. Se toma a las mismas horas cada día. No se suspende de golpe: el retiro es escalonado.",
+    "cuidados": [
+      "Causa mareo y somnolencia, sobre todo al inicio: no manejes hasta saber cómo te afecta.",
+      "No la combines con alcohol, y avisa a tu médico si tomas opioides o tranquilizantes.",
+      "En enfermedad renal la dosis se ajusta.",
+      "Puede generar dependencia: no aumentes la dosis por tu cuenta."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la pregabalina en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar pregabalina más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La pregabalina necesita receta?",
+        "a": "Sí. Se vende con receta médica."
+      },
+      {
+        "q": "¿Para qué sirve la pregabalina?",
+        "a": "Para el dolor neuropático, la fibromialgia, algunos tipos de epilepsia y el trastorno de ansiedad generalizada. La indicación la hace el médico."
+      },
+      {
+        "q": "¿La pregabalina genérica funciona igual que la de marca?",
+        "a": "Contiene el mismo activo en la misma dosis. Si vas a cambiar de presentación, coméntalo con tu médico."
+      }
+    ]
+  },
+  {
+    "med": "Ácido acetilsalicílico",
+    "titulo": "Ácido acetilsalicílico precio {{MES_ANIO}}: cuánto cuesta",
+    "h1": "Precio del ácido acetilsalicílico (aspirina) en México",
+    "metaDescription": "Ácido acetilsalicílico (aspirina): desde {{MIN}} en México. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias y el costo por {{UNIDAD}}.",
+    "intro": "El ácido acetilsalicílico, la aspirina, se compra de dos formas muy distintas: en dosis baja de uso diario y en dosis para dolor y fiebre. La caja de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}} según la farmacia.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Fíjate en la dosis antes que en el precio: la de 100 mg es la de protección cardiovascular y la de 500 mg es la de dolor y fiebre. No son intercambiables.",
+      "Si la tomas a diario, la caja grande suele bajar el costo por {{UNIDAD}}; compruébalo en la tabla.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos."
+    ],
+    "receta": {
+      "estado": "Venta libre",
+      "texto": "El ácido acetilsalicílico se vende sin receta en México. Aun así, tomarlo todos los días en dosis baja es una decisión médica, no de mostrador."
+    },
+    "paraQue": "El ácido acetilsalicílico es analgésico, antipirético y antiinflamatorio, y además evita que las plaquetas se agreguen. En dosis de 500 mg se usa para dolor y fiebre; en dosis de 100 mg, por indicación médica, para reducir el riesgo de infarto o embolia en personas que lo necesitan.",
+    "comoSeToma": "Se toma con alimento y con agua suficiente. El uso diario en dosis baja se inicia y se suspende solo por indicación médica.",
+    "cuidados": [
+      "No se da a niños ni adolescentes con fiebre o infecciones virales, por el riesgo de síndrome de Reye.",
+      "Si sospechas dengue, no la tomes: aumenta el riesgo de sangrado.",
+      "Irrita el estómago y puede causar sangrado; evítala si tienes úlcera o tomas anticoagulantes, salvo indicación médica.",
+      "Avisa que la tomas antes de una cirugía o una extracción dental."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta el ácido acetilsalicílico en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar ácido acetilsalicílico más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿El ácido acetilsalicílico y la aspirina son lo mismo?",
+        "a": "Sí. Aspirina es la marca más conocida del ácido acetilsalicílico; el genérico lleva el mismo activo."
+      },
+      {
+        "q": "¿El ácido acetilsalicílico necesita receta?",
+        "a": "No, es de venta libre. El uso diario en dosis baja sí debe indicarlo un médico."
+      },
+      {
+        "q": "¿Puedo tomar aspirina todos los días para el corazón?",
+        "a": "Solo si te lo indicó un médico. En personas sin esa indicación, el riesgo de sangrado puede superar al beneficio."
+      }
+    ]
+  },
+  {
+    "med": "Atorvastatina",
+    "titulo": "Atorvastatina precio {{MES_ANIO}}: cuánto cuesta la caja",
+    "h1": "Precio de la atorvastatina en México",
+    "metaDescription": "Atorvastatina precio en México: de {{MIN}} a {{MAX}} según dosis y caja. Compara {{N_PRES}} presentaciones entre {{N_FARMACIAS}} farmacias.",
+    "intro": "La atorvastatina se toma todos los días durante años, así que unos pesos de diferencia por caja terminan siendo mucho dinero: la de {{DEST_CAJA}} va de {{DEST_MIN}} a {{DEST_MAX}} según la farmacia.",
+    "respuesta": "La caja de {{DEST_CAJA}} cuesta desde {{DEST_MIN}} en {{DEST_BARATA}} y hasta {{DEST_MAX}} en la farmacia más cara: {{DEST_AHORRO}} de diferencia por el mismo activo y la misma dosis. Sale a {{POR_UNIDAD}} por {{UNIDAD}}. Entre las {{N_PRES}} presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}.",
+    "comprar": [
+      "Compara antes de comprar: entre {{FARMACIAS}} la diferencia mediana por caja es de {{AHORRO_MEDIANO}}, y en {{BRECHA}} llega a {{BRECHA_PCT}}.",
+      "Compara la misma dosis: las cajas de 10, 20 y 40 mg tienen precios distintos y no se sustituyen entre sí sin indicación médica.",
+      "Saca el costo por {{UNIDAD}}: hay cajas de una semana, de dos y de un mes, y la más barata no siempre rinde más.",
+      "Pídelo por sustancia. El genérico lleva el mismo activo en la misma dosis que la caja de marca, y casi siempre cuesta menos."
+    ],
+    "receta": {
+      "estado": "Requiere receta médica",
+      "texto": "La atorvastatina se vende con receta médica en México. La dosis se define con tus estudios de colesterol y tu riesgo cardiovascular."
+    },
+    "paraQue": "La atorvastatina es una estatina: reduce el colesterol LDL y los triglicéridos, y con ello el riesgo de infarto y de embolia en personas con colesterol alto o riesgo cardiovascular elevado. No sustituye la alimentación ni el ejercicio; los acompaña.",
+    "comoSeToma": "Se toma una vez al día, a la misma hora, con o sin alimento. Es un tratamiento de largo plazo: no se suspende por tu cuenta cuando los estudios salen bien, porque el colesterol vuelve a subir.",
+    "cuidados": [
+      "Avisa a tu médico si aparece dolor muscular o debilidad sin explicación, o si la orina se vuelve oscura.",
+      "No debe tomarse durante el embarazo ni la lactancia.",
+      "Grandes cantidades de jugo de toronja pueden aumentar sus efectos adversos.",
+      "Tu médico puede pedir estudios de hígado y de colesterol para dar seguimiento."
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto cuesta la atorvastatina en México?",
+        "a": "La caja de {{DEST_CAJA}} cuesta entre {{DEST_MIN}} y {{DEST_MAX}} según la farmacia. Con todas las presentaciones comparadas, el rango va de {{MIN}} a {{MAX}}."
+      },
+      {
+        "q": "¿Dónde comprar atorvastatina más barato?",
+        "a": "En el corte del {{FECHA}}, {{LIDER}} tenía el precio más bajo en {{LIDER_GANA}} de {{LIDER_DE}} presentaciones. La diferencia mediana entre farmacias es de {{AHORRO_MEDIANO}}."
+      },
+      {
+        "q": "¿La atorvastatina necesita receta?",
+        "a": "Sí. Se vende con receta médica."
+      },
+      {
+        "q": "¿La atorvastatina se toma de por vida?",
+        "a": "Suele ser un tratamiento de largo plazo. Si se suspende, el colesterol vuelve a subir; la decisión de continuar o ajustar es de tu médico."
+      },
+      {
+        "q": "¿La atorvastatina genérica funciona igual que la de marca?",
+        "a": "Contiene el mismo activo en la misma dosis. La diferencia está en el precio."
+      }
+    ]
   }
 ]

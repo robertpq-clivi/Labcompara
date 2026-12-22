@@ -176,8 +176,8 @@ Sale de la **fecha del scan**, nunca de `new Date()`. Un título que dice «agos
   declarar, y un `AggregateOffer` con `InStock` describiría una venta que este
   sitio no puede sostener. `precio-clonazepam-mexico` anunciaba así un
   psicotrópico de receta especial retenida. Pierden el `Product` los seis GLP-1 y
-  seis de los diez medicamentos; lo conservan los cuatro de venta libre y los 25
-  estudios de laboratorio, que se contratan sin receta ni intermediario.
+  los medicamentos con receta; lo conservan los de venta libre y los 25 estudios
+  de laboratorio, que se contratan sin receta ni intermediario.
 - **Las tablas van en `.tabla-scroll`.** El 77% del tráfico es móvil y una tabla de
   seis columnas empuja el ancho de la página entera.
 - **Concordancia de género en los encabezados generados**: el copy trae `articulo`

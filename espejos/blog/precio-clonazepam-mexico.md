@@ -138,10 +138,10 @@ Esta página compara precios; no sustituye una consulta médica. La dosis, la du
 
 ### 📚 Precios de otros medicamentos
 
+- [Precio de alprazolam en México](https://medcompara.com.mx/blog/precio-alprazolam-mexico)
 - [Precio de amoxicilina en México](https://medcompara.com.mx/blog/precio-amoxicilina-mexico)
 - [Precio de naproxeno en México](https://medcompara.com.mx/blog/precio-naproxeno-mexico)
 - [Precio de losartán en México](https://medcompara.com.mx/blog/precio-losartan-mexico)
-- [Precio de ketorolaco en México](https://medcompara.com.mx/blog/precio-ketorolaco-mexico)
 - [Comparar precios de medicinas entre farmacias](https://medcompara.com.mx/medicinas)
 
 ---
