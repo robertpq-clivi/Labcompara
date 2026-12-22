@@ -30,6 +30,9 @@ const CORE_PAGES = [
   { path: '/',                                  priority: '1.0', changefreq: 'weekly'  },
   { path: '/laboratorio',                       priority: '1.0', changefreq: 'weekly'  },
   { path: '/laboratorio-cerca-de-mi',           priority: '0.9', changefreq: 'weekly'  },
+  // El índice del blog es la única página que enlaza los 179 artículos; no venía
+  // en ningún sitemap.
+  { path: '/blog',                              priority: '0.8', changefreq: 'weekly'  },
 ];
 
 // Hubo un tercer sitemap, sitemap-estudios.xml, con 20 URLs escritas a mano bajo
@@ -71,6 +74,7 @@ const REWRITES = JSON.parse(
 
 function archivoQueSirve(ruta) {
   if (ruta === '/') return 'index.html';
+  if (ruta === '/blog') return 'blog/index.html';
   const rw = REWRITES.find(r => r.source === ruta);
   return (rw ? rw.destination : ruta).replace(/^\//, '') + '.html';
 }
