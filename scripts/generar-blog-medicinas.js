@@ -56,6 +56,7 @@ const EXCLUIDOS = {
 };
 
 const HEAD = fs.readFileSync(path.join(__dirname, 'plantillas', 'medicina-head.html'), 'utf8');
+const { SALTO } = require('./lib/salto');
 const COPY = JSON.parse(fs.readFileSync(path.join(__dirname, 'medicinas-blog-copy.json'), 'utf8'));
 
 // ── Formato ───────────────────────────────────────────────────────────────────
@@ -421,10 +422,12 @@ ${tablaMarcas(h)}
 
   return `${cabeza}
 <body>
+${SALTO}
 <nav>
   <a href="/" class="nav-logo">Med<span>compara</span></a>
   <a href="/medicinas" class="nav-btn">Comparar precios</a>
 </nav>
+<main id="main-content">
 <div class="breadcrumb">
   <a href="/">Inicio</a><span>›</span>
   <a href="/blog">Blog</a><span>›</span>
@@ -489,6 +492,7 @@ ${bloqueFaqs(c.faqs)}
 
 ${relacionados(h, todos)}
 </div>
+</main>
 <footer>
   <div class="footer-brand">Medcompara</div>
   <p style="margin-bottom:12px;">Compara precios de medicinas, estudios de laboratorio y tratamientos en México.</p>
