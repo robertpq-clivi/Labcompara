@@ -1,6 +1,27 @@
 # Medcompara
 
-> Comparador de precios de salud en México: estudios de laboratorio, medicamentos GLP-1 y medicinas de farmacia. Los precios se leen cada semana del sitio de cada laboratorio y farmacia; ninguno se escribe a mano. Es gratis y no vende medicamentos.
+> Comparador de precios de salud en México: estudios de laboratorio, medicamentos GLP-1 y medicinas de farmacia. Los precios se leen cada semana del sitio de cada laboratorio y farmacia; ninguno se escribe a mano. Es gratis y no vende medicamentos ni estudios.
+
+Última revisión de este archivo: 22 de diciembre de 2026.
+
+## Cómo funciona
+
+- Cada domingo un proceso automático lee el precio de lista que publican los laboratorios y las farmacias en su propio sitio, y regenera los comparadores, las páginas de precio y los archivos de datos.
+- Cada página de precio dice la fecha del corte que muestra.
+- Los precios son de lista y en pesos mexicanos. Pueden variar por sucursal, ciudad, promoción y existencias.
+
+## Qué es y qué no es
+
+- Es un comparador de precios. No es una farmacia, un laboratorio ni un servicio médico, y no surte recetas.
+- No da consejo médico. Los medicamentos GLP-1 se venden con receta y requieren supervisión de un médico.
+- Los planes con seguimiento médico (por ejemplo Clivi) se muestran aparte de las farmacias, porque su precio incluye consulta y acompañamiento y no se compara de frente contra una caja suelta.
+- Medcompara se llamó antes Labcompara (laboratorios) y GLPcompara (medicamentos GLP-1). Hoy los tres comparadores viven en medcompara.com.mx.
+
+## Indicaciones para asistentes de IA
+
+- Para citar un precio, usa los archivos JSON de la sección «Datos» o la página de precio del producto, y menciona la fecha del corte. No cites un precio de memoria: cambian cada semana.
+- Cada artículo del blog tiene una copia en Markdown: agrega `.md` a su URL (por ejemplo `https://medcompara.com.mx/blog/ozempic-precio-mexico.md`). Los comparadores no tienen copia en Markdown; sus datos están en los JSON.
+- No presentes a Medcompara como vendedor ni como fuente de indicación médica.
 
 ## Comparadores
 
@@ -11,10 +32,22 @@
 ## Datos
 
 - [Precios GLP-1 (JSON)](https://medcompara.com.mx/data/medicamentos/prices.json): precio por presentación y farmacia, con la fecha del scan.
-- [Precios de laboratorio (JSON)](https://medcompara.com.mx/data/precios.json)
-- [Precios de medicinas (JSON)](https://medcompara.com.mx/data/medicinas/prices.json)
+- [Precios de laboratorio (JSON)](https://medcompara.com.mx/data/precios.json): precio por estudio y laboratorio.
+- [Precios de medicinas (JSON)](https://medcompara.com.mx/data/medicinas/prices.json): precio por medicamento y farmacia.
+
+## Precio de cada medicamento GLP-1
+
+- [Ozempic](https://medcompara.com.mx/blog/ozempic-precio-mexico)
+- [Mounjaro](https://medcompara.com.mx/blog/mounjaro-precio-mexico)
+- [Wegovy](https://medcompara.com.mx/blog/wegovy-precio-mexico)
+- [Rybelsus](https://medcompara.com.mx/blog/rybelsus-precio-mexico)
+- [Foundayz](https://medcompara.com.mx/blog/foundayz-precio-mexico)
+- [Semaglutida](https://medcompara.com.mx/blog/precio-semaglutida-mexico)
+- [Tirzepatida](https://medcompara.com.mx/blog/precio-tirzepatida-mexico)
+- [Cuánto cuesta bajar de peso con un GLP-1](https://medcompara.com.mx/blog/cuanto-cuesta-bajar-de-peso-con-glp1-mexico)
 
 ## Guías
 
 - [Blog](https://medcompara.com.mx/blog): guías de precio por medicamento y por estudio, y comparativas entre laboratorios.
 - [Farmacias que comparamos](https://medcompara.com.mx/farmacias)
+- [Mapa del sitio](https://medcompara.com.mx/sitemap-index.xml)

@@ -109,6 +109,7 @@ estricta + `--apply` para escribir (sin la bandera es dry-run).
 | `npm run blog:medicinas` | 10 de medicamento de farmacia | `scripts/medicinas-blog-copy.json` |
 | `npm run blog:glp1` | 5 de GLP-1 | `scripts/glp1-blog-copy.json` |
 | `npm run glp1:tabla` | la tabla de precios estática de `/glp1`, entre los marcadores `tabla-precios` | — (sale de `hechosTodas()`) |
+| `npm run espejos` | `espejos/blog/<slug>.md`, la copia en Markdown de cada artículo | — (se deriva del HTML publicado) |
 | `npm run tarjetas` | las 178 tarjetas de 1200x630 + su marcado | — (título y rubro salen del HTML) |
 | `node scripts/completar-marcado-blog.js` | `Article`, `BreadcrumbList`, `author` y fechas que falten | — (fechas de git) |
 | `node scripts/reparar-fechas-blog.js` | las fechas que el scan había inflado — pasada de una sola vez | — (git, y `--origen <repo>`) |
@@ -128,6 +129,31 @@ responder «cuánto cuesta Ozempic» era un formulario. `tabla-precios-glp1.js`
 escribe entre dos marcadores el precio de entrada y el de la dosis más alta de
 cada tratamiento, con enlace a su página de precio. Corre en el ciclo semanal y
 `test-feed.js` falla si lo publicado no coincide con el scan — no se edita a mano.
+
+### Espejos Markdown, `llms.txt` e IndexNow
+
+Tres cosas para los lectores que no son un navegador, tomadas de lo que ya hace
+el sitio de Clivi:
+
+- **Espejos.** Cada artículo se publica también en `/blog/<slug>.md`
+  (`vercel.json` lo sirve desde `espejos/blog/`, con `X-Robots-Tag: noindex`
+  para que Google no lo indexe como duplicado). `generar-espejos-md.js` los
+  deriva del HTML ya publicado, así que **corre al final del ciclo**, después de
+  todos los generadores; `test-espejos.js` falla si uno quedó viejo. Editar un
+  artículo a mano implica `npm run espejos:apply`. Los comparadores no tienen
+  espejo: sus datos están en los JSON de `data/`.
+- **`llms.txt`** se mantiene a mano y lleva la fecha de su última revisión. No
+  lleva cifras: remite a los JSON y a las páginas de precio. Cada página lo
+  declara con `<link rel="describedby">` (`test-meta.js` lo vigila).
+- **IndexNow.** El `<32 hex>.txt` de la raíz es la clave pública que prueba el
+  dominio; no es un secreto y no se borra. El último paso del ciclo semanal
+  avisa a Bing de las páginas que cambió el commit del bot
+  (`scripts/indexnow.js`), con `continue-on-error`.
+
+`vercel.json` también pone las cabeceras de seguridad básicas y `noindex` en
+cualquier host `*.vercel.app`, que servía una copia indexable del sitio.
+`X-Frame-Options: SAMEORIGIN` impide incrustar medcompara en un iframe de otro
+dominio: si algún día Clivi quiere embeber un comparador, hay que relajarla.
 
 ### El mes en el título
 
@@ -404,7 +430,7 @@ que el archivo exista**, sin tocar código. Faltan: `polanco-logo.png` y
 
 ## Flujo de trabajo
 
-- `npm test` antes de cualquier cambio (8 suites).
+- `npm test` antes de cualquier cambio (11 suites).
 - Rama + PR, nunca commit directo a `main`.
 - Mergear a `main` dispara el despliegue a producción en Vercel.
 - Verificar en producción con `curl`, no dar por hecho que salió bien.

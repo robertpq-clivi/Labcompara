@@ -125,6 +125,11 @@ jobs:
       # los generadores sólo sobrescriben páginas que ya existen no se nota; el
       # día que una entrada nueva de un copy JSON cree un post nuevo, ese post
       # no entraría al sitemap y Google no se enteraría de él.
+      # Los espejos se derivan del HTML que acaban de escribir los generadores:
+      # van al final, o el .md se queda con el precio de la semana pasada.
+      - name: Regenerar los espejos Markdown del blog
+        run: node scripts/generar-espejos-md.js --apply
+
       - name: Regenerar sitemaps
         run: node scripts/generate-sitemaps.js
 
@@ -153,7 +158,7 @@ jobs:
         run: |
           git config user.name  "medcompara-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/ pages/laboratorio.html pages/medicamentos.html blog/*-vs-*-precios.html blog/precio-*-mexico.html blog/precio-*-cdmx.html blog/cuanto-cuesta-check-up-mexico.html blog/laboratorio-mas-barato-cdmx.html blog/estudios-laboratorio-precios-mexico.html blog/mejor-laboratorio-estudios-clinicos-mexico.html blog/index.html blog/ozempic-precio-mexico.html blog/mounjaro-precio-mexico.html blog/wegovy-precio-mexico.html blog/rybelsus-precio-mexico.html blog/cuanto-cuesta-bajar-de-peso-con-glp1-mexico.html blog/foundayz-precio-mexico.html sitemap-blog.xml sitemap-core.xml sitemap-index.xml
+          git add data/ pages/laboratorio.html pages/medicamentos.html blog/*-vs-*-precios.html blog/precio-*-mexico.html blog/precio-*-cdmx.html blog/cuanto-cuesta-check-up-mexico.html blog/laboratorio-mas-barato-cdmx.html blog/estudios-laboratorio-precios-mexico.html blog/mejor-laboratorio-estudios-clinicos-mexico.html blog/index.html blog/ozempic-precio-mexico.html blog/mounjaro-precio-mexico.html blog/wegovy-precio-mexico.html blog/rybelsus-precio-mexico.html blog/cuanto-cuesta-bajar-de-peso-con-glp1-mexico.html blog/foundayz-precio-mexico.html sitemap-blog.xml sitemap-core.xml sitemap-index.xml espejos/
           if git diff --staged --quiet; then
             echo "Sin cambios de precio."
           else
@@ -186,6 +191,19 @@ jobs:
             done
             echo "::error::no se pudo empujar los precios después de 3 intentos"
             exit 1
+          fi
+
+      # Bing y Copilot aceptan un aviso con las páginas que cambiaron en vez de
+      # esperar a volver al sitemap. Si IndexNow falla no se pierde nada: el
+      # sitemap sigue ahí, así que este paso nunca tumba la corrida.
+      - name: Avisar a IndexNow de las páginas que cambiaron
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        run: |
+          if git log -1 --format=%s | grep -q '^chore(data): refrescar precios'; then
+            git diff --name-only HEAD~1 HEAD | node scripts/indexnow.js --apply
+          else
+            echo "Sin commit de precios: nada que avisar."
           fi
 
       - name: Subir los catálogos crudos como artifact

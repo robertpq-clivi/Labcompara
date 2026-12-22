@@ -75,7 +75,15 @@ if (dobles.length) fallos.push(`regla duplicada en redirects: ${dobles.map((r) =
 else ok.push(`las ${REDIRECTS.length} reglas de redirect son únicas`);
 
 // 5 · todo rewrite sirve un archivo real (las rutas limpias de pages/)
-const rwRotos = REWRITES.filter((r) => !fs.existsSync(path.join(ROOT, r.destination.replace(/^\//, '') + '.html')));
+// Los que llevan patrón (`/blog/(.*)\.md`) o ya traen extensión (`/llms.txt`)
+// no son rutas limpias de pages/: se revisa el archivo tal cual, o el
+// directorio al que apunta el patrón.
+const destinoDeRewrite = (r) => {
+  const d = r.destination.replace(/^\//, '');
+  if (d.includes('$')) return path.dirname(d);
+  return /\.[a-z0-9]+$/i.test(d) ? d : d + '.html';
+};
+const rwRotos = REWRITES.filter((r) => !fs.existsSync(path.join(ROOT, destinoDeRewrite(r))));
 if (rwRotos.length) {
   fallos.push(`${rwRotos.length} rewrite(s) sin archivo:`);
   rwRotos.forEach((r) => fallos.push(`    ${r.source} → ${r.destination}`));
@@ -104,7 +112,7 @@ if (rwRotos.length) {
     if (sources.has(ruta)) return false;
     return fs.existsSync(path.join(ROOT, archivoQueSirve(ruta)));
   };
-  const ESTATICO = /^\/(images|favicon|data)|\.(png|svg|jpe?g|xml|json|ico|webp)$/i;
+  const ESTATICO = /^\/(images|favicon|data)|\.(png|svg|jpe?g|xml|json|ico|webp|txt)$/i;
 
   const paginas = [
     ...fs.readdirSync(path.join(ROOT, 'blog')).filter((f) => f.endsWith('.html')).map((f) => `blog/${f}`),
