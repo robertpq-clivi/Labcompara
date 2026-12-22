@@ -42,7 +42,7 @@ const tarjeta = slug => `${BASE}/images/blog/${slug}.png`;
 const APPLY = process.argv.includes('--apply');
 const SOLO  = (i => (i > -1 ? process.argv[i + 1] : null))(process.argv.indexOf('--solo'));
 
-const CUANTOS = 10;
+const CUANTOS = 20;
 
 /**
  * Medicamentos del top que NO genera este script. Semaglutida ya tiene su
@@ -82,9 +82,14 @@ const farm = f => M.NOMBRE_FARMACIA[f] || f;
 /** "Ahorro, Guadalajara y Prixz" — la coma final del español, no la inglesa. */
 const lista = xs => (xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1]);
 
-/** "Paracetamol 500mg · 10 tabletas" → "500 mg · 10 tabletas". */
+/**
+ * "Paracetamol 500mg · 10 tabletas" → "500 mg · 10 tabletas". Se quita todo lo
+ * que hay antes de la dosis, no sólo la primera palabra: con «Acido
+ * acetilsalicilico 100mg» quitar una palabra dejaba «la caja de
+ * acetilsalicilico 100 mg».
+ */
 const caja = etiqueta => String(etiqueta)
-  .replace(/^\S+\s+/, '')
+  .replace(/^\D+(?=\d)/, '')
   .replace(/(\d)\s*mg/g, '$1 mg')
   .replace(/(\d)\s*ml/g, '$1 ml');
 
