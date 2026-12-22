@@ -34,6 +34,7 @@ const APPLY = process.argv.includes('--apply');
 const SOLO  = (i => i > -1 ? process.argv[i + 1] : null)(process.argv.indexOf('--solo'));
 
 const HEAD = fs.readFileSync(path.join(__dirname, 'plantillas', 'comparativa-head.html'), 'utf8');
+const { SALTO } = require('./lib/salto');
 const COPY = JSON.parse(fs.readFileSync(path.join(__dirname, 'comparativas-copy.json'), 'utf8'));
 
 const esc = s => String(s)
@@ -251,10 +252,12 @@ function pagina(h, c, todos, meta) {
 
   return `${cabeza}
 <body>
+${SALTO}
 <nav>
   <a href="/" class="nav-logo">Med<span>compara</span></a>
   <a href="/laboratorio" class="nav-btn">Comparar precios</a>
 </nav>
+<main id="main-content">
 <div class="breadcrumb">
   <a href="/">Inicio</a><span>›</span>
   <a href="/blog">Blog</a><span>›</span>
@@ -302,6 +305,7 @@ ${bloqueFaqs(c.faqs)}
 
 ${relacionados(h, todos)}
 </div>
+</main>
 <footer>
   <div class="footer-brand">Medcompara</div>
   <p style="margin-bottom:12px;">Compara precios de estudios de laboratorio en México.</p>

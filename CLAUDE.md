@@ -428,9 +428,20 @@ que el archivo exista**, sin tocar código. Faltan: `polanco-logo.png` y
 
 ---
 
+## `<main>` y enlace de salto
+
+Todas las páginas llevan un único `<main>`, un destino `id="main-content"` y,
+como primer enlace del `<body>`, «Saltar al contenido». El enlace sale de
+`scripts/lib/salto.js`, con estilo en línea para no depender del CSS de cada
+plantilla; los generadores lo emiten, y `test-accesibilidad.js` falla si una
+página nueva olvida cualquiera de las tres piezas.
+
+En la home el menú vive dentro del hero, así que `<main>` envuelve todas las
+secciones y el destino del salto es el bloque del `<h1>`, no el `<main>`.
+
 ## Flujo de trabajo
 
-- `npm test` antes de cualquier cambio (11 suites).
+- `npm test` antes de cualquier cambio (12 suites).
 - Rama + PR, nunca commit directo a `main`.
 - Mergear a `main` dispara el despliegue a producción en Vercel.
 - Verificar en producción con `curl`, no dar por hecho que salió bien.
